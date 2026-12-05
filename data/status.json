@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-05T02:44:41+09:00",
-  "lastSuccessAt": "2026-12-05T02:44:41+09:00",
-  "rawFolder": "data/raw/2026-12-05_0244",
+  "lastRunAt": "2026-12-05T12:11:01+09:00",
+  "lastSuccessAt": "2026-12-05T12:11:01+09:00",
+  "rawFolder": "data/raw/2026-12-05_1211",
   "sourcesTotal": 11,
   "sourcesSucceeded": 10,
-  "newArticles": 126,
-  "duplicatesSkipped": 534,
-  "totalArticles": 16867,
+  "newArticles": 116,
+  "duplicatesSkipped": 547,
+  "totalArticles": 16674,
   "tabCounts": {
-    "ma": 831,
-    "kfood": 781,
-    "kpol": 5415,
-    "kecon": 6881,
-    "world": 3079
+    "ma": 827,
+    "kfood": 772,
+    "kpol": 5345,
+    "kecon": 6788,
+    "world": 3060
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 3,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 2,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 4,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 3,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 34,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 33,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 22,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 23,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 46,
-      "added": 25,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "count": 47,
+      "added": 27,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -83,8 +83,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 10,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 11,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -95,8 +95,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 4,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 2,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 8,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 7,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 4,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "added": 2,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 35,
-      "added": 12,
-      "lastSuccessAt": "2026-12-05T02:44:41+09:00",
+      "count": 37,
+      "added": 6,
+      "lastSuccessAt": "2026-12-05T12:11:01+09:00",
       "error": ""
     },
     {
