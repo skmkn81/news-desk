@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-06T11:50:06+09:00",
-  "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-  "rawFolder": "data/raw/2026-12-06_1150",
+  "lastRunAt": "2026-12-07T02:40:59+09:00",
+  "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+  "rawFolder": "data/raw/2026-12-07_0240",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 10,
-  "newArticles": 192,
-  "duplicatesSkipped": 460,
-  "totalArticles": 16351,
+  "sourcesSucceeded": 7,
+  "newArticles": 220,
+  "duplicatesSkipped": 277,
+  "totalArticles": 16183,
   "tabCounts": {
-    "ma": 817,
-    "kfood": 755,
-    "kpol": 5261,
-    "kecon": 6603,
-    "world": 3033
+    "ma": 807,
+    "kfood": 739,
+    "kpol": 5204,
+    "kecon": 6538,
+    "world": 3009
   },
   "sources": [
     {
@@ -24,7 +24,7 @@
       "skipped": false,
       "count": 99,
       "added": 5,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 3,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "added": 5,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 63,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "added": 82,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 60,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "added": 82,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 51,
-      "added": 23,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "count": 36,
+      "added": 25,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -80,36 +80,36 @@
       "label": "한국경제 · 경제",
       "tab": "kecon",
       "url": "https://www.hankyung.com/feed/economy",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 15,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-poli",
       "label": "한국경제 · 정치",
       "tab": "kpol",
       "url": "https://www.hankyung.com/feed/politics",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 3,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-intl",
       "label": "한국경제 · 국제",
       "tab": "world",
       "url": "https://www.hankyung.com/feed/international",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 7,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "sbs-econ",
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 8,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "added": 5,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 23,
-      "added": 5,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
+      "count": 33,
+      "added": 16,
+      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
       "error": ""
     },
     {
