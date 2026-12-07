@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-07T02:40:59+09:00",
-  "lastSuccessAt": "2026-12-07T02:40:59+09:00",
-  "rawFolder": "data/raw/2026-12-07_0240",
+  "lastRunAt": "2026-12-07T11:55:32+09:00",
+  "lastSuccessAt": "2026-12-07T11:55:32+09:00",
+  "rawFolder": "data/raw/2026-12-07_1155",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 7,
-  "newArticles": 220,
-  "duplicatesSkipped": 277,
-  "totalArticles": 16183,
+  "sourcesSucceeded": 10,
+  "newArticles": 338,
+  "duplicatesSkipped": 315,
+  "totalArticles": 16421,
   "tabCounts": {
-    "ma": 807,
-    "kfood": 739,
-    "kpol": 5204,
-    "kecon": 6538,
-    "world": 3009
+    "ma": 817,
+    "kfood": 747,
+    "kpol": 5296,
+    "kecon": 6637,
+    "world": 3038
   },
   "sources": [
     {
@@ -22,9 +22,9 @@
       "url": "https://news.google.com/rss/search?q=%22M%26A%22%20OR%20%EC%9D%B8%EC%88%98%ED%95%A9%EB%B3%91%20OR%20%EA%B2%BD%EC%98%81%EA%B6%8C%EB%A7%A4%EA%B0%81%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 99,
-      "added": 5,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "count": 100,
+      "added": 11,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 5,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "added": 9,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -48,7 +48,7 @@
       "skipped": false,
       "count": 100,
       "added": 82,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 82,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "added": 95,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 36,
-      "added": 25,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "count": 37,
+      "added": 27,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -80,36 +80,36 @@
       "label": "한국경제 · 경제",
       "tab": "kecon",
       "url": "https://www.hankyung.com/feed/economy",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 41,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
+      "error": ""
     },
     {
       "id": "hk-poli",
       "label": "한국경제 · 정치",
       "tab": "kpol",
       "url": "https://www.hankyung.com/feed/politics",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 35,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
+      "error": ""
     },
     {
       "id": "hk-intl",
       "label": "한국경제 · 국제",
       "tab": "world",
       "url": "https://www.hankyung.com/feed/international",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-06T11:50:06+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 21,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
+      "error": ""
     },
     {
       "id": "sbs-econ",
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 5,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "added": 9,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 33,
-      "added": 16,
-      "lastSuccessAt": "2026-12-07T02:40:59+09:00",
+      "count": 37,
+      "added": 8,
+      "lastSuccessAt": "2026-12-07T11:55:32+09:00",
       "error": ""
     },
     {
