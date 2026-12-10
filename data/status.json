@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-10T08:54:44+09:00",
-  "lastSuccessAt": "2026-12-10T08:54:44+09:00",
-  "rawFolder": "data/raw/2026-12-10_0854",
+  "lastRunAt": "2026-12-10T19:01:59+09:00",
+  "lastSuccessAt": "2026-12-10T19:01:59+09:00",
+  "rawFolder": "data/raw/2026-12-10_1901",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 10,
-  "newArticles": 367,
-  "duplicatesSkipped": 279,
-  "totalArticles": 16840,
+  "sourcesSucceeded": 9,
+  "newArticles": 322,
+  "duplicatesSkipped": 233,
+  "totalArticles": 16665,
   "tabCounts": {
-    "ma": 894,
-    "kfood": 733,
-    "kpol": 5408,
-    "kecon": 6842,
-    "world": 3078
+    "ma": 888,
+    "kfood": 732,
+    "kpol": 5287,
+    "kecon": 6792,
+    "world": 3084
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 26,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 17,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 10,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 37,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -44,12 +44,12 @@
       "label": "구글뉴스 · 한국 정치",
       "tab": "kpol",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%ED%9A%8C%20OR%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%8B%A4%20OR%20%EC%97%AC%EC%95%BC%20OR%20%EA%B5%AD%EC%A0%95%EA%B0%90%EC%82%AC%20when%3A2d&hl=ko&gl=KR&ceid=KR:ko",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 100,
-      "added": 92,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-10T08:54:44+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 429 (Too Many Requests)."
     },
     {
       "id": "g-kecon",
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 95,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 96,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 30,
-      "added": 25,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "count": 37,
+      "added": 28,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -83,8 +83,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 45,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 47,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -95,8 +95,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 27,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 49,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 14,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 19,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 16,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "added": 18,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 37,
-      "added": 17,
-      "lastSuccessAt": "2026-12-10T08:54:44+09:00",
+      "count": 39,
+      "added": 11,
+      "lastSuccessAt": "2026-12-10T19:01:59+09:00",
       "error": ""
     },
     {
