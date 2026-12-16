@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-16T13:08:59+09:00",
-  "lastSuccessAt": "2026-12-16T13:08:59+09:00",
-  "rawFolder": "data/raw/2026-12-16_1308",
+  "lastRunAt": "2026-12-16T18:38:50+09:00",
+  "lastSuccessAt": "2026-12-16T18:38:50+09:00",
+  "rawFolder": "data/raw/2026-12-16_1838",
   "sourcesTotal": 11,
   "sourcesSucceeded": 10,
-  "newArticles": 375,
-  "duplicatesSkipped": 267,
-  "totalArticles": 16541,
+  "newArticles": 282,
+  "duplicatesSkipped": 364,
+  "totalArticles": 16586,
   "tabCounts": {
-    "ma": 811,
-    "kfood": 742,
-    "kpol": 5352,
-    "kecon": 6682,
-    "world": 3069
+    "ma": 814,
+    "kfood": 735,
+    "kpol": 5368,
+    "kecon": 6705,
+    "world": 3080
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 16,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 17,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 20,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 15,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 83,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 73,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 92,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 78,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 32,
-      "added": 25,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "count": 36,
+      "added": 21,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -83,8 +83,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 46,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 48,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -95,8 +95,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 37,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 12,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "skipped": false,
       "count": 50,
-      "added": 31,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 9,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 12,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 8,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
@@ -131,8 +131,8 @@
       "ok": true,
       "skipped": false,
       "count": 31,
-      "added": 13,
-      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "added": 1,
+      "lastSuccessAt": "2026-12-16T18:38:50+09:00",
       "error": ""
     },
     {
