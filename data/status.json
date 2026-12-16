@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-16T00:49:20+09:00",
-  "lastSuccessAt": "2026-12-16T00:49:20+09:00",
-  "rawFolder": "data/raw/2026-12-16_0049",
+  "lastRunAt": "2026-12-16T13:08:59+09:00",
+  "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+  "rawFolder": "data/raw/2026-12-16_1308",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 7,
-  "newArticles": 223,
-  "duplicatesSkipped": 271,
-  "totalArticles": 16479,
+  "sourcesSucceeded": 10,
+  "newArticles": 375,
+  "duplicatesSkipped": 267,
+  "totalArticles": 16541,
   "tabCounts": {
     "ma": 811,
-    "kfood": 740,
-    "kpol": 5337,
-    "kecon": 6668,
-    "world": 3039
+    "kfood": 742,
+    "kpol": 5352,
+    "kecon": 6682,
+    "world": 3069
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 15,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "added": 16,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "skipped": false,
       "count": 100,
       "added": 20,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 65,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "added": 83,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 79,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "added": 92,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 41,
+      "count": 32,
       "added": 25,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -80,36 +80,36 @@
       "label": "한국경제 · 경제",
       "tab": "kecon",
       "url": "https://www.hankyung.com/feed/economy",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-15T15:12:45+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 46,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "error": ""
     },
     {
       "id": "hk-poli",
       "label": "한국경제 · 정치",
       "tab": "kpol",
       "url": "https://www.hankyung.com/feed/politics",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-15T15:12:45+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 37,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "error": ""
     },
     {
       "id": "hk-intl",
       "label": "한국경제 · 국제",
       "tab": "world",
       "url": "https://www.hankyung.com/feed/international",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "count": 0,
-      "added": 0,
-      "lastSuccessAt": "2026-12-15T15:12:45+09:00",
-      "error": "Response status code does not indicate success: 403 (Forbidden)."
+      "count": 50,
+      "added": 31,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
+      "error": ""
     },
     {
       "id": "sbs-econ",
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 5,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "added": 12,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 24,
-      "added": 14,
-      "lastSuccessAt": "2026-12-16T00:49:20+09:00",
+      "count": 31,
+      "added": 13,
+      "lastSuccessAt": "2026-12-16T13:08:59+09:00",
       "error": ""
     },
     {
