@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-23T10:50:05+09:00",
-  "lastSuccessAt": "2026-12-23T10:50:05+09:00",
-  "rawFolder": "data/raw/2026-12-23_1050",
+  "lastRunAt": "2026-12-24T01:20:05+09:00",
+  "lastSuccessAt": "2026-12-24T01:20:05+09:00",
+  "rawFolder": "data/raw/2026-12-24_0120",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 10,
-  "newArticles": 255,
-  "duplicatesSkipped": 391,
-  "totalArticles": 16221,
+  "sourcesSucceeded": 7,
+  "newArticles": 266,
+  "duplicatesSkipped": 224,
+  "totalArticles": 16114,
   "tabCounts": {
-    "ma": 797,
-    "kfood": 679,
-    "kpol": 5264,
-    "kecon": 6490,
-    "world": 3119
+    "ma": 794,
+    "kfood": 669,
+    "kpol": 5233,
+    "kecon": 6460,
+    "world": 3084
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 11,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "added": 13,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 8,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "added": 12,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 77,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "added": 91,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 87,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "added": 84,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 37,
+      "count": 32,
       "added": 23,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -80,36 +80,36 @@
       "label": "한국경제 · 경제",
       "tab": "kecon",
       "url": "https://www.hankyung.com/feed/economy",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 19,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-23T10:50:05+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-poli",
       "label": "한국경제 · 정치",
       "tab": "kpol",
       "url": "https://www.hankyung.com/feed/politics",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
+      "count": 0,
       "added": 0,
       "lastSuccessAt": "2026-12-23T10:50:05+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-intl",
       "label": "한국경제 · 국제",
       "tab": "world",
       "url": "https://www.hankyung.com/feed/international",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 12,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-23T10:50:05+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "sbs-econ",
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 13,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "added": 27,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 30,
-      "added": 5,
-      "lastSuccessAt": "2026-12-23T10:50:05+09:00",
+      "count": 29,
+      "added": 16,
+      "lastSuccessAt": "2026-12-24T01:20:05+09:00",
       "error": ""
     },
     {
