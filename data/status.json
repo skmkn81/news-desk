@@ -1,18 +1,18 @@
 {
-  "lastRunAt": "2026-12-28T00:53:52+09:00",
-  "lastSuccessAt": "2026-12-28T00:53:52+09:00",
-  "rawFolder": "data/raw/2026-12-28_0053",
+  "lastRunAt": "2026-12-28T10:45:37+09:00",
+  "lastSuccessAt": "2026-12-28T10:45:37+09:00",
+  "rawFolder": "data/raw/2026-12-28_1045",
   "sourcesTotal": 11,
-  "sourcesSucceeded": 10,
-  "newArticles": 315,
-  "duplicatesSkipped": 313,
-  "totalArticles": 15279,
+  "sourcesSucceeded": 7,
+  "newArticles": 200,
+  "duplicatesSkipped": 274,
+  "totalArticles": 15369,
   "tabCounts": {
-    "ma": 696,
-    "kfood": 650,
-    "kpol": 4943,
-    "kecon": 6110,
-    "world": 3020
+    "ma": 708,
+    "kfood": 659,
+    "kpol": 4972,
+    "kecon": 6169,
+    "world": 2996
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 10,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "added": 12,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 11,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "added": 9,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 94,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "added": 53,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "skipped": false,
       "count": 100,
-      "added": 81,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "added": 93,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
       "skipped": false,
-      "count": 24,
+      "count": 21,
       "added": 18,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -80,36 +80,36 @@
       "label": "한국경제 · 경제",
       "tab": "kecon",
       "url": "https://www.hankyung.com/feed/economy",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 41,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-28T00:53:52+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-poli",
       "label": "한국경제 · 정치",
       "tab": "kpol",
       "url": "https://www.hankyung.com/feed/politics",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 12,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-28T00:53:52+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "hk-intl",
       "label": "한국경제 · 국제",
       "tab": "world",
       "url": "https://www.hankyung.com/feed/international",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "count": 50,
-      "added": 22,
+      "count": 0,
+      "added": 0,
       "lastSuccessAt": "2026-12-28T00:53:52+09:00",
-      "error": ""
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "id": "sbs-econ",
@@ -119,8 +119,8 @@
       "ok": true,
       "skipped": false,
       "count": 29,
-      "added": 20,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "added": 11,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "skipped": false,
-      "count": 25,
-      "added": 6,
-      "lastSuccessAt": "2026-12-28T00:53:52+09:00",
+      "count": 24,
+      "added": 4,
+      "lastSuccessAt": "2026-12-28T10:45:37+09:00",
       "error": ""
     },
     {
