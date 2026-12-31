@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generatedAt": "2026-12-31T01:50:31+09:00",
+  "generatedAt": "2026-12-31T11:00:07+09:00",
   "keepDays": 30,
   "tabs": [
     {
@@ -24,14 +24,2646 @@ window.NEWS_DATA = {
     }
   ],
   "tabCounts": {
-    "ma": 761,
-    "kfood": 645,
-    "kpol": 5030,
-    "kecon": 6308,
-    "world": 3098
+    "ma": 768,
+    "kfood": 643,
+    "kpol": 5056,
+    "kecon": 6383,
+    "world": 3105
   },
-  "total": 15708,
+  "total": 15821,
   "articles": [
+    {
+      "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%",
+      "preview": "올해 소비자물가 상승률이 중동전쟁에 따른 고유가 등의 영향으로 3년 만에 가장 높은 수준을 나타냈습니다.정부는 석유 최고가격제가 올해 소비자물가…",
+      "source": "SBS",
+      "date": "2026-12-31T01:57:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917946",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'딸깍' 한 번에 월 25만 원 쏠쏠…앱테크까지 대신한다?",
+      "preview": "경품 행사에 응모하는 일까지 요즘은 AI가 대신 해주는데요.최근 AI 비서를 활용해 경품 받는, 이른바 'AI 앱테크'가 관심을 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:57:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917305",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한국수산업경영인중앙회 김성범 의원 ‘국정감사 우수 국회의원’ 선정",
+      "preview": "",
+      "source": "제주일보",
+      "date": "2026-12-31T01:56:36Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6SnhXMlVtbmdXX2FWQ21ReUlzaXdHSFlOMjFuOENSVExxM2FPRlFSRlFueEZTZTJLYXdIT256MkZfV2lBZUF5Y0gyUFdBai1GcF9JQUNwVnpFWHMxR1BOMU1OWTNsRFctREdnbA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "박종복 은행연합회장 “중동부 유럽·아세안 새 시장 개척해야”",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:50:44Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fZzFVTV9KcU1LR19zNXdFM0lPak10S1VJcU5nNFUyMXRxQnYxSG1XX1ZlU0M1VW1mMGN3dGJTM3R2UjBBM1ptMG80eXZkOHFLVHRHZnZRRHo4Zw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "새해 은행 대출 문턱 낮아진다…KB·하나 대출 제한 완화",
+      "preview": "▲ KB국민은행 여의도영업부새해 주요 은행들이 대출 제한 조치를 잇달아 완화하면서 실수요자들의 대출 문턱도 다소 낮아질 것으로 보입니…",
+      "source": "SBS",
+      "date": "2026-12-31T01:50:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917961",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+      "preview": "▲ 스마트플레이스에 AI 비서 '버드' 연동네이버가 개인용 인공지능 에이전트 '버드' 활용 범위를 쿠폰 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:50:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917940",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "정용진 회장, 트럼프 신년 행사 참석…미 첨단산업 투자 논의",
+      "preview": "▲ 아소 마사히로 PACM 시니어 파트너, 정용진 회장, 제리 쉬 대만 킨포전자 회장정용진 신세계그룹 회장이 31일 도널드 트럼프 미…",
+      "source": "SBS",
+      "date": "2026-12-31T01:49:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917960",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "‘국회 탄핵소추단 회의’",
+      "preview": "",
+      "source": "매일경제",
+      "date": "2026-12-31T01:48:13Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0YWxwbV9LMV9tU1hDNlE5eXpNSVNGN1FvS2VmZmZmX2hUaWVoYjFrRkhBalNfQXI2cUlSdzdzbUlLUjJmT0FuZHlYM29IbGVxMnV1T2tn?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "대리점 17% \"본사 불공정행위 경험\"…자동차판매업 최다",
+      "preview": "▲ 공정거래위원회국내 대리점 6곳 중 1곳은 본사로부터 불공정행위를 경험한 것으로 나타났습니다.특히 자동차판매업은 이 비율이 60%를…",
+      "source": "SBS",
+      "date": "2026-12-31T01:47:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917932",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[국회] 임미애 의원, “ 한국마사회 · 산림조합중앙회 등 공공기관 12 곳 경북 이전 환영 ”",
+      "preview": "",
+      "source": "월간친환경",
+      "date": "2026-12-31T01:46:28Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUYTVrbkxXQXdiUnY1WlcxSTJuMkI5TWVLbGhaTHN4U29TNXlNUVN4T2k3b1c1RTN0LWtFeVlGNVYyemxoUmRWWXlDVDROSm10TFQ5UTBtelA2VFo4cDliNlc1VXdoR190amlaU0VIX3hwUQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "골프장 캐디피도 카드·간편결제로…공정위, 표준약관 개정",
+      "preview": "▲ 위 사진은 기사 내용과 관련이 없습니다.현금 지급이 관행이던 골프장 캐디피를 신용카드나 간편결제 등으로도 지급할 수 있도록 결제수…",
+      "source": "SBS",
+      "date": "2026-12-31T01:46:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917937",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "KT AI 서비스 '이음큐브', KTX 열차 조회·예매·결제 지원",
+      "preview": "▲ 지난 14일 서울 광진구 파이팩토리에서 열린 대국민 인공지능 서비스 '모두의 AI' 출시 행사에서 박윤영 KT 대표…",
+      "source": "SBS",
+      "date": "2026-12-31T01:45:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917927",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국힘, '교복 집회' 학생 사찰 의혹 맹공…진상규명 TF 꾸린다",
+      "preview": "",
+      "source": "매일일보",
+      "date": "2026-12-31T01:44:23Z",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zSDJtalVJZklUYnBJOGhYSmFsYjdFaHhvUjdMdVBwY3JWTnZxOG9HYlpFVmMtZGlZb190QUZ3THp2LWlzWFZLZE9QR3RtNWlWcFJYOFRSOGZWR3hLcTNyd3JNZkM?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후",
+      "preview": "▲ 국토교통부국토교통부는 2차 지방 이전 대상인 공공기관 174개 중 140개 기관과 그 이전 지역을 관보에 고시했다고 오늘 밝혔습니…",
+      "source": "SBS",
+      "date": "2026-12-31T01:44:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917922",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "본회의 통과한 '일몰법'마저 위기…필리버스터 두고 여야 대치중",
+      "preview": "",
+      "source": "아시아경제",
+      "date": "2026-12-31T01:43:21Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4NGx5UWhyQU5BUy1kTWJfeHZHcHRsa1lxd3hhcTBhaE4yb1F0STJwaVE4aU1Oc0NSZEgyckoydDBUUHVSc3BVcl82LS1mTTFZMFBKOVBxUXpRU1Jmd3RPQQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "새해 혼인신고 부부에 100만 원…지방 국립대 신입생 등록금 무료",
+      "preview": "새해 혼인신고를 하는 부부에게 소득과 관계없이 100만 원의 혼인지원금이 지급되고 비수도권 국립대 30곳의 신입생에게는 의약학 계열을 제외하고 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:43:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917929",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한국소비자원 신임 원장에 윤영미 '소비자와함께' 상임대표",
+      "preview": "▲ 윤영미 18대 한국소비자원 원장한국소비자원은 제18대 신임 원장에 윤영미 '소비자와함께' 상임대표가 임명됐다고 오늘…",
+      "source": "SBS",
+      "date": "2026-12-31T01:41:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917921",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한은 \"소비자물가, 내년 1월 3% 내외 높은 오름세 지속 전망\"",
+      "preview": "▲ 발언하는 이지호 한은 부총재보한국은행은 오늘 \"내년 1월 소비자물가가 3% 내외의 높은 오름세를 지속할 것\"이라고 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:41:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917923",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[사설]코스피 거래대금 세 배 늘었는데…기업 자금 조달 기능은 뒷걸음",
+      "preview": "",
+      "source": "아시아경제",
+      "date": "2026-12-31T01:35:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWamUzX2o0NGRMTTRVU1FvcS1Gc3U4ZXlkTmg1RmRNS1k3ZE43LS1lbGhrLTR2VFhqRE1WMmg0OHF4OUQ5aWZ5c1QxMnNaWVNWSXRRRzRiTEVuNHNLNHhNVA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "preview": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "source": "BBC",
+      "date": "2026-12-31T01:34:18Z",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[단독] RGA재보험 한국 대표에 이은화",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:33:44Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOE9KMjdiazFzYmEwS3hFRFVlV1k5UUhfM01YVEpaODJWWlFHUHBWa185bFRabUFpdHBGRGJxYXhxTk9TZFZ3aExHM1ZhWDQ2VWtJVGJLcUVqUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "금융당국, 내년 1분기 AI 금융서비스 시험 운영 추진",
+      "preview": "금융당국은 내년 1분기 중 AI 금융서비스 시험에 참여할 기업을 모집하고 심사를 거쳐 시험 운영에 착수할 계획입니다.먼저 본인 계좌 간 이체와 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:32:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917743",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "김민석과 한민수의 조우... 국회 기자가 긴장한 순간",
+      "preview": "",
+      "source": "OhmyNews",
+      "date": "2026-12-31T01:31:43Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MLUxNVmoxeDBBRlMzMlpqZ1ZMbnc4X19LOS1SNWdVZUNycUxBSTMwUkZMNURwcTdHNVBZdHh5Uk9OV2s3WW9VODBObV9DVkkzbElYUG9kQU9LM0RYa1dLc0ZxLWJTc3F4MERveHVFeS1hY1VYUHBYeA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "중견기업 800곳 조사…내년 1분기 경기전망 86.4",
+      "preview": "한국중견기업연합회가 중견기업 800곳을 조사한 결과, 내년 1분기 경기전망지수는 86.4로, 직전 분기보다 4.1포인트 떨어졌습니다.이 지수는 …",
+      "source": "SBS",
+      "date": "2026-12-31T01:28:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917740",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한병도 “마지막 국회 떠나지 않아…‘민생 법안’ 처리 무산 막을 것”",
+      "preview": "",
+      "source": "아시아투데이",
+      "date": "2026-12-31T01:27:08Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzekl0Ykd1Vk1VTW5NOGRYTEhxdEl5MjZGSVRCRXZLZHNRLTI4T0I0YllrSVVYRi1JdzlXQzFGUVZPTVJWcGVtT3hPWnJpNmV5bmYxQkdiTWMxTlBSRTJSdjdZNHpLaTNwXzA4NUpB?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "11월 산업생산 전월 대비 0.6%↑…한 달 만에 반등",
+      "preview": "11월 산업생산이 한 달 만에 반등했지만, 소매판매는 두 달 연속 줄었습니다.국가데이터처에 따르면 11월 전체 산업생산은 10월보다 0.6% 늘…",
+      "source": "SBS",
+      "date": "2026-12-31T01:27:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917739",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 확대 모색",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:26:02Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yS2UwbnJOMW56c2hyV09wWTVpcFJuUTh4MThtOF9xRzdNc0R5WE5TUEhnaGNXLWVzRjF6SVhxemxZb0ZsWjU1dXBleGx6dHVZX0VaZ2hNek9GUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "헌재, 조희대 쪽에 ‘이재명 사건 신속처리 왜?’…국회 쪽엔 소추사유 보강 요구",
+      "preview": "",
+      "source": "한겨레",
+      "date": "2026-12-31T01:26:00Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVVU2Q2xkS1VnMEpCUWx6UTllc3cxLU5ScnVPRms5c3BBNWNReHZXM0FqbjdpcjZYNkZvbHpoX0Rla2VzbXZIcjRycGFKSVE5aUpQMm9fNmd4bklhQjRzaXFwTkpPYjRPeTFhampFblBMUQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "네이버·두나무 M&A 불발 일파만파…20조 종합금융 플랫폼 급제동",
+      "preview": "",
+      "source": "ESG경제",
+      "date": "2026-12-31T01:25:50Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAySmt4N1VZY3FUN0FCX0ZTSGYzbDJ4SEhzeGVoN1poVFFEVmVfUXZ3X21OaUtUR3Y3WEpHbVpac29jdEVTams4NmgzQWtRdTdXQ0RrVDc3WVczbTUzTkdUTlFCdmplNEtNY2E1MQ?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "원·달러 환율, 1333.0원대 초반 등락",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-31T01:24:18Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JVVZveHU1cUE2Q1h2SWFscWNFNm9mRW16RUs1bExuMU54M2ljVnFpMkVpemxKbDFtcUhfRE5fRVVfazNBeFVJaktSajl5WVNLSXJrWlo3a3VZRUdzYUZsVtIBeEFVX3lxTE9FakdSMkxNTEpRQ1FMYl9VQTdvWmw1bHUyR1V4aW83NzFSWmlPRnJtbFRtbnpkS3BncDZNQTcyVEEwNHpzc3BOSTFjMGJrd3RBNEtqWmNOalp2VjV3YTQyY3p1RkZZb2d6NFlNMF9Rem50N25rVnBaZg?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+      "preview": "▲ 지난 23일 서울 중구 한국은행 앞에서 열린 한국은행 이전 반대 및 중앙은행 독립성 사수 투쟁집회에서 한국은행 노동조합원과 직원들…",
+      "source": "SBS",
+      "date": "2026-12-31T01:24:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917652",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 올해 마지막 날까지 필리버스터 대치…일몰 법안 연내 처리 '안갯속'",
+      "preview": "",
+      "source": "전자신문",
+      "date": "2026-12-31T01:21:09Z",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04eFhSSGZVZkFfQ1NSVk9GQnlOc1B6UzRMZkF1ZFNIa0JmLTdIQXBXakYxVmt5Z2NiTlMycndabFlBU0NtaGJYWHFZWlJQZw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[심층분석] 2027 달러·금리·환율 그리고 한국 경제",
+      "preview": "",
+      "source": "수도시민경제",
+      "date": "2026-12-31T01:18:28Z",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91N3JqZXBtSkVYVnVDVkJiOXd0VnhGYnNJekRNeTFFMkxBWTVfbHVOOVE5Z083TmZ4dTZLdnhKVUg4dlRaT0twVzQxVzA0RFBYTEFJ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "코스피, 22.9% 뛰며 G20 상승률 1위…코스닥은 15.8% 뒷걸음질",
+      "preview": "",
+      "source": "글로벌이코노믹",
+      "date": "2026-12-31T01:14:53Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWVERzIyaTVRV0kzUndVQVpMTEhMNUU3Nkc3VWdxeG1JV1NUZ01BMk5Wc0gzYVc5eGZMZUhsbWEwYzY2UFJkMnVEbXZfaGpIemxQYWE2VFJ2Q2ptNS0yRGptcHR5Nkt1S1U1VVhsWjByZ3AxeWlGVEhReWhvWl8wSHhlam8?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 경제 10대 뉴스] AI가 띄운 한국 경제, 물가와 이자에 짓눌린 가계",
+      "preview": "",
+      "source": "대한데일리",
+      "date": "2026-12-31T01:12:45Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNEFQM2FCeXpENXIwWXRzS01KaEVRUTdWcXlDQ2laTVkwcDNfSUhkWUliSEFZTGctYjVGcDBEbktSSUlsY1ZKaG1MTk9GWDhCanJGcWxER1ZSRHJRbW1KX1JwNXh4TEhsTGhr?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "물가 못 잡은 美 중앙은행…고용 악화 감수하고 금리 올리나",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:10:57Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTDdXQTR6dXA3bDVuNHdwNWNPSUw5b2RoQkotNHF3c2dPSjJOajQ5NTdmQlBVcXZJQjVlUGlyd21RWEpOLWdHS29EUnBRSnVjZDNYdWpIdnFXUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "박상웅 의원, 국민의힘‘2026 국정감사 공로의원’수상",
+      "preview": "",
+      "source": "의령신문",
+      "date": "2026-12-31T01:10:45Z",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zX1dvZzBTcTdvTnBWU2FBbnB0X1dqaEo1SWpzMTEwYmlDTTlINW5LRGtPU3dlZ3FEQTVES2hoLTJwU2pCNXRIWjRRSlNyMUpmdE5J?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[세종 24시] 조상호 시장, ‘세종시법 개정 연내 처리’ 국회 결단 촉구",
+      "preview": "",
+      "source": "시사저널",
+      "date": "2026-12-31T01:05:51Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oM1pFTFZiRklITHRQS3k5bUdHX3ZQMG5GeEtjQUwzWkFGaC00S216TlhPSlg0ZGUwUXFXYnVBYnBPajZYc1Mtd01STm5vVWVHVFY2VF9razNEU2VpOVUyN3JHVnd0SFZnaUs3OXBiUdIBc0FVX3lxTE1GeVAxSko2RUtneld4eWFZcXBxMHZpeTZDaFoyRTUwR1dEdm5RUERVODVnLW5KTWgtQWdKZTdabGZnTng3Z2N6aXNZUWdxOHZORms4ZlVoaExKVVo0Z1Y2TlpzQzlqczNSbDJ4MFFJU2xEbVU?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "“내년 증시 주도주는 반도체”…개인 투자자 75% 코스피 강세 전망",
+      "preview": "",
+      "source": "서울경제",
+      "date": "2026-12-31T01:04:28Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSGppUHh4SkloQVNjMS1pbjE3Nl9fTUx0bTlsei1GRUF5ei1rOW12REU2QS1oM2xha0NPZmlOYUxPNU9Qd2kwZURPOHZFQWxRUUHSAVNBVV95cUxPVHN2R1J6aE8wNmhUZnhZRjR5dmFBT1p5bUdZX3FvakRmSDF6Z0dvY3VCTWNhdTJuT2NmMjBIUW9pWmFxVU5INGh1cTNUZVhNZHpWaw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국회 제도개선 추진단, 민생 효능 국회 구현 성과 ‘쏠쏠’",
+      "preview": "",
+      "source": "전국매일신문",
+      "date": "2026-12-31T01:02:44Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMmQ5cWRfTFFmMllTbmNEbXYzVlJ0TzhuVWxfSTFoMGY3ek1lV3hhMV9xUU1WaHF0d3U3ek9SdC1xcXR0M0czM3ZGWnJrbzdiMTZ5NVAyNzlRemg3WExKVzhPbkpmdlROMTVlWENR?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "캐디피도 카드·간편결제로…공정위, 골프장 표준약관 개정",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:01:54Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDRTM5eDNlOVhYWmdaRmFuUUw4enM3WThOQy1lSUJ4M285cm9JLXZJZkp1WVhGc1pOYjhIWGRFRGh1OXlFc2ZjN29FZUsyWE5mTUZibGVJV1Fhdw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "코스피 일평균 거래대금 30조 육박…G20 상승률 1위",
+      "preview": "",
+      "source": "기독일보",
+      "date": "2026-12-31T01:00:46Z",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pUGtObmlkb2lpSF93QmF4bmlFeTV2Ty1ScERPemxqRUg0Vm5BSENJcHR6YVo1bncyMjI2RlNkSmxyUDNGLXVFNHE5eGV3bUdUdnZvMjBFa9IBXEFVX3lxTE1oRDBWWFlGdFdpd1BOaFRhM05qV0VCWmRvUTFGa1J3M0xZc3dSNWZOQV9waThJUkRYY2RpSXdjeFhHeThhd2RHZnRodFVCYmxta3VPeUExUE9WVmpo?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "코스피·코스닥 상장기업 정보보호 현황 확인 가능해요",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-31T01:00:12Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0lYZERiQW9jYkR3Z0U5Vkt4dEhKLVkydEJBZTItYlJHeTJzX3JUbksxb2hYZ0FJUEsxVnRpcC1hcTdtQ2c5V1ZNMDhJN1R1QjhkdnUzV1B2c1UzSkRteXotYjZpaWRLcTJibHc5ZnhZLVk3OGtSdTFjMG1QTWJPcA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"차량 수리비 20% 안 넘네\"…피해자만 연 1조원 덤터기",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T01:00:01Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2RzdVbWg0TkpMUjN3M2NnZ1RVei0wcDk2eUNSczhvcDV6MlQ5am1FZDdaeUY2WkV2LTQ2dnpWLWZxSTEwR3oyN18yM1ZCZWxFazNCTG5SdU1MUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식",
+      "preview": "",
+      "source": "서울파이낸스",
+      "date": "2026-12-31T01:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "박성민 의원, 국민의힘‘2026 국정감사 우수의원’ 선정!",
+      "preview": "",
+      "source": "뉴스데일리",
+      "date": "2026-12-31T00:59:47Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9keEx6Ty1mOS11N055dDNHSkJKZTFCNm5QQko4cnRGclE1Y0Q5Q1pZV2NvbWpPZFVOdUxlUW1tMWZkWnZybHljWlZnUTJ6ZjlQUGZBU1hHRGNrcms2YTBJTTJFcEN4RnFBcWNF?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "올해 코스피 올랐는데 개미들은 망연자실",
+      "preview": "",
+      "source": "중소기업신문",
+      "date": "2026-12-31T00:59:27Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNFZtM2dib0wtNkZydE4tQkNwWmFVckM1UnJ0ZTd5T2hkaVA4bzd5bUx0OXZUMFFRS2Z3MldDWjQ0cGI4VklxSGpwMlREXzNQSnpvZ0NNcWhqbXNYWEpINXRkV0gwRmtUVm1Rdg?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "북구, 국회도서관 분관 유치 서명운동 참여자 ‘10만 명’ 돌파",
+      "preview": "",
+      "source": "무등뉴스",
+      "date": "2026-12-31T00:56:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sdWVzckJSa1gyTnJxdVFBb3RDSHhwZDNVZHJUaFVCTk81a0tySjdKLUE0OTYzQ2VPVmpNUkkzLWd2NjFETmVLbUUybWN0V0lFcVZpNXFFY0VuN0s3UHdWbkg4bVNwVWs?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"이순채처럼\"…AI 시대에 '사람 투자' 성공한 종목은? [분석+]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T00:54:41Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53cFBhVVNXMFRaeTEzNXJlVC1oVW0yQkQteHpSRHN6djhMNzR2bnlYSXpJWlNuNFU0VnZOelY2TG40dkd1ZzRiT2lNNVlXZnlwdVFiVFNwZVZJdw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국회 제도개선 추진단, 운영·조직 혁신 성과…'민생효능 국회' 속도",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-31T00:48:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yTkptU19YUUo2clJlYTNsRG5vMmtSMUlWdElob3ZhaTlSdnZ2NEwwNV9jUDBsR2dSdl9weHMyQzd1a0owU2wzMEF5OTBacmM3cE9xRG16d3ZJa3hm?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "관세청, K-푸드 수출 통관 지원 ‘품목분류 가이드북’ 발간",
+      "preview": "",
+      "source": "물류신문",
+      "date": "2026-12-31T00:46:52Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySFZQU2RLTVJvaW9VRGwtMkNjMFlLcFdBRVdoekE4Q0RLN1ZmU0tPUXBVMFhsc1BWdFhIenVKVEdUNmZRUl8xMkpkRFVoRHItWkppclo4eGNubkdpdURsUlV0aGJoWG5Ib0dF?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[이 시각 국회] 송석준 외교통일위원장, 현안 점검…쿠바 정세發",
+      "preview": "",
+      "source": "전국매일신문",
+      "date": "2026-12-31T00:46:50Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSm1IZldUeC0xTzdWaFVBSlhIZjNFeUFBc3NZSjE5cGM1dzhiejZ6VE9aSlhfU1RhVUQ2YmVKWW04OEx3ak5wUWI0UEFIQURhVGhURklheFNqaDFTcC1xUGdxSU83THlVUWNTbUtn?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국회의장측 ＂이미 의결된 일몰법안도 본회의 산회해야 공포가능＂",
+      "preview": "",
+      "source": "울산종합일보",
+      "date": "2026-12-31T00:46:11Z",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93aGNLQTVwN3ZFOEg3SjNOZXNZV0Iwd0cyelM3aVVza3BGVVNhU09QSlF1eFhUUlR5Qk9aWlVNZDJScVhETy1CZEVKa3dUdFI0MjJBV1djdFN6aWZ3NnpVazZSS3JMZDg1N21UVEhVQlA0bWM?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"내가 왕년엔 9000이었는데\"…결국 제자리 찾아간 코스피",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-31T00:45:14Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OUU1PQ2lBUjFSMEFUYm1OdFZPeFJtSEZtRFAwQ0REd2R3VkFSRERqclY4aFpqNXEtYXZJZmhYb25RZFVYVy0xcGUzX0EtcGtDck1OQnREOVROQnlBd3ZpatIBeEFVX3lxTE5sZ3F1YU5KdlBEQ0RobmFCcE0tOV9NQmxuVUpReG5WVEFqYk9XRkMwMktiVUc0U1UtSkpoc2JNN1c1SVBIOVREdl82N2pXdUpOMktfODlncElwa3dEX19tMnd4M2J5ZG5TWHh2UG1sbnpaVXQxTHN2TA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[친절한 경제] 43% 세일 \"진짜 할인 맞아?\"…'할인율 뻥튀기' 업체 적발",
+      "preview": "목요일 친절한 경제, 한지연 기자 나와 있습니다. 한 기자, 화장품을 팔 때 할인율을 부풀린 업체들이 적발됐다고요? 달바나 닥터지, 바닐라코 같은 유명 화장품 브랜드들이 할인 전 가격을 가짜로 써놓고 할인율을 뻥튀기했습니다.\"이거 진짜 할인 맞아?\" 의심해 보신 분들 그 예감 맞았습니다.달바는 미스트 세럼 2개를 3만 3천900원에 팔면서 위에 적은 5만 9천800원에 줄을 쫙 긋고 빨간 글씨로 43%라고 써놨습니다.와 43%면 안 살 수가 없잖아요.그런데 공정거래위원회가 조사해 봤더니, 5만 9천800원은 실제로 팔던 가격이 아니...",
+      "source": "SBS",
+      "date": "2026-12-31T00:43:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917307",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "관악구 청년 사랑방 '신림동쓰리룸'…올해 이용객 4만명 돌파 [구청 브리프]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T00:41:55Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qRDd5RmttenpwM0ludS1lY1JWMDY0bWZjaTlYYTg0Z25MbzFWWUptck9nSE50UmZ4bHZka2YyaG1TYUNiWUNnNzhwbmZYYmVORm9oV0xzSFhwdw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "2027년 코스피 ‘4300~9천피’…반도체·금리 변수에 엇갈린 전망",
+      "preview": "",
+      "source": "산경투데이",
+      "date": "2026-12-31T00:41:21Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQzFIdUNsVTJuWUN4Z2FGUE1DaGZDNHk4ZElWT3g4b1JxemVueV9uTzNhcFZxb1dmOWpveXg4Ml92QlJzSmVZZTVoeGhxaTdCa29aejJ0MGJIZ3l0TVRjMWVMeTNKZ1ljd21TbFNsWW3SAXRBVV95cUxOeTJWOFUtR3QyZXNOc25mbFFlSmVvSlpDdlVpU1NMM0Y4RGN4TUJxUmM5cC1QUFhSVkdKU3hUTExyeF80ZGZTeFZVTVREZGswMXlSbzAzRUpOT3AxZFB2OXByaXlTZ0xtS0liR1p4TDRqY2NaVA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수",
+      "preview": "",
+      "source": "뉴스투데이",
+      "date": "2026-12-31T00:41:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3BPOWNjWHVKZ0JKOWdaNWNlUEtHTkZ0RDE1eWxhal9wY0VWYzQ3WlBDbjA0dHp0RVQtOEZTbFJLZjlQWlhMZTZ3RFF0LXdDZ0hrbDB6a096eHZBMnc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "이달희 의원, 2026 국정감사 우수의원 선정…지역의료·보건산업 발전 앞장",
+      "preview": "",
+      "source": "웹플러스뉴스",
+      "date": "2026-12-31T00:40:07Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFNWtfRmtkZkl3OTBBNlpYTDZjQ1NGam1fT2tvMzJ2ajNUV3Q2cUxSbTNfWnJLSVFJZVVYdEpROVQ0MnZyTW1pMTB4Qm1aUjBIQ1ZFWHF5NzdpUGFkZFY0a2xxSHVDTmQ1STBZ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[위클리오늘] 국내 증시 연말 휴장···원·달러 환율 1330원대",
+      "preview": "",
+      "source": "위클리오늘",
+      "date": "2026-12-31T00:38:51Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeEVMdE5pQnJJdzgxemJQQnRrYm5laTYzbm1lNDJ3TGJWS0ZCeXdrdFZReFdVZXpuWW1WR2lhX0U5RTBhRjJONkU0ZVNFWEpEVDBST3RqNi1ORGNKYWd5S2Q1LXpuamFQbU5MWjRn?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[표] LME 비철금속 및 환율 동향(12월 30일)",
+      "preview": "",
+      "source": "철강금속신문",
+      "date": "2026-12-31T00:36:59Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IQWU1elB1SDVuczYzTkZ0cnFsQWdhcVphSXVRR19QNFhWaDk1ak05NzFCaWJHdXhIaE8tRVVoVkYyOTVfcWp6QXlsdnNSOWFNSjU1TzNhM2Nic0o4Tm55dHJFc3Y4WlBtN1E?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "유인태 전 국회사무총장, 차기 석유협회장 내정…1월 8일 선임 예정",
+      "preview": "",
+      "source": "에너지경제신문",
+      "date": "2026-12-31T00:36:18Z",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ULXJJalFmTkdzSTdVdDdrQnZrblB1ZDBrWEFFWk8zbURfRnpSSjF1R0dyZE9rT2pWOWVCVEhVU0xRUTlNUWlkU1dDT2Y5U09BZ0V5LTU5N3AtWVR4UDYxRE5kUQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "美 긴축 우려에도 환율 1330원대 초반…\"상방 압력 우세\"",
+      "preview": "",
+      "source": "아주경제",
+      "date": "2026-12-31T00:35:51Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXS2R1dTJSdGNuX2hfeTF1Q3VZREdEX1JVUXRSZkF3TWZCTW55LVVfVklydVZpNXlOYzlBZXlCTnd1SlFHbWlrdjdNU2RaM0V3UU9hTVlHN2FhZw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "조승환 의원, 국정감사NGO모니터단 ‘국리민복상’ 수상 ··· 올해 헌정대상에 이어 국정감사 우수의원까지 동시 석권",
+      "preview": "",
+      "source": "뉴스데일리",
+      "date": "2026-12-31T00:33:11Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNzBvaEQ4TU9yOXI2UFV1dG5wcVMzLVRoVk5GQWh0U0UycFBjS3VUNXB1Y0hGbFdtRFlOYTYxdmdDTTNCQi1FLXJuTGtwVmwtTTZBSU9yS2VvbkRCMWJxSDFFMDFTSzR6c0xZ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "“트럼프 속 뒤집히겠네”…내년 美 기준금리 5% 가나",
+      "preview": "",
+      "source": "에너지경제신문",
+      "date": "2026-12-31T00:31:05Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QZUo2Nk1wZ0U2TWFjaUg5NHl1V0hmcW9rMkZZVExoTjRnbHdmNTgwdHBYcE5TWmxnSnFLTDQ3bVluS1RUWjAzQVNVQ1p4eFc3SnhEc2hIRUZPSXM?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026 리그테이블-M&A법률] 김앤장, 14년 연속 1위 독주",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-31T00:30:15Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPZUtBMDF5OTlDdlZka2RfWS1CSTl5Ul9SbU9QcFFyNkFaVzZDdnlkM0xkZGMtbWFWT3NGbllKeTJadEx6c3R6NHM1aW9sSnhENlhLNWthTVVfMkxIb3ZvaHJOYVVGRjZvWmczRXdlVGfSAXRBVV95cUxNV196YkNaNkFKY21DNUs5cV94RXdYU1Mwb1lwZ3M1VXVNeDRBZW9pajh4cXVlcjFJZ1B5Tnc1ZkhFTVJGcHhvakwzTDJFTUphdF9WVzZ2Rm9US1dqcXFySEZZNXVpMFZMWHRFY1ZiX2YwZWF4Qw?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026 리그테이블-M&A 재무] 삼일PwC, 3년연속 독주…회계 '빅3' 선두권 싹쓸이",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-31T00:30:13Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oZlBlb2k2ajVQU0Rvdm9Bd2ZJWlZuaGJQUV9fU1hRdUd2bTRid2tRaDZqZGNNc0J0dUllTl9icG4tS1RRcllmZld0VXc2ZWVwOWhXV04wOG1RWmFBZG1fRUNpV3VJbU9DZkhBYnNxQmY?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026 리그테이블-M&A회계] 삼일PwC, 굳건한 왕좌…4분기 삼정KPMG 약진",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-31T00:30:09Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tODZGaE5VMVU5QlFIME5kSjhOV3NoUHhuSDVLOE85UFdyRGRwMjlFOVotN0tleTVOWnFibi1UNXNuWUdtYU4xS3o1Rl9yV3hUS21YU2s3dk9VUXk4cVp4TmlacHVHSGJRaEMzTjRYMmk?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "지난해 기술무역 최고치 경신…5년 연속 증가세",
+      "preview": "▲ 한국 기술 무역 규모 추이2025년 한국의 기술 무역 규모가 436억 2천만 달러를 기록하며 역대 최고액을 경신했습니다.한국의 기…",
+      "source": "SBS",
+      "date": "2026-12-31T00:30:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917676",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑",
+      "preview": "올해 소비자물가 상승률이 중동전쟁에 따른 고유가 등의 영향으로 3년 만에 가장 높은 수준을 나타냈습니다.12월에는 석유 최고가격제 등의 영향으로…",
+      "source": "SBS",
+      "date": "2026-12-31T00:26:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917659",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "12/31 용두사미 코스피, 최악의 롤러코스터 탄 한 해 | 뉴스레터",
+      "preview": "",
+      "source": "중앙일보",
+      "date": "2026-12-31T00:25:42Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qVW9aWmZnX181eUNjTlVvYW9xcnpqcG4zVl9QRzZCd2M3N19PSmR4OTZRSUNLREwySFZsUU1GeWRqQ2xpb0RYTlltX3JhVTRsUzBZbDdqWG5BbEhldGxGVnVTVkZHMXM?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[모닝 리포트] 코스피 23% 오를 때 인터넷株 40% 급락…게임株도 부진",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-31T00:24:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bjFrVklhZDUyaS1QdzJIWk9PaGJiMW9lMDNrMi1rVURRU2RvQnp0NnVoWWh5ZERVMEF3ZDAxSkhaRENJTUU4Zi1tRVY3Z1lLbmNiYjJLM0ZwdUtW?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "상반기엔 ‘중복상장 규제’, 하반기엔 ‘증시 급락’…코스피 상장 1곳뿐[2026 IPO 결산]",
+      "preview": "",
+      "source": "에너지경제신문",
+      "date": "2026-12-31T00:22:32Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHMGdZNXhwN05zSk4ySnl3Vm85ZnpqdGtJSmI2WnIwVm9BWGd1NjBHVjRpT1JvMHRIeTdVblhwUGJRSWxiM2NPSC1sVlJDWGdoWWhpWi1PNXFFY00?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[외환] '아듀 2026' 막바지 네고에 하락 전환",
+      "preview": "",
+      "source": "KB Think",
+      "date": "2026-12-31T00:22:06Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KMWlja1VQTzliZkVxS0FqVkpFbEF3bktNVWpGZmhsTjV0VEtGTEhBcW1vYVFPZUpVM01ScTFWUlozRDlXajhNQnFGOFh1QlZERHByeTNOOUd6Tk0yeWJWb2NSREFwdEp5YjBOLUdrTHh1UQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
+      "preview": "2026년 국내에 상장된 상장지수펀드 중 상승률 1위는 'TIGER 글로벌AI사이버보안'으로 집계됐습니다.반면, 상반기 증시가 워…",
+      "source": "SBS",
+      "date": "2026-12-31T00:20:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917650",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+      "preview": "▲ 지난 20일 촬영한 서울 서초구와 성동구 일대 모습.지난달 서울 임대차 거래 중 월세가 차지하는 비중이 70%를 넘어섰습니다.올해…",
+      "source": "SBS",
+      "date": "2026-12-31T00:19:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917645",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "“새해 코스피 반등 시험대…삼성전자 실적·CES 주목”",
+      "preview": "",
+      "source": "뉴스투데이",
+      "date": "2026-12-31T00:19:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xb2k0NVBxZ0RXLWhrMDREQ2ctbzZzTWl4OUcyN2FZaUhEbGNUZC1RcElnT0VVdGpCeGNNQ1pCeURaSFZxSEc3cW16VDlJeHRaNHFBMlNoVWI1NFlmUlE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "모두의카드 새벽 4시부터 추가환급…청소년 혜택 20→30% 확대",
+      "preview": "▲ 서울역 '모두의카드' 홍보 부스내년부터 대중교통비 환급 서비스인 모두의카드 혜택이 확대됩니다.새벽 첫차를 타고 출근…",
+      "source": "SBS",
+      "date": "2026-12-31T00:17:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917638",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "갈비탕·진미채로 K푸드 알렸다···아워홈, 농식품부 장관 표창",
+      "preview": "",
+      "source": "이뉴스투데이",
+      "date": "2026-12-31T00:15:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SGx4WDk0enctRzZzOXhNUVVzdzRULUNNeTB4dVcyWjE4cjV2WTRKUWVkcWhiTG1jSmhPbVN4c2g2VFFxUGQzd1lGLUI1WmZRQmt4aFoyenNBeEVwb0ozLV9CSDVTV2s5VWdXaUMyckPSAXRBVV95cUxOVXY3QUdlT0FtcWVsVjhMR3dlTEw0QUVoM0l6T0VPNjR3UGVCcVFaYTgxQW5Kc2F0d05nMnBXTkQyQ2RYMGRWSUpGbGpuZzZJQWVmaU55X2R3WTM1aHI2RW95RnhfSFZxNlpSR0lBLV9EUmo5cw?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "연말 미 캘리포니아 기록적 폭우‥\"우기 한달치 비가 하루만에\"",
+      "preview": "",
+      "source": "MBC 뉴스",
+      "date": "2026-12-31T00:14:20Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mLUozazlWcHA3Xy1wdHpRSnNlTWstM19XbmVJZzl5VlNtbmlzWkhLYzFOQkxoQzkwb2ZYUnVTa25MTU5FUTU4ekpYazA5eFNHRFBJdUt5YVFHU2E4Vzh0S1hSbUdJMGdzTGpPclBaLWtxa05yb3fSAXZBVV95cUxQZXpLdXdobnlNZVNhTWdjaHJxby0wQUdyYXVCUV9JVFhfUFlBLWJMX3ZQTlYwMHBEWDMzdTFsRm1xRnlvN0ZNdzBWTzNhOFRTTC1GcktrandYYnk0cGNyYlZ6WjNsRGJjR2c1dlZjQ1dWWHNRd2N3?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "작년 중소기업 매출 2천104조 원…중기업 호조·소기업 부진 격차",
+      "preview": "▲ 지역의 한 산업단지 전경소상공인을 제외한 지난해 중소기업 매출액이 2천104조 원으로 전년보다 0.9% 늘었고, 영업이익률은 4.…",
+      "source": "SBS",
+      "date": "2026-12-31T00:12:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917627",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'이번 겨울 별로 안 춥더니…' 뜻밖의 '수익률 대박' 터졌다 [종목+]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T00:08:56Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ydGduOVJuSXBjUTZRcVA3OGtBUEZFSnhXWG4wdUNfakJqZ3R0Z2tjMERheFdUWkxLeFJVQUVXbzdCb2VZdnM4eHk4b3dHU0g2OThubzlLN0g5Zw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다",
+      "preview": "",
+      "source": "아시아경제",
+      "date": "2026-12-31T00:07:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbm5sSzFHZS11Z3pHWmt2ZUV5Y2ItU1hXN2g3enFKckVPN09HOFdpdXBtRUhzSzRCSkNra1Y3RVBRUVNZZU84bHBFNUhzcGMxYzNzZVZ5eHBWT2VjdmMtb0R3?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "변수는 달러-원 환율…백화점 명품 소비 꺾였다",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-31T00:05:45Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VlRRTkktRXNfdWg0UGg4VFJFaWFjSEREQUVXdTdGcGplYmFmcnlwRVlmTnlzSkVFVFZiYXRnY09VbDRtNEd6SDF3WXNyNlBjaUNhQ0N3dFMyLXdBamRxZGhVVE9qb01tUGdURFR1SHo?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "이런 분들은 2027년부터 대출 안 나옵니다 | 연수원",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T00:04:09Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SQnNudF9wdnpuVjV3NnBGRzVCZl84LTBpTVdsa19Cbzh6UXNvQkR5Q0RheGRUZzQtQlB0Rm9yU3gtcExUTUxaeDQ1dmpJSXJ0Tk5qaFhIZWlVQQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "희망 2027｜5,200 밑돈 코스피…새해 반도체 반전 예고",
+      "preview": "",
+      "source": "OBC 뉴스",
+      "date": "2026-12-31T00:04:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VaUd5OEZLN0Z1RTIxQ2djdktDdjA5SGhmRkxoY042akhzOHhZSW0yWXA2eDdpU1JQY2p2c1U5ZmZOM3F1M0VUanJvRFo0UExBTXhjSjh5b3hqa0RXcGxsLVBfOE5qUTdKMGc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[신년사] 한상배 한국식품안전관리인증원장 “케이 푸드 경쟁력 높이는 데 최선”",
+      "preview": "",
+      "source": "식품저널 foodnews",
+      "date": "2026-12-31T00:03:31Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PQ05RYkpqMTdzQWRTV1BjOXdWalRlSUZCUHd6dll1WjNkci1yNEJMeHdORjlOSGQxLVhzVnVjWk42R3dTMF8yekI5YTR3anVvcS16aW9QMDFhTk9QY2lEMUtEWmVDUFJYYU1RWA?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "삼전닉스가 띄우고 끌어내렸다…요동친 올해 코스피",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-31T00:03:15Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXZiNDVjNFY2SE1aaF9ELUg2UksxLVBaTHNyZjN4T2xJODNNVEtMWkluREZPY0hRajBTR2ZFU3dGaGstODFWRkpERURwbW12elFBS1ZOVWhmT1VsSVVVdHFoU29kcVp6aWNpWGVVMi1uby1kTkJseDk3SW5uV2s5LQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 사흘째 일몰법안 '필버' 대치‥연내 강제 종결은 무산",
+      "preview": "",
+      "source": "MBC 뉴스",
+      "date": "2026-12-31T00:03:09Z",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MVThxdWNqRFY3NC1NTzNkdWxyakpFOVczN0V4cHp0VjZYVUxDYllnXzgxY0pEMGc0UHc2WVNNWlduM3ZQdXI4aXJqRkJta0k2LUpSNUttdDY5S1FkYi1uM1duWU9XVWx5UzRKZmdJTjdKbVJkY0FlbkxB0gF6QVVfeXFMTVkzejMxckdYaGZtMTBtNHFMRUdtRWl1ekk1bXg2VTRFZUJaeExmVW4wSlNzcFVqdExBWk1ZNnZaUG51OHpVZE5xekpFUFZWd1V1ZmMwVXBCcFJqVUVMdEpaNFlfSW82VU84SGJBN0lxTFZxNFlYR0FKLUE?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "탄소배출권 올해 수익률 122.5%···위험 대비 성과도 코스피 12배",
+      "preview": "",
+      "source": "서울파이낸스",
+      "date": "2026-12-31T00:01:36Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmVVNkSVpnWGYxT1NvUl9Wc2w3aDBzclBIUHdxY3pmWTBIczNqVHBMRUQ5dm51cXJHTnRDVlhPSW1YZkRZSldzSnl5b2VFZ01GZ0VxREF5aXVjZW90NExBc0lwemtxR1BkY2c?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "M&A 수수료 안 아낀다…월가 3대 투자은행 질주",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-31T00:01:35Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVFOamtMa1d5QnRza0FjVFdWSUFsd1pubF9MbU51Z1RHa1dBejhFbzhvS0wtLTNPRW9KOVQ4SmRhZUQ2QkozQjZCZTdJOFBvZjlUUkF0MzJ4SFA4V3NPOFRFY1dxcEplVHBpREUwVHFPREU3MUJZR01ISG5XQll5bA?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "초고수들, 2026년 증시 마지막날 삼전닉스 샀다",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-31T00:01:18Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHcGNIc3RaazZYZWVBeHktZWNJUzZ0RXpDY0NvTnNZb1lWV1pMQzY0YWtQOFYyMFRKTjlERTVXYUhsZjl0LUVra0FRRjhZUlYzSFhPZkR3MkZKUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "코스피 G20 상승률 1위에도…사이드카 107회 '롤러코스터 증시'",
+      "preview": "",
+      "source": "뉴스웍스",
+      "date": "2026-12-31T00:00:58Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQmZFV0RzZ3pKaG8xdUljMUpVYnQxZ011UVhDTDdSOTFZeXFtMkpFR0xOa1BNY3RURXgyMDFXZ2NqSmNfYTREUTFfOVdQQ0h6eFVKNkI0d3pBT244Y3RnRXpqMWlIVTlZalljMFY3TQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026 변액보험①] 롤러코스피에 출렁여도 두자릿수 수익률 '거뜬'",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-31T00:00:03Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PME5QU253MTRMSjQ1VTlBRnNJem4zVXZwQ3V6a3oxR1FyS3AyaEpYNTlUUjBjbmFhcHB3VFc3UFVqMExDLTlKdXhLUmEyeVltUnZLdnJoTExGWDNvS003cF9rQnN3X3kwaXRQWXFpWW4?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "세무사 성실신고확인 받으면 취득세 5% 공제…국회 본회의 통과",
+      "preview": "",
+      "source": "조세일보",
+      "date": "2026-12-31T00:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WLWhJTjU5R21CLUcwMGZ3UjItcmJ3MzhpM0ZwOTlselB3SlN6SERwTnBGVkk0SGRieWhsV2E5ZFZnTjk2NlM3ajdGNkNaNXA5TktmUElJMVgxTTczUnBKSkd3ZDlOcnlDcHF3WlpHSQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[PICK! 이 안건] 김도읍 등 10인 \"국회도서관 설립 목적 명확히 해야\"",
+      "preview": "",
+      "source": "전국매일신문",
+      "date": "2026-12-31T00:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nWUI0OXIwOWwwN0N0UkRUempEQ0lGeEI4djhoV0pudTRWR3R4NVpxalM3WUdvcVBRUXN5azdJYTREUkR2c0VjWDMwNF9laHRqYU1INjBRQW5tXzE2c01FaXMxZXRCeVVKYk5MZU9n?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "올해 코스피 23% 올랐는데…매달 100만원씩 투자했다면 176만원 손실",
+      "preview": "",
+      "source": "대한데일리",
+      "date": "2026-12-30T23:59:53Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JS1VFT0NkSTR5cnM0Z2FVUEVOY2c0MjlmNl9sVjRGT1lYVndMeVBZcnBzVGdrRW5xTldad3BSeDlhQXdXdWpkT2p0TmdiRGdtd2NlekFPSHZVS2ZkXzJaWEJKYnB6SDJRX0dv?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[바임 M&A] 해 넘긴 '2조 딜'…해외 판로 확대에 실적 기대감 쑥",
+      "preview": "",
+      "source": "넘버스",
+      "date": "2026-12-30T23:58:51Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kRGxJQ3l6YWE4ajJYajNZdU83ekxINTFHa0tiMnp4NlhuSVJMS05FSk5uTEF1ajN1N0wxTTZNNzFuXzlJd1d1eGZVZ2I4X25VQlZlYVVfNXppOF9RYjkyd3JPYTZ3STNCQ1pN?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[회생 M&A] 6년 전 '귀한 몸' 저온창고, 매물로 출회",
+      "preview": "",
+      "source": "넘버스",
+      "date": "2026-12-30T23:58:36Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42SVdIbjh1dXBxQV9PaXhYVVlnNi1Wbzh1ZjJmYUZkby1hb0p4ZFdlWUkzdWxyM1liS0toVkZySmpZWHJFbVRJRVBIZl9pb3NaOEtua1lYRjdub09vZklpOFdjTUUzX3dJR3RJ?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "거창·산청·함양사건 희생자유족회, 국회․청와대 방문해 배․보상 특별법 통과 촉구",
+      "preview": "",
+      "source": "매일신문",
+      "date": "2026-12-30T23:57:45Z",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JMXdCUW9mV2hHenRUS2h3RHZ6anZyWk9CeFFaaFRNbWQwMFNhQXNCYnM3RThPQ242SWNzR0tJRkRMaEpDUGU4Tmo2RWQ4QWNxYTdfdm14YzZJcmo4aFRkNVRn?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "No.1 경제·증권 채널 : @HKWOWTV",
+      "preview": "",
+      "source": "한국경제TV",
+      "date": "2026-12-30T23:54:03Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1hYWlJoVDRGSVF5ZW55MFI5Z1NUVDlYbXlQRmtXOXlzbTJURml1R3RBbDkxV1hXODdfbm9XVXQwRG5RZkRocmV0ZVAxTWR0cmE0Sk1mVnk3d3hSTng2RzIyMVNjZzdYVFFLbFlidTNlV25EUnVoYjhNd3M5ZXd6SG50a3RfNWUtYklIUTdtb1dHRnBoV29WcEEtZElVbjdwZGtj?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야 필리버스터 대치 사흘째…일몰 법안 연내 처리 불투명",
+      "preview": "",
+      "source": "강원도민일보",
+      "date": "2026-12-30T23:53:17Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95MWZQWmJ6QkFVa2RsbVdvZEdqQzUxUmh1MVFycElJajNOcF8zbWNZalVGTl82WGtvaFVicWY5dm5YOXpNMHNJRE41SFRycldSNjQtQ2VHUVJJSk1QREhFcW90TnJUS1k?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
+      "preview": "",
+      "source": "조세일보",
+      "date": "2026-12-30T23:50:02Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "2026 증시｜반도체 끌고 외인 던져…코스피 G20 2년째 1위",
+      "preview": "",
+      "source": "OBC 뉴스",
+      "date": "2026-12-30T23:48:49Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtZFV0am53WUdSVFgwaF9jRU1LVGlRR0dBSjdnbVhWYWt2RkY0bWtzZ2hyYWdKUkNQdHBGU1loc0MxaWtMM3dBX192SDVxTHllYWl0Vy0xZ2lPRXdWMFZyN3l2Vm1lbGo4VWc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "9000 찍고 5100대로 주저앉은 코스피...“새해 첫 반등 열쇠는 삼전 실적·CES” [오늘 나온 보고서]",
+      "preview": "",
+      "source": "매일경제 마켓",
+      "date": "2026-12-30T23:48:21Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfOGZ4Rm5iQ0tUTDRqZGU0dmhzcEJaUWhnVFVieEVFX05QUzRqb0kwVklIN2hQU0hCNmJqUnhaSlJQQzhhOXBGMFF5N3MwbW9pemc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한겨레, '코스피 5천 턱걸이' 마감에 \"자본시장 체질 개선을\"",
+      "preview": "",
+      "source": "미디어스",
+      "date": "2026-12-30T23:47:47Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wc29ZZjltWG5UT1MwLVV6UGVIUTZ3U3BZSnUyMkFTWHVOOWdTUzk2S2Z1WFZQdHlkd3pzMkQwemd4UG9oelktYWs1RUNpUDFMX0R3V3Z5ZnpFQVVzNnA0aGlMbE05TnYzUXZHNQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "조상호 세종시장, 국회 찾아 세종시법 개정안 연내 처리 촉구",
+      "preview": "",
+      "source": "뉴스엔톡",
+      "date": "2026-12-30T23:46:51Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11dFlwUjhEODVtUHQ0TkE2WUJwTEJ3cEJWYmd3eGZkTDJLU1Awb0RoZ0R6UlFvVndSZUhmeWt4WHZkbENfeFMwVmJpd1ZKY3B2SkxqcFdsb1F0b1ZWajEwZlRRN0NqY05POVprLQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "한양증권 설문 참여자 75% “내년 코스피 강세…주도株는 반도체”",
+      "preview": "",
+      "source": "글로벌이코노믹",
+      "date": "2026-12-30T23:44:21Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN00tWmRzWU1fOHZKT3JEM29hOXpSTmdhVy1qcFNRbUJHR0loYkJMMG42NVpBLVBIR05wRlZPWi1nSC1Pc2htUy1jUzRQeGo1WTE3YVlLMHU5TTE3ZlJ0OS0xa3hPSDlGQXJYV3pNSUJKdVVITFk5RjdEOE1yUXhFUW0yNWY?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "정희용 국회의원, 국민의힘 국정감사 공로의원 3년 연속 선정",
+      "preview": "",
+      "source": "매일일보",
+      "date": "2026-12-30T23:42:17Z",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoTlQ3N3BsUFZmdXJuMnJOMktWT3NoLU5HenlKMVM5SjFoel81R2dJRHYzbEFPS05RSDdSQ25oNWFuZmVvYjU0bVBrd3hBUUpxMVdwVmpYZUlDZGJWNnlBMlI1WGg?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'曺탄핵규탄' 결의 대학 75곳…오후 전국총학 후속대응 논의",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T23:42:04Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUURHdWhEZWJKWl9aajRMb3NVZEVMYm1qRHNJcW1fOS1DSnhlcjByTmNPV2NyRlFsUkxRcmxEUFY0THhvb2laZFZKZkdVWHhfZmlrbU9OZHZPUkNBQ1hFOdIBYEFVX3lxTE5DUURHdWhEZWJKWl9aajRMb3NVZEVMYm1qRHNJcW1fOS1DSnhlcjByTmNPV2NyRlFsUkxRcmxEUFY0THhvb2laZFZKZkdVWHhfZmlrbU9OZHZPUkNBQ1hFOQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
+      "preview": "▲ 한우 안심·등심 가격 1년 새 20% 넘게 상승올해 소비자물가 상승률이 중동전쟁에 따른 고유가 등의 영향을 받아 3년 만에 가장 …",
+      "source": "SBS",
+      "date": "2026-12-30T23:40:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917531",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "경주시, 캄보디아 구금 공무원 무사 귀환에 총력",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-30T23:39:57Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNUGp4eURyR1d1U252Z3Y4X1RwTURZTHQwSkc2RUJnSUV4YlVPOTljNjVzS21VNFR6Sk0xcXc0aHlhUnFoTVRnM016NU40R09yN0pTMzducG1GQQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "미 국방부 “중국, 서해 일대 핵잠 기지 구축 추진···대만 침공 역량도 강화”",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-30T23:39:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBScndBb1B0VExfTDdyc2wweTFVZEVDNGRWVi00NjU0QjM1SkU3eGJndVg5ajVXZnBLSzVwbTI1TmUwVlYtUjB2Q3A4VHd2dFhxa2pad3dmQjREd9IBX0FVX3lxTFBFYWxaY3ZrbHg5UjlsZC1ZaVlybWxILUFDNG9VT0tVbHdDbi1yUDQwdjFmRjFVNlRxVjRtZ2hOLXVjUFR5Z0xhTDdsTUZGSDdCUHoyMV82STBCVGhNNXFB?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "조희대 측 이재명 대통령 사건 답변 거부에 국회 측 \"헌재, 직권심리해야\"",
+      "preview": "",
+      "source": "머니투데이",
+      "date": "2026-12-30T23:37:55Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WZ1VUZnJHRzhfWTVLQVNYUExfYk55c1ZPbXM3aTlIUzRDT0staGs5NFhwZ19ObWstLTBkTXVVNVhqMnYzaG9lTE95MzRvRlJ3cldCRFlvM09JcTVNRk5OQ0JkMmQ2Qy1samZr0gFwQVVfeXFMTU1CaFhMZzREY2VhWGJ2bk9aVUVCeGJIWkhBUWFHQW5BS0xSY1A0SlN1MUlwdWczdERYQ2dfT0VpTnVNSXp5OXozdmtvMVNTZzJVMlg5LTRFQ1BXdERicmh3UDQ0X3h6T0dFcmwtcm83aA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[오늘의 증권가 콜] 올해 마지막날 목표주가 올린 종목들은?",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-30T23:35:37Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5peUM3MXROdW1pZEplMmFtQzZ2UkxzR2RJaUlJSk5oSG90ZV9tSXNZam16WGp6TlNWMC1qdGN5eFhpNXU5SHBoVFRHN0ZFdVhXb1lsNERzcWVnZw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+      "preview": "",
+      "source": "매일경제 마켓",
+      "date": "2026-12-30T23:34:09Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xOWdySlFjQVhpUFVXbC1JRWxUaHd4aXA1N3AxdVNSS3ZpWWVXQ05hNjFhZnhqNHlvMFNOeUFtRnFnU0o4S2YtM2YtNENTTThsemc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "러·우크라, 포로 350명씩 교환하고 새해 휴전 발효···휴전 직전 대규모 공습도",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-30T23:33:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aXzJrLWdmQVV1SW9TVGpqVl9UbGhCa1ZRdEptV0FQYU92aUN2SHRrbHdwWHp6X0FLNHd2M3FvRG9IZHJmU1VtV1lURnI0LUxyVmpXLXY0WGhud9IBX0FVX3lxTE5XTnNad3ltSnIybDhhVHRNcE10VnlEMmhkekhzYXF5SU14aWpFQnZoakstbDB6and6ZkJ0NEhoeGdXZmZDeVhvZXhHcFBGVExhSldUX3pMcUNDUWVIY2pZ?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "대신證 \"코스피 역사적 저평가…새해 초반 분위기 반전될 것\"",
+      "preview": "",
+      "source": "연합인포맥스",
+      "date": "2026-12-30T23:33:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNC1aN3NSQUd5TkRmb2hPNnpNRmxRNV9RLUd6QzRVQ2ctSUYySGEzb3BFbllGMDhJbVdnNE1UNXBrLThna3RZcGZjRng2UjNoZ0dNTHd5a3lNREw0SDZfTnFKWnNjNU15eVdIZkdIZTI?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "강달러에 배당금 환전까지…환율 1330원대 후반 등락[외환브리핑]",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-30T23:30:03Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakdkMDZwM0pENmcyeTBXdkp5Z2JCNFNiTTdxTDdPdUlYVlRJcVVCdVp2TXc3X2dWV2tyaF8xdzBONWVZWjA0MHJJMWw0OUNYQjNoT0ZKckFCTFJNdkJ2SGVIdWUxWGRNb2dFMGNrYklRcnpfaDNqWnkzV2FGWlhicA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "이달희 의원, 국민의힘 선정 ‘국정감사 우수의원’ 수상",
+      "preview": "",
+      "source": "세이프투데이",
+      "date": "2026-12-30T23:23:52Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wZy04b1h3RWdOMjUzd3BwS1Vac2wxUFo0SE9nVmI5Y1BLNl9OU0U2enVheGlTbjYyY19vR3otUDczYy1yOHpxQ3VhbEJ5eU9RWWU1VGpzb0k1QnZ1VFdWcG1nZWFMbFBKcThZ0gFuQVVfeXFMT0ZjMDFnTndmcGlXdmh6cDAzLVEwSk90WE5SLWowNGFHZmZjZ05NanY2MzVYcThQT05jdFNqUDd3WjhVZkoxQlZTcWZOZlVpRDFTOS1ETEVsTS1RdW9Wb2hUZFRxcWl2VXQ5WHVGd0E?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "캄보디아, ‘온라인 사기’ 北 남성 구금…1.6조원 규모 암호화폐 거래",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-30T23:18:54Z",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tYmJuVkZOWFVKSVdLY2pMc0UtN0MtWDdmZ1M1aFdLb1U5azZqTEtJS19VQ2p0R21fWWdfT2lIa0YzOWdndHJETDJ5YmRXMzRzZERxbEZncDRGTi1vRHZrQ2ZzU0NhTmNaRGFJTzFrbXhJREXSAWZBVV95cUxPVkYzZDgzYTJUcmZheXlPQURXdTI0UU1iblg5UXRZN2NWR0g3R2JYQ1pVVEJVRUVvVjV6NU84NDV2SVZUc3lNZlEwY0kzYlRJbFpta1g0OS1WejdaRnJBWXdCdXBqREE?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "트럼프, 마러라고서 이란 안보회의 소집…수일 내 군사작전 재개 검토",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-30T23:18:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wM3NMX0RpSVZ5VGpGY0E4YlpOanI4ZmJqNmhDa0dBQXJMYy0wbm5uYkVkVVZpYWxjOFIxX2FkYnhsZzlIZTJMLWt0SFZzMnR1RXFuNTVlYlZDNzFG?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "preview": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "source": "BBC",
+      "date": "2026-12-30T23:17:53Z",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "9천피 찍고 5천피로…코스피 22.9% 올라도 웃지 못했다",
+      "preview": "",
+      "source": "일간투데이",
+      "date": "2026-12-30T23:17:09Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52OUlGbnk0WUZGTVBSRlNwdE5SaWdRZzhSdDU5Z2d3WEN6QVFrX2hmTno5Vk9waVk2R0ZIWm03V19ZX1ZaMFRWd0V0bHo2NW5yNzh4a3ctQUlOZGJNTWc4SlJEazVlNm1uQ1Q4?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "미 법률회사 전직 변호사, 중국 정보기관 연계 의혹…미 법무부 조사",
+      "preview": "",
+      "source": "파이낸스투데이",
+      "date": "2026-12-30T23:14:38Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92aExuOGpOWGZTcWQxQnlkY3BjS1lNN1FkSEdwMWhaV1lMTnVKbDE2YVhNRHdTcjBJZWFveGVBWTl0aTdCTmM4dll2ZkdIOGtITS1NNVJsRk9tb1hfVXFZTlA4UFJaQXl0dDd5ZA?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야 ‘강대강’ 대치…특별지방행정기관 사무→전남광주시 이관 차질",
+      "preview": "",
+      "source": "문화일보",
+      "date": "2026-12-30T23:12:05Z",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92WnNCcHJDcnppQ0JJMlRfLXlWTEdVYTRiMTZzYlpJa3JjbWJfWjBSeXh3VFMtR294R09wLU1EQWsxZ3gtLThvX1VIajZIX0F3?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 올해 마지막 날까지 입법 대치…일몰법안 5건 처리 불투명",
+      "preview": "",
+      "source": "서울뉴스통신",
+      "date": "2026-12-30T23:10:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UaG9nTjA1cC1ZVERHel9uWVlmZnI3MHFlbUU5WW5BejlzOFVXWHRydzRSNXVQd2Zaa3hhanVCZGg4S1h3N3o4TzlGQ003Smd0WVZEMmRwVmVqZmxPY3NZQkhmSkMwYUJZZzg0?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[마켓] 내년 코스피 최고 9000 전망…목표주가는 하향",
+      "preview": "",
+      "source": "자본시장뉴스",
+      "date": "2026-12-30T23:10:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZTl2a01XS3lHOVpQdndTRmUwWkQ5OU5xX1RyQkg3SVFxWHdGOUxDdGs1dWx0UzFCa0tRSWpWdWdDdWRWWUFiVjlHMER2U1VrRTR1SUhOZW1sMkVoc0w2THlqZDNUb0RZ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 사흘째 벼랑 끝 대치…일몰법 연내 처리 불투명",
+      "preview": "",
+      "source": "JTBC",
+      "date": "2026-12-30T23:07:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nYnVxcVItX0p6SkJaTDZYaW02dXE4Nl9uNTZuR2lhbWJqdmlKNFRWT3dtemxiZTJySXpwNjdWQ0NucjFkWjc1SEhEWG9VcjZEZkpBcg?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 일몰법안 처리 대치 사흘째…연내 처리 불투명",
+      "preview": "",
+      "source": "아시아경제",
+      "date": "2026-12-30T23:06:16Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wMlNvMGhlc01iMm9lYlgtWWQwWFVOY2pxUmx2LWQwaF9tNlhXd1VkQ2JPNG1fLWxVSWE1NzBQMDN4dV93YmlOb2ZEQ3o5bWtfa1R2aUlSSVVVVmRGTHFuZQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"네이버·두나무 결합 안 돼…소비자 피해 우려\"",
+      "preview": "검색과 간편결제 1위 네이버와 가상자산 거래소 1위 업비트가 회사를 합치려던 계획이 무산됐습니다. 업계 최고끼리 결합하면 경쟁 업체가 설 자리가 사라지고 소비자 피해가 걱정된다면서 공정위가 제동을 걸었습니다.홍승연 기자입니다.",
+      "source": "SBS",
+      "date": "2026-12-30T22:58:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917352",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국회 정보위원회 수석전문위원 대표단 만찬 간담회 (12.29) 상세보기|공관장 활동사항 | 주말레이시아 대한민국 대사관",
+      "preview": "",
+      "source": "Mofa.go.kr",
+      "date": "2026-12-30T22:52:12Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ONTAzS3h5bndaMHdIRkZ0bUdscGNEWnlIU29tclg1RU04VUtXeVZ1VXdmeEFKRk54aTlwR2w3N2p3THBhc0NiblZ4b1VfRm5tbEtiak9rUmF5Q2ZrVGlYcHkzeTVfcE5wQzBN?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "올 마지막 날까지 여야 대치… 연내 일몰법안 5건 무산 위기",
+      "preview": "",
+      "source": "중앙일보",
+      "date": "2026-12-30T22:51:13Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSVk2aXRETDBMSnpVdXc2eXlFNGFQZDRIdHpYbU1UTV9td3d1YWJlQTZIWFlyejA3cF9lZjlNWkdubHA4anJHYXZnZl9zQ2ZOYVdkMlR3?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "미 정보당국 “쿠바 정권, 붕괴 조짐 없어”…공습 역효과 우려",
+      "preview": "",
+      "source": "한겨레",
+      "date": "2026-12-30T22:51:00Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "이스라엘 대통령, 아랍계 겨냥 폭력에 \"인종차별 용납 불가\"",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-30T22:46:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iam41R3dzazFaZXIzbER5eGQyU281clY1SUJuZmR5T0JZVFl4WUVGOHF4emNqcEFrSDNtbGcxanMyZko3dmVWRjlrMWQ3eVp2VEV3em1IWWN2MFBfaEVfSTZfek9xazA?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여전히 진행 중인 국회 필리버스터",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-30T22:43:57Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zdWJELVdCY1FyTnV0YVlZQkVXWlFFMG9wUzNIQjlJQ1Bqb080TDFOVE9LQXBBODh4WFA2LUZJWGpTQTdyR2xZMGQyMURKUy1XMGFFSG1pUDJ1UW5ZdXBJbjk5ZXVSenNhak9TaFBmR1Q1aHFVN0R4bNIBeEFVX3lxTE1zdWJELVdCY1FyTnV0YVlZQkVXWlFFMG9wUzNIQjlJQ1Bqb080TDFOVE9LQXBBODh4WFA2LUZJWGpTQTdyR2xZMGQyMURKUy1XMGFFSG1pUDJ1UW5ZdXBJbjk5ZXVSenNhak9TaFBmR1Q1aHFVN0R4bA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "2026년 마지막 날 국회",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-30T22:43:57Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yUDFtSndNUHJXSXBaYVZ4bndMZER3STdPT3p0c1B4MmtITUxaZ093Sjh0akF6SHhGRnVLbjFsa3ZWQktqSXNOTXdwNVdobTVYVE9rckRPZ2JqNmtiUWFuMzNpT2FhaEQxLUFycmNELXZKTkEzYWJlNdIBeEFVX3lxTE1yUDFtSndNUHJXSXBaYVZ4bndMZER3STdPT3p0c1B4MmtITUxaZ093Sjh0akF6SHhGRnVLbjFsa3ZWQktqSXNOTXdwNVdobTVYVE9rckRPZ2JqNmtiUWFuMzNpT2FhaEQxLUFycmNELXZKTkEzYWJlNQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "충북 북부권, 공공기관도 놓치고 철도도 빠져…여야 책임 공방",
+      "preview": "",
+      "source": "안동MBC",
+      "date": "2026-12-30T22:42:16Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fQzA3amF2VU9SMXkySnJjam1ScDdfV2VBVkc2Nzc2dFYxZ2h6b1E1alJLRGo1Z3V0X0QydjU3MmtsTDg2bWlMWFdid2NORXBEX1FWT1p1MlBXWVpFckw5d1EwNnA4NFN3OW83Q29zb2tVdw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[글로벌 마켓시황] 미 증시 사흘 연속 하락…금리 인상 우려에 기술주 '휘청'",
+      "preview": "먼저 뉴욕증시부터 살펴보겠습니다.연준 내부에서 기준금리를 한 번에 0.5%포인트 올리는 빅스텝 가능성까지 거론되면서 미 증시가 사흘 연속 하락했…",
+      "source": "SBS",
+      "date": "2026-12-30T22:42:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917295",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
+      "preview": "",
+      "source": "경북매일",
+      "date": "2026-12-30T22:39:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[외환] 위험회피 속 DXY 한때 107 돌파…1,330원 중반대 거래",
+      "preview": "",
+      "source": "KB Think",
+      "date": "2026-12-30T22:34:24Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MSnZJVVNYRUh0OGxKczN1Yjd5Vm5qM19YUDRaMWI4MlhGTmxuQW9GZzVXdVRkckVuV1U3eGhpTjNvTUljMUV0aHhFYnAwNkhVRUotbC1GUnlqdk5FUi13NjU4Rl9IMzBKVVE3cVJMeWRZdw?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "9천피 환호, 5천피 한숨까지…개미들 '29조 손실' 눈물",
+      "preview": "올해 마지막 날인 오늘은 국내 주식 시장이 안 열립니다.올 상반기 사상 최초로 9천 포인트를 넘겼다가 반년도 안 돼서 반토막 나기도 했던 코스피의 역사적인 한 해를 정윤식 기자가 정리했습니다.",
+      "source": "SBS",
+      "date": "2026-12-30T22:34:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917351",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[이달희 의원] 국민의힘 국정감사 우수의원 선정",
+      "preview": "",
+      "source": "한국시민기자협회 뉴스포털1",
+      "date": "2026-12-30T22:31:32Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ycmlnb00yNnpCcHkydS1LTUdNZTBRUGlycnBwM1paUnJZOUpWT0JGNWpjckZnbjNpdkdJRGhqbVNvTFZ0UkFRUHNkenA0UkdJTENoeUkzM3F1cjEyRjUyZm1JdEVlemRudm10S3lzQmNxbEc00gF3QVVfeXFMUFNla0Z4eDF0ekpIV2xocndCeEtPUzlMMHRRX1RkSW0td0d0N2VQYVhyLVY5NTRtWktZR1hiajY4R2VlcjdxZV82ODVKUXZoME1RNHNjdVB3Ry1GZ09sa3B6X2R6RG00RHluaHBKa2JYSFpvNkM1ZGc?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "파병반대 제주행동, 침략전쟁 우회 파병안 처리한 국회 규탄",
+      "preview": "",
+      "source": "제주MBC",
+      "date": "2026-12-30T22:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00T291TFhsVW0xS0g1NDVTY2ExaDA4T0EtcFhkNEN4QnMyTlR5aXNPTEc4VGl3OUkxc1o3ZEdSTksxc1lzeVo0TUo0NWk1bDQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "KB證, 1월 코스피 4800~6500 전망…“외국인 복귀, 첫 10거래일이 중요”",
+      "preview": "",
+      "source": "Chosunbiz",
+      "date": "2026-12-30T22:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnVCUkpXRlhYMld0TC1Vc1pTX2FRTHZMLTlaWUFIaGFsTHpFX2ZfZGR4X0hVc2tVdUwyamtQdk9RUVRlQVlSck1uVTliMnl6SmRHa3dmSmlkVnMwMUMyRk1mdjlYYWxaUGd3TnJDQXF6anZvT1RlQ3QwVDNvX0NMOXVITVNWRGR60gGcAUFVX3lxTE45cTloMEhxYVAyeDFFQmg4OUU3ZnZQRjd0R3R3M1ZpRWptblVYeHdrVlhlcDNuSDlUVzZKcEtIb2tHRDdjN2k1cmxlS2toZW1mQ3VCQWJ6QmM2YXM5QlkxZDNYTWl1S1FDa1k5M3plZXM0ZXdhSTFyR1BxV3IxYXRIWUh6aEZiTGZsQ1hlNVM4OU9HbWlEanVlY2t3cQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'마운자로' 국내 매출 5천 억 훌쩍…건강보험 적용될까",
+      "preview": "비싼 가격에도 비만약 관련된 이야기가 참 많은데요.앞으로 건강보험 혜택을 받을 수 있을까요?정부가 고위험 비만 환자부터 건강보험을 적용하는 방안…",
+      "source": "SBS",
+      "date": "2026-12-30T22:26:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917303",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "농협은 ‘환율’을 보고, 회사는 ‘장부’를 본다",
+      "preview": "",
+      "source": "영농자재신문",
+      "date": "2026-12-30T22:25:56Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TQkRucXF5RHRpREhpUGdUTVBSbkVqM1Q5ejN2NmhIR1ZCUFg2b2lqLWZBUzdqVEZzX1otTE94ZXlvNTZFMlc4OUlRUVVYWVB6bVgtUWJVOC1GdHg1?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-30T22:23:37Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YRUpkVk1ZYjMtMk1NY0FJaFJwNHZEZm5aYXplNkFOeVcxNXlQVGdvR0NvYXdLcDFicC03aW9JZ2ItczdpUzFLMTg1eWw2QjI0VE5LU1J3ZDRlQQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[오늘의 국회 에너지 입법 : 통합발전회사 본점 인천에 설치 법안 발의]",
+      "preview": "",
+      "source": "에너지플랫폼뉴스",
+      "date": "2026-12-30T22:22:14Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QRV9FaXFVMGRYY2JHNlU0NlJmQm1EaGpPQ2I3NUttT0hhZ3BGUW8zcHFwZHo5TkpUam42WG5QUjR2WXN0eTNONUlHZlU0VXhqSWxfRUdURzE2b2pidW43SFR5ZzZybDJFUzZkWHVn0gFwQVVfeXFMUDdkb0xxdXpyZGFfaUU1R3M1T2tYdEREbGpZRE1idDdfaDJRTkp5eTcxZHdjbVRIZS1oVktWM2NBZ1pMdC1tRXR2UHdjY2JKZHR0bDhldUhReTE1RHprbU5nMy1PaHhpa1pKdmNUSE5GZg?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "美 공습에 주가 75% 폭등…돈 냄새 맡고 베팅",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-30T22:21:21Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MWg5YldTU3FzV2VFOVVwSU9OSW51NzBHTDFaWmpPaHVXazN2OTR4ejlVcTRhVFdpcndEWU9rT0Rza296ek9UeWU4RzI0NDZhRElaVmlveVZjQQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 필리버스터 대치 속 해 넘기나… 일몰법안 연내 처리 불투명",
+      "preview": "",
+      "source": "로이슈",
+      "date": "2026-12-30T22:16:10Z",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MTHJsQktvRnNiMW1jR2t5aTBkNmJRbTI2U2RGeDBYaDBZTFU2X01OdElvSHk1MFROdEpnLTU0MTFqMXh0bl9xcUJvcHFKNkdSU0pyOW82VXpfVUdIRWluSnVtaEc4NThJQkxoZk9sS0xSY1FsLTV2ZFFR?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "폭락장에도 \"사라\"…못 믿을 증권사 보고서",
+      "preview": "요즘처럼 주가가 크게 떨어지고 있을 때도 증권사들은 잇따라 '주식을 사라'는 의견을 쏟아내고 있습니다. 개미 투자자들보다 더 큰 돈벌이가 되는 기업들 눈치를 보기 때문입니다.우리 증시가 고쳐야 할 관행, 이성훈 기자가 살펴봤습니다.",
+      "source": "SBS",
+      "date": "2026-12-30T22:12:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917400",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "새해 첫 은행 고시 환율, 올해 마지막 날 '5분'에 달렸다",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-30T22:00:45Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRmVpQ1RFZ0RiMmpHMjVURUFQV3BaSUZhUGVhMnpPcy1QaDRrUlRLYTBBWFpSdW44UThXd1NsclluakV5MDBxdnF1Q2xKNGszRlVzWUw2Q2pyNUQzMWlPbHpKMFRqQThRVnBxZW5XOFRSN1ZXRVJ3SzE5VW1GWUVXTQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[오늘의 국회일정](31일·목)",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T22:00:10Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ta3N6MmctbzN6WTVld0xwdlNLOUVhdWxoV01TWHhtb29PN2JzTW11WnlkTmRnT09LN3lJeUQ1OE52WHFNX3FsN2pxSlNkc0lTSlBmby0xVjJ5Rk3SAWBBVV95cUxQb0dYeDB0SnV1bHMtem1reEo2ZHRUdHU2eWRoMFg5UUxkSGc1djJxRDE0c2lUMG84cDJNSkxHMjhabGg4RkljZzRCS295Qjl6VVVzQmU0SFA4NkJxWGZkd0U?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "코스피 전망 폭 3배 넓힌 증권가…변수는 반도체 호황 지속성",
+      "preview": "",
+      "source": "비즈워치",
+      "date": "2026-12-30T22:00:02Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVUYwNEdwZU5xT0xqenhELU5DUnNzQUhsWlR2RGJQWjdyR2xabDA4WjZ6U3pXS2VxUU04YV8zbEJ6WWJwQ25VbmlLTG1CRUlKOHFQMnprakgxUkN0ZnBrMWlGYTQ4U3I2cGc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "김정은, 푸틴에 새해 축전…\"흔들림 없는 지지 확고\"",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-30T21:55:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13UlFJM3RkQldOb3ZCQlZtb3JkSkpNTWN2ZUVVZHVwaHRvNF9uLVFGTzV5S3BVTnpjU2dCbFptd1JQQXV0ZEx2YTVoOENwczc4V2ItaUtyblVIVHU3Z204ekZ1NHE4Unc?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "김성범 의원, 첫 국정감사서 우수의원 2관왕`",
+      "preview": "",
+      "source": "채널제주",
+      "date": "2026-12-30T21:46:58Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cbld2ekV2R2dnWkxYdjBlZTdOcmxkeEFRXzRxLUtVTXNHdHZ0V2I4dEY3M2U4MTFFMFZrN0NuX3hWekdmdGdZbFdIRFdzRW9hdkZqejB4Q0E3UGhtTkFZbUF5bmRtVmtmTVdYTWdxZw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "\"코스피는 23% 올랐다는데 내 주식은\"…10종목 중 7개 떨어졌다 [2026 코스피 연대기③]",
+      "preview": "",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-30T21:40:12Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWG1pVGhWc0xrTUJKLVdjT2tvc2l4V2VKWTFnVG8teVY0NmtyeURGMDZHdXNTWmRpY2dncHV1czVfMDVEbV9JTVdFTTlzeG0yRWtqYWV0QjVOUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'조희대 탄핵' 여야 대치에…'민생 일몰법안' 연내 처리 무산 위기",
+      "preview": "",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-30T21:20:39Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iVnAwdnZYZlFIc2hDNnRNemJ6Si1JTlF3ZEp4WDRQR1VpTkFPNms1NHhlNmtGS0ZGWVNDSzIyXzZ6RXhEcnJOTG5QZ0MxM0NSZlUtMDZmR2Z4UQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[코스피·코스닥 전 거래일(30일) 주요공시]",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T21:05:01Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mRDJLdnQ1ZlM4Tmk5ZV80MDhjbVk1VnNJMFg1Z1JVVjhKNklWWWhRNEgtQjlEYThrQVR3ZVVubjBSZGhyN0NNTTlzdzdEZVdmamtMX3NtaUdnUG_SAWBBVV95cUxOTlBzZkFFUnBnUHN0NmdVSDYxV0s2LVktUktIVGxFeFdUV09NQklvUUhnWWJHd1VrZFExMDJnVjBselBkZ0V1UnZBTjJFYWVyNk82UlE4WU9Rb2RkMV9WRmM?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "preview": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "source": "BBC",
+      "date": "2026-12-30T21:03:27Z",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-30T21:00:04Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rYmdXUi1xTTc3Mmp3SE9WTmFwM0Z4QmpRQzlyeGo3Y21USmdaRGp5d2R4bXgxN1owS3hVWFdsdk4zMVQtZjZrR2Q1aFhrNUZPRVNYSlhGdHZOUQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] 반도체가 이끈 경제 대반등…수출 1조달러 시대 '활짝'",
+      "preview": "",
+      "source": "신아일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrNHRwRHUxVXp6M29YVFUzMUpKMkJDWGl1SkRVdnV0VU1oNTRkTFdvd0Zhck5kQ3RuVXJKSHYxV3BybFJQQ3ZjeEF1dmZnNmYwMnZLb0doenhMQTNDYkZLYTVWRkFLTHdwX085RUI3TFA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] 9000 뚫고 4000대로…롤러코스터 탄 코스피",
+      "preview": "",
+      "source": "신아일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96SGRpYUhscXNqVGFWUWRmMzEwcGlFdEdsX2kxUWdxa3o0R1VZZnFBWEt4clRzTG9SUUVDRjJDWVV6cllIOUQ4M29oYXhUckY5WE9ldHp4bEZvaXFhYnQ1MTh3YlY4c1JIeTFWcWZ4UFA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] AI 해킹에 뚫린 금융 빗장…은행부터 보안원·거래소까지",
+      "preview": "",
+      "source": "신아일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SDVxYUtsTWNvVy1HY3pKTU1FSXpvc0g0UkFrRzQ3UWM5eHF4S3VDR3V1Yi04Mzh2MHJwdXVzT01aSm9yUlZneDRGa3JqLWkyeWxXZW4wbVJROW1CLW1PdzJBZElNcjFMM3BJMUJlbGE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'",
+      "preview": "",
+      "source": "신아일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1VjNFJNZVE3RnZ2RVZfNUJDVGpVNTFhaVVwRTFHaUFRbi16YlNsQi1RdGtCczdNQVZRM1FhbUFRSElLUDVOc0tsVnozRUU3a3BRWjZXU2pLZk10MWZ3eFZES2pmQ0x3cWs0ZTI5cEc?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[위메이드 M&A] 9200억 뽑는 박관호…미르 만든 개발자들은 고용불안",
+      "preview": "",
+      "source": "딜사이트",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hM1V0MkV6M2NWNnBMbF9xWTVOYXlwN1B2cXNYRWN1WmZyS253WU5FeVY0R1F5emZsSHlfamZPY093TFNvdUNRb0IyYUtWM00?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[2026년 한국 경제 뒤흔든 7대 사건] 금융위기 이후 최고 찍은 원·달러 환율...하반기 1300원대로",
+      "preview": "",
+      "source": "신아일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVE5zWFBHOVpOMU45RG5HVUlkZGNIZ1V4NzdGakdHQ0dTQ1Zjck5QZ3lQSTE0WTN4Y3ZWVTRINDBhai1fRkU5clFNVXAtOVIydDhtZkZYSl96ZWstUjJDLWo3NnVtZ0wwTFAteGNvTW0?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[네이버-두나무 M&A] 두나무 못 품은 네이버…20조 종합금융 플랫폼 청사진 흔들",
+      "preview": "",
+      "source": "딜사이트",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05Mk9zYS1FLU5ZZzFSZjBodlJxT0JjcXdRb0dRcm5oaUZoQUZHeks4bFB5V1daUHVFQWZmZ1JwdWc1clp5NFpyM3RPbDdyOEk?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "9114 찍고 3211조 증발…개미 속 터지는 코스피 ‘G20 상승률 1위’",
+      "preview": "",
+      "source": "중앙일보",
+      "date": "2026-12-30T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BUjNsbkhQNlNNRVZtMDZ6VDNNVzhjWDJzUDREa1NUQ3FqNHFSc0ZWeDlkY1VrYzYtLWxHbVRHTDlxVFM2WEl4ZG1XT1Q1TjJiWUl2Sjhn?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 일몰 법안 처리 두고 사흘째 필리버스터 대치",
+      "preview": "",
+      "source": "데일리굿뉴스",
+      "date": "2026-12-30T20:37:46Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3REd3My1IM18zLUd5OUFBeXV0TE5nRTd0ak9NRHE2NlJobGFZNzdxZ3dOUzNFN0plVkRtcW5DVEFpT05FUFpwbDJNRU81RVNKZXNPS1ZmMDJyeXJVZjhwZ2l1cHJtbTdocHZvY9IBcEFVX3lxTFBhOE5EaUZaNlhmNEFFN2t3R09lSmVaMUMzcl9ubWdkLWVqV25FV0FPR1RFelB4RndGclAyUG5jdG1PaVFwalJOX1NlQkktMnRrSFIwTmlONklIYmVkeXQ5aWwyUWJ1RjVSMi0wX2dXbkE?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[Vision 2027] AI 중심 체질 전환 가속 … 로봇·메드텍 등 M&A로 미래 성장동력 확보",
+      "preview": "",
+      "source": "중앙일보",
+      "date": "2026-12-30T20:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fUEkwMU5Ca0x4M1lvb0FydVQwSi1ZWl8xWlFwVVM0TUVlVC1qWkdwM2I1SmdEaS1fUzFnVTJ4UHdPMDMxZE90aU5nTjV4Y3JDNFNVSURR?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "전쟁으로 얼룩진 2026…이란에서 우크라이나까지",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-30T20:29:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53R3Fuc3NTWVc0eDFQQndDLVN5OTFzRFoyTkJhNVRfbFBCSHVfRWdyRzR4TkNkT3V6VkR3LWRVQVhlT3V3N0dkcTFSVkVmRjI1WnduZ2NsMmVqVDFKTTc2c3R0T1ZYQzg?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "여야, 일몰법안 처리 대치 사흘째…연내 처리 무산되나",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T20:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53UWxhbVdHWlZGRTNmY0ZKa1ZYYTBQdnZnLWpMY1lwQjlkZGNLaEQyMzNOaU1DdzZsdlAzOWgtdG5CYnFPb0QwdXVQcXBtVWN1QTU1bEV3a19zcmPSAWBBVV95cUxNR3NwT3NRaVo5eGVrNnp5d0d1ZXB0NVlsYnczQnZ1bDJ6QUwwNHM4b1BqM2JCZ3VHdWtLNmk3SU5YUThDd21SeVdTY3lUQ1F3Mkd4bHNOclJQZUs1S00tSC0?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "preview": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "source": "BBC",
+      "date": "2026-12-30T19:59:03Z",
+      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "일몰법 처리 시한 코앞…여야 필리버스터 대치 장기화에 '기통과 법안'까지 효력 상실 우려",
+      "preview": "",
+      "source": "뉴스엔뷰",
+      "date": "2026-12-30T19:50:48Z",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fdWJUZXVid0MtZ3AtOXFIT2F5T05LTU51YThYUDZLdC1LcnF6Zm81VVJnaEl3eFpBRnZyMVlYN0w4RmZKQjRWRDNTSHN5U2Rwd0ppN05QNTM2aTdKdnRKckNpNW9Kdw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "국회측 “‘대법원장이 격려금 지급’ 명시 문건 확보”",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-30T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVC1Ccjc4OXlNZkpCRWlBS3lDekg5dVlPRmtKNW9HbG9yTld4ZTJZR0VwM0szdEhDTnFJWFhDMzdjYkVzcWRNZElkaHdVY3dtZlk2UnJQY1J0Z0hFZ1FnYVFINWFwb1UwbTJZT3hBemx3NmYwZ1NR0gFmQVVfeXFMTmY1SjdNUTRiYzFiSDhPSjRoLTBNVnJmT3JkZmdUZWtFcF85bVN4VHQ4bEhtZTRDbFBDUTZzb2pHTGpsd2tzcHhyczdTS3FDZ3pJWUxFaXJybmNxc0JDbUF1eDhtWlVR?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "나토 협박하고 방공망 정보도 취득… 핀란드 미사일 침범 사과한 푸틴의 속내",
+      "preview": "",
+      "source": "한국일보",
+      "date": "2026-12-30T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUFJGRDVtR3BLQl9QNnRzdEdQNVQxeWVSMEZCNDRuYWRLekRETG9WdjduTFBLNGozeE04V0hsMHZkUVJqSUVkVzdSbXBqTnMyLUV4cmFCbGppSkl0LUlUd3o5OGYtcHJRTm9RM3JB0gFzQVVfeXFMTkgyR3NiVFZYOVlfV3lQdm43ai0yN0MydjIzcDZsMVRLMUFGcFhCY0V0X3o5aWFLU0ZrZC1FRHhsVVRuYUlwclVRVUdiYlZZVUdSdGZoNjExZ1VGcEhXUjNoaEV0bXdTNmI5d2lnMDhTcG5Pdw?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "헌재 '숙제' 받은 국회·조희대 측… 소추사유 추가·답변 범위 재정비",
+      "preview": "",
+      "source": "한국일보",
+      "date": "2026-12-30T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43aW13U0l6NFdqSTlXSWhxUWxLUEx3VlZDZi1ULUxYOWd2cEdnckJPSUFwSHNCSHVqa0RITkEybU9BOVEzOFZjQUYwYkl6Q2pTZ0pwMm0wa3Vtai11X3QtaTB2cGtCQmNHMWN5ZzhB0gFzQVVfeXFMT3hrWTdFbDVkc3BIWUx0ZzUyNnZGRl9TR3pXWjNVYVpNZ0ZPbVV5MTFNY1pmWmpkR2FvSnNod1dxRFZSbzlmTHpNenprSVNQS08yRUVhbi04aGxWWXBkSXdCOEIxVGdndk1GX1dVa0l0RHBROA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "다시 불붙은 홍해… 후티, 사우디 시설 3곳 공습",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-30T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kNWJEc0o0VHp1NHVUUm1YTm1Weklsb0g4WktGdE1ZQUxYb1VMbFFvTFQyQjl1VVZyUm5NeWQwdmZOVUhHWFZmLWRrb05NYUVta0tsMDRuWklHWklwbDNETEN6RE9DeUh2MU5zOG9KUkM5ODDSAWZBVV95cUxQV1c1MnQyUThsYjVhQl9sbW5YRjdiQTZhaUZhNXpvNTBNcjQ5VTVVZk9wRjNzc0daeW9kQ2J4YXhUTFZXOU5lZ19kTlk2cUhaT09kSjFhd1Y0TlZ5bTVDTXZZZmxxSWc?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "이스라엘군 \"레바논 북부서 버스 공습…헤즈볼라 무기 운송\"(종합)",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T19:27:08Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTUxEaGt2Vnk3d2taVHhWU3h5X0lIdUx3VVhLQlY0UFAydVNiX3dTNzJhZkRFZHFRcy1JalQ3MG84Sl9EVGJINXJhNkQ0c0padmd6WmNDZ00xb03SAWBBVV95cUxPMGY2REdBZC0yR3FPNXRlVGltQldMVmU4UnpwYWR6YmktMlhvOTFwYUV5RzRnSTBYVVBBdE1CZm1GTUxCajR2TWt0bmRQQnJuYllQUTdvUFFZMVJaVmwyTXM?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "preview": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "source": "BBC",
+      "date": "2026-12-30T19:17:46Z",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "preview": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "source": "BBC",
+      "date": "2026-12-30T18:49:24Z",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "preview": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "source": "BBC",
+      "date": "2026-12-30T18:02:06Z",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "[포토 갤러리] 트럼프, 마러라고서 '미주 방패' 정상회의 개최",
+      "preview": "",
+      "source": "VOA 한국어 홈페이지",
+      "date": "2026-12-30T17:31:02Z",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90d3N0MEZWLXFOdW85YTBFUlRRbGhHOEdTS1ViNWJaTGRpUjBPYno5cklLTmNBOWp0X2d4UDMwQnR4d0dqMGVaQVQ1QlRadzdDQVMxYUZSaWFfV1BGNm5jWTZDeGVwb2hMVS0tdGo2WFVmS0NWMmlz0gF6QVVfeXFMTXVRN2E1RHl3TDV1OUhnaHY2YTFROGpOeS1pU1cteEU4bDUtTExobldNYmN3TjQ0Um1GMmMtYWlhUE1wVzZNUGVRY19XdWY1U0l3clN6S3JfMWFjT2hlamtqTGlhMFlESWJHdjhCMVRRS3FUcDFId0ZyNUE?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "preview": "Local police released footage showing the vehicle inside the damaged store.",
+      "source": "BBC",
+      "date": "2026-12-30T17:22:24Z",
+      "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "BBC World (영문, 미리보기 있음)",
+      "feedId": "bbc-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "약사-한약사 제도개선 논의체 '첫발'…새해 구성·출범 본격화",
+      "preview": "",
+      "source": "데일리팜",
+      "date": "2026-12-30T17:00:22Z",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYVBCRS0zZERod1FndVRTWjNkNVVSdjU3X1Z6Y0NsQ20tXzNhQkF2cHJTZmxRR3hHa0ZsZHBkOGdWX09pb2hieE52eFM2el9w?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
+      "title": "우크라 \"북한군 ‘사상자 7천 명’ 넘어…러시아 파병 누적 2만5천 명”",
+      "preview": "",
+      "source": "VOA 한국어 홈페이지",
+      "date": "2026-12-30T16:44:25Z",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pMHdGX1NoRXc0OUFQLW9vVUxwS3RTUGVMRERhX1NlRExpVzhqSFdvbEhYZkdEQ3Y5WU42Snd3S3NCakNyTDZsNXJQTnJHeEsyZEw5QnlxZWxCSDlIRURNbGs5dEhhUmxCRDFMOVFCLVdOWHl4aU9j0gF6QVVfeXFMT1pqa3otN0Q5UGxuaUgydFpiMlotMDVKOTJJU193ak1kcWIwR2x2ZW1IQllXLVhsR1RaM1VOcDdxVmhxR3NsUllFM0FKc3J6QnBidng5bjJJRGNQQ0xUVUUxQ0J1WXVzcWd2TU9sOFcwUHlWVVo5aXRPd1E?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
     {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "preview": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -44,7 +2676,21 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
+      "preview": "",
+      "source": "미주중앙일보",
+      "date": "2026-12-30T16:26:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WSExTN2ZVTEhaclc5dG0wX3FoOTF6ZzhtNS14RVBCbHBzVHBvMk4yRU5odWM1d1hUSkY0OE9SUEhDNUVpOEUwcURWRG1NR2o4OXAzbHdpYmRCMGloM0s4d1pB?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
@@ -58,7 +2704,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
@@ -72,7 +2718,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
@@ -86,7 +2732,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
@@ -100,7 +2746,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "美·中, 우주 무기 실험 진행 중… 현실로 다가온 ‘스타워즈’",
+      "preview": "",
+      "source": "조선일보",
+      "date": "2026-12-30T15:37:00Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVZDb28yMXBia2xNQ2FqTFpaR3pxajNyWkpMWmtlbmY5ODVwVVZONnc1R1R3NlkwNnp5SVhwVDZmVlVzUVlsY2dSYy1Db3NjallWSVU1NF9INmRrN19xQ3BXd0RmN0xnVEc4Uk5PVEJkejM0MnFWTVZ0bVhUNU84WjJFcw?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 30일자",
@@ -114,7 +2774,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -128,7 +2788,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -142,7 +2802,21 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "4300∼9000… ‘롤러코스피’ 내년 전망도 극과 극",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-30T15:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZbTRvQ3pKTGdta1JscTVQUDZ5Ylp6TWhBei1OS0Zpa25CcHhrSDE4R1lrSEJQRFB4WXRCLWFhd2p0S1BlemVza2hSc05jLW5QVnBqZnpib0pTSEd2N0dMS3ZBV1hBOWd4N0xOb1pfYzJQclBTS2fSAWZBVV95cUxQcjVuVmxaa0M2Vmc4aXliRFAtU21Pc3hDeGxYQ3lkSzJmUUFvaHl3U1FTcHVsbnNCdkdDUERXbllYbnBoWXNRTVRmTDBrbnhIaWhxOVloQWxzdllBbzVKTVNzRGRKLVE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "네이버·두나무 결합 막았다…공정위 \"소비자 피해 우려\"",
@@ -156,7 +2830,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[천자칼럼] 성곽 옆 주택",
@@ -170,7 +2844,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피",
@@ -184,7 +2858,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[정치브리핑] 이정현 검찰총장 지명…최민희 징계 법정으로, 여야 민생입법 대치",
@@ -198,7 +2872,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "폭락장인데 \"사라\" 매수 의견…증권사 보고서는 대체 왜",
@@ -212,7 +2886,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'만스피' 꿈꾸다가 반토막…개미들은 29조 원 손실 눈물",
@@ -226,7 +2900,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
@@ -240,7 +2914,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 탄핵소추단 \"조희대측 거의 묵비권\"",
@@ -254,7 +2928,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한기호·유상범·박정하, 국힘 선정 ‘국정감사 우수·공로 의원’",
@@ -268,21 +2942,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
-    },
-    {
-      "title": "여야, 동시 '비대위 전환론'…총선 앞두고 '격랑' 촉각",
-      "preview": "",
-      "source": "더팩트",
-      "date": "2026-12-30T15:00:05Z",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50OVZ2Q1U2TFNiQWtncUNJQlNVS19JNVU4R01FMXdjQmt4cE5ndVNHOGxUTkg5V1lub2V3eGdvb2psOUtKVlhIMDRDUWV1OWwtb3N1Ym9SMm_SAVNBVV95cUxPbHJOcHBPUndzSFg3aEl5a2RFVnJtVk1QcDZfR241Z1lGZFBtTmNYRUx6cURjOHY2TzJ0SXdFWGQ1cTNIVGtTTEQ0cEZTajFyd3BiSQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "26 결산] 분열의 사회…일상화된 여야 대결 정치 - 정치 | 기사",
@@ -296,7 +2956,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "여야, 동시 '비대위 전환론'…총선 앞두고 '격랑' 촉각",
+      "preview": "",
+      "source": "더팩트",
+      "date": "2026-12-30T15:00:05Z",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50OVZ2Q1U2TFNiQWtncUNJQlNVS19JNVU4R01FMXdjQmt4cE5ndVNHOGxUTkg5V1lub2V3eGdvb2psOUtKVlhIMDRDUWV1OWwtb3N1Ym9SMm_SAVNBVV95cUxPbHJOcHBPUndzSFg3aEl5a2RFVnJtVk1QcDZfR241Z1lGZFBtTmNYRUx6cURjOHY2TzJ0SXdFWGQ1cTNIVGtTTEQ0cEZTajFyd3BiSQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "박성민 의원 ‘2026 국정감사 우수의원’ 선정",
@@ -310,21 +2984,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
-    },
-    {
-      "title": "[강원정가 결산] 강원특별법, 세 번의 문턱 넘은 힘은 ‘원팀’…+α 개정은 과제로",
-      "preview": "",
-      "source": "강원일보",
-      "date": "2026-12-30T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmOGtKNXRYUjN2UDZhM0E3cXJrblRqNEUxc052eUNKbjFJemI1YXB1djZiM3ZEZXBUa3BKVGU5SkdNUnI3bllPeGdIWWtmX3R6SERXc1VsS0EwMWM?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"올해 개미들 29조원 손실\"…코스피 7764 가야 본전 찾는다",
@@ -338,7 +2998,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "[강원정가 결산] 강원특별법, 세 번의 문턱 넘은 힘은 ‘원팀’…+α 개정은 과제로",
+      "preview": "",
+      "source": "강원일보",
+      "date": "2026-12-30T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmOGtKNXRYUjN2UDZhM0E3cXJrblRqNEUxc052eUNKbjFJemI1YXB1djZiM3ZEZXBUa3BKVGU5SkdNUnI3bllPeGdIWWtmX3R6SERXc1VsS0EwMWM?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "트럼프 \"푸틴과 포로교환 논의‥종전 원한다는 강한 느낌 받아\"",
@@ -352,7 +3026,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
@@ -366,7 +3040,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "대통령실의 역할",
@@ -380,7 +3054,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "설탕은 줄이고 경쟁력 높이고… K푸드의 저당 승부수",
@@ -394,7 +3068,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
@@ -408,7 +3082,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 22.9% 올라 'G20 1위'…고점 대비론 43% 급락 '체감은 폭락장'",
@@ -422,7 +3096,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 탄핵소추단 “조희대 측, 헌재서 ‘묵비권 수준’ 답변 회피…감사원 문건에 대법원장 명시”",
@@ -436,7 +3110,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "사업 재편이 바꾼 유럽 M&A 지형…내년에도 카브아웃 큰 장",
@@ -450,7 +3124,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "러, 새해 휴전 직전 우크라 공습…젤렌스키 \"北 미사일도 사용\"(종합)",
@@ -464,7 +3138,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "청와대 직원과 도시락 오찬한 이 대통령…\"역사적 변곡점 서 있어\"",
@@ -478,7 +3152,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
@@ -492,7 +3166,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
@@ -506,7 +3180,21 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "일본·필리핀 손잡자 발끈한 중국, 대만 앞바다에서 실력 행사 나섰다 [밀리터리노트]",
+      "preview": "",
+      "source": "서울신문",
+      "date": "2026-12-30T13:28:00Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRUlYN01oeFo5eXZNcTZGTE5CX0pHYlNPemFkNFlRUlN2Nm9kYXVCY0hFM1Q5NVNzdmlIZm9zQ0dKZERiU3JpSll3S0dHRF81WGlVem1kYjdNR01MdEFKa3lTcE1hX05ZenVvbmVVRmxBN25WNE5KMDZndmpaQzQ?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "강승규 의원, 국민의힘 ‘2026 국정감사 우수의원’ 수상",
@@ -520,7 +3208,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9%",
@@ -534,7 +3222,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "외국인 감시하려 퇴직 경찰까지 동원?…현지서도 난리 난 이곳",
+      "preview": "",
+      "source": "마켓인",
+      "date": "2026-12-30T13:19:50Z",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fVWJHRXhERHNHNTVqR2NYY3B2QXVEb09mTjdkR2FPaGVlSTFWbk5vQ3VOanJxVjdtRWVMdkVXVFY1SmtsWHVXMmdKYWxTTGUwT0ViTmdPb21WSVVGT041d29DWXRuTUItU3BJcGNJaF91UTA?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -548,7 +3250,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "UAE 당국, ’여객기 추락 시도’ 플라이두바이 부기장 기소",
@@ -562,7 +3264,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "산속 사찰에 3억원 마이바흐, ‘무소유’ 주지스님 차였다…태국 발칵",
@@ -576,7 +3278,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "2026년 일몰법 결국 폐지?…여야 필버 대치에 연내 처리 '가물'",
+      "preview": "",
+      "source": "KBC광주방송",
+      "date": "2026-12-30T12:53:10Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RSzk1V1VPcDZsZTBleUpEd2hyS0JkN2lMdzVUZEpMcDNWRnJ6Sl9kWU1TR3c1ZmtYUXJ5WlpPRmRrczBlU0VpNUVZNk5MbDBYVFN6dE1Wek01SHBvaXZLZw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "New Dune film to be released in China despite cancellation of premiere",
@@ -590,7 +3306,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
@@ -604,7 +3320,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 올해 22.9% 상승·코스닥 15.8% 하락…증시 양극화",
@@ -618,7 +3334,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[지식의 발견] 세금으로 강남 집값은 잡았는데…오르는 전월세는?",
@@ -632,7 +3348,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과'",
@@ -646,7 +3362,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "외국인 감시하겠다?…'개그맨 출신' 日 지사 발언 '논란'",
@@ -660,7 +3376,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "태릉골프장에 6,800가구 공급 추진…2029년 9월 착공",
@@ -674,7 +3390,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "해 넘기면 사라지는 일몰법…여야 ’네 탓’ 평행선",
@@ -688,7 +3404,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정쟁 또 정쟁... 해넘기는 강원도 법안",
@@ -702,7 +3418,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "지방세법 등 일몰 법안 5건, 연내 처리 어려울 듯…여야는 ‘네 탓 공방’",
@@ -716,7 +3432,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "조희대 측 \"끝까지 각하 주장\"…국회 측 \"나와서 진실 밝혀야\"",
@@ -730,7 +3446,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“회피와 은폐 전략”·“국회가 입증하라”…재판 뒤 ‘난타전’",
@@ -744,7 +3460,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한국 오겠다는 외국인들 쏟아지는데…'이를 어쩌나' 비상",
@@ -758,7 +3474,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
@@ -772,7 +3488,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
@@ -786,7 +3502,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Corsican crime figure shot dead in French Riviera",
@@ -800,7 +3516,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "전남광주 북구, 국회도서관 분관 유치 서명운동 참여자 ‘10만 명’ 돌파",
@@ -814,7 +3530,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "강승규 의원 국정감사 2관왕, 농민도 당도 인정 > 뉴스",
@@ -828,7 +3544,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 올해 22.9% 상승해 G20 1위…코스닥은 15.8% 하락",
@@ -842,7 +3558,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[숫자로 본 2026 코스피]1년간 23% 상승, 고점 대비 43% 하락…서킷브레이커 11회",
@@ -856,7 +3572,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비",
@@ -870,7 +3586,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "9천 찍었던 코스피…5,170선으로 올해 증시 마침표",
@@ -884,7 +3600,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Resident investigated after eight killed in German building collapse",
@@ -898,7 +3614,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
@@ -912,7 +3628,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "네타냐후, 또 관저서 버틴다…현직 이스라엘 총리는 호텔 신세",
@@ -926,7 +3642,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
@@ -940,7 +3656,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식",
@@ -954,7 +3670,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김성범 의원, 2026년 국정감사 우수 국회의원에 선정",
@@ -968,7 +3684,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "4천 출발해 9천 찍고 5천 마무리…되짚어본 ‘롤러코스피’",
@@ -982,7 +3698,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "미국서 태어난 11세 쌍둥이…티베트 서열 3위로 즉위",
@@ -996,7 +3712,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
@@ -1010,7 +3726,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
@@ -1024,7 +3740,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 러, 김정은 '우크라전 군사지원' 약속에 \"北과 관계 발전 매우 중시\"",
@@ -1038,7 +3754,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"돈 대신 포켓몬 카드 주세요\"…어느 치과의사의 파격 제안",
@@ -1052,7 +3768,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[이슈빡] 부동산 시장 '추세 하락'?…2027년 부동산 최대 변수는?",
@@ -1066,7 +3782,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "맥도날드 직원에 음료 끼얹은 남성…'딸 옆에서 쓰레기 치워서'",
@@ -1080,7 +3796,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
@@ -1094,7 +3810,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회제도개선추진단 “결산 심사기한 준수 등 중장기 과제 단계적 추진”",
@@ -1108,7 +3824,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 22.9%↑ 상승률 G20 1위…AI·반도체가 이끌었다",
@@ -1122,7 +3838,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
@@ -1136,7 +3852,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
@@ -1150,7 +3866,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
@@ -1164,7 +3880,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국토장관 \"최단기 착공 모델 적극 활용해 3기 신도시 적기 입주\"",
@@ -1178,7 +3894,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "월가 예측 뒤엎고 11년만에 최대폭 오른 美달러…내년에는?",
@@ -1192,7 +3908,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "중학생에 콘돔 나눠줬던 美의원…이번엔 음주운전 기준 강화",
@@ -1206,7 +3922,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "튀르키예 \"러 S-400 방공시스템 국외로 반출\"… 미 F-35 전투기 도입 궤도에 오를까",
@@ -1220,7 +3936,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "미 보고서, '2027 대만 침공' 문구 삭제…\"합동작전은 강화\"",
@@ -1234,7 +3950,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "9000 찍었던 코스피, 6개월 만에 반토막",
@@ -1248,7 +3964,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“탄핵은 비상벨이지 초인종 아니다”… 국회 간 대학생들 포럼서 비판",
@@ -1262,7 +3978,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "공무원연맹 “국회, 정년 연장 책임 회피···존재 이유 뭔가”",
@@ -1276,7 +3992,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "박정하, 국민의힘 ‘2026 국정감사 우수의원’ 상패 수상",
@@ -1290,7 +4006,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 G20 중 상승률 1위 찍은 코스피…개미에겐 '역대급 롤러코스터'",
@@ -1304,7 +4020,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "【국회】김선교 국회의원, '해양레저산업 육성 및 지원에 관한 법률' 대표발의!",
@@ -1318,7 +4034,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "曺 대법원장 측 “국회 탄핵소추권 남용 끝까지 주장”",
@@ -1332,7 +4048,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "오늘의 SBS 뉴스헌터스 예고 (12월 30일)",
@@ -1346,7 +4062,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "이달희 의원, 국민의힘 선정'2026 국정감사 우수의원' 수상!",
@@ -1360,7 +4076,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국내 경영권 M&A 127조6077억, 사상 첫 100조 돌파",
@@ -1374,7 +4090,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "’사형 선고’ 방글라 전 총리 지지파-반대파 충돌로 17명 사망",
@@ -1388,7 +4104,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "유상범, 국민의힘 ‘2026 국정감사 공로의원’ 상패 수상",
@@ -1402,7 +4118,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "AI 투자서 사업재편까지…빅딜 풀어낸 차세대 ‘M&A 마스터키’ [시그널]",
@@ -1416,7 +4132,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 1.16% 내려 5,177로 올해 마감",
@@ -1430,7 +4146,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야, 이틀째 필리버스터 대치…일몰법 연내 처리 불투명",
@@ -1444,7 +4160,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'커피믹스 아버지' 김재명 동서 명예회장 별세…향년 104세",
@@ -1458,7 +4174,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 들락이는 대기업 직원들 \"로비스트 등록해야\"... 정부 첫 로비규제법 추진",
@@ -1472,7 +4188,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[사설] 전북특별법 개정안, 새해 국회 신속 처리해야",
@@ -1486,7 +4202,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "커피믹스로 세계인 입맛 잡은 '커피왕'",
@@ -1500,7 +4216,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "해킹 잇따르는 프랑스…하원·총선정보 사이트도 피해",
@@ -1514,7 +4230,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "휠라 인수해 한국 첫 '글로벌 패션기업' 일궈",
@@ -1528,7 +4244,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "유튜브 '100만 뷰'…김정관 산업부 장관의 소통법",
@@ -1542,7 +4258,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "에쓰오일, 16년째 문화예술 나눔공연",
@@ -1556,7 +4272,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
@@ -1570,7 +4286,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "ETF 순자산 413조원…하루 거래대금은 코스피의 72%",
@@ -1584,7 +4300,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위",
@@ -1598,7 +4314,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 5177.8로 올해 마감",
@@ -1612,7 +4328,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
@@ -1626,7 +4342,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 이정현 검찰총장 후보자 \"공소취소, 국민 눈높이 맞게 판단할 것\"",
@@ -1640,7 +4356,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 이정현 검찰총장 후보자 \"막중한 책임감…사법제도 정책 위해 최선\"",
@@ -1654,7 +4370,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "서천호 의원 발의 농어업 세제지원법, 국회 본회의 통과",
@@ -1668,7 +4384,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "9000 찍고 4600선 밀려 ‘롤러코스피’…반도체 물린 개미 울었다",
@@ -1682,7 +4398,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정희용 의원, 국민의힘 국정감사 공로의원상 수상",
@@ -1696,7 +4412,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 22.9% 상승·코스닥 15.8% 하락…ETF 400조 시대",
@@ -1710,7 +4426,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "아프리카 모잠비크서 가톨릭 신자 34명 납치·피살…IS 배후 추정",
@@ -1724,7 +4440,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "다카이치 ‘대만 유사시’ 발언 여파…중·일, 상대국 총영사 승인 미뤄",
+      "preview": "",
+      "source": "한겨레",
+      "date": "2026-12-30T09:10:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOejFVWTRTclNuQkhVX2dHS21iWnRZcjR4eFMxUnBhbEw2ZHBoWFZlTzdjdHJGbHZJV2FITGJZMHNLczBaS0Q5UlBEeHJxampUYnZoNHNNVG1iNmFGYWw0X0VXcWtQUjhzUTkyckJKa2xkRnRUbndSZzZxNnZvM1pmNzFB?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "코트라 부서장 일동, 부산 이전 공개 반대…\"수출 경쟁력 문제\"",
@@ -1738,7 +4468,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, G20중 최고상승률인데 체감은 '뚝'…수치로 본 올해 증시",
@@ -1752,7 +4482,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
@@ -1766,7 +4496,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "신성범 의원, 국정감사 우수의원 선정",
@@ -1780,7 +4510,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"방 안 뺀다\" 버티는 네타냐후…신임은 호텔 신세",
@@ -1794,7 +4524,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
@@ -1808,7 +4538,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[엘티씨 M&A]② 중복상장 막히자 인수…엘에스이 합병·주주환원 숙제",
@@ -1822,7 +4552,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "불황에 나온 ‘알짜 매물’ 잡아라···유통가 M&A 전쟁 막 올랐다",
@@ -1836,7 +4566,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해도 힘들었는데 내년은 더하다…한국 기업들 '초긴장'",
@@ -1850,7 +4580,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "하이브리드카 놓친 '美 빅3'…韓·日에 안방서 첫 역전 당해",
@@ -1864,7 +4594,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'AI 직원'에 사번까지 준 동원",
@@ -1878,7 +4608,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "포스코 차기 회장 33명 도전장",
@@ -1892,7 +4622,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "HL그룹 회장 장·차녀 전무 승진",
@@ -1906,7 +4636,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "삼성SDI, 북미 두 번째 단독 생산거점 마련",
@@ -1920,7 +4650,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "HD현대重 노사, 업계 첫 '산업전환 특별협약'",
@@ -1934,7 +4664,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "임종석 \"지금 민주당은 넘어지고 있다\"…연이틀 쓴소리",
@@ -1948,7 +4678,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정부는 쿠팡 옥죄는데…\"땅값 69억 내줄게\" 지방서 러브콜",
@@ -1962,7 +4692,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회사무처·국토안전관리원 ‘국회 경내 지반 안전점검’ 업무협약 체결",
@@ -1976,7 +4706,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "李대통령의 2026년, 환호로 열고 '돌맹이'로 마침표",
@@ -1990,7 +4720,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[포토] '하트 풍선' 든 李대통령 부부",
@@ -2004,7 +4734,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[포토] 올해 마지막도 “이상 無”",
@@ -2018,7 +4748,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김성범 의원, 한국산업경영인 선정 ‘2026 국정감사 우수 국회의원’ 선정",
@@ -2032,7 +4762,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'18석' 범여소수 4당, 필버 정국서 존재감",
@@ -2046,7 +4776,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "지역구 송년회까지 파고든 與野 '계파 싸움'",
@@ -2060,7 +4790,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "대미투자 압박·쿠팡 제재 갈등…美와 숙제 남긴 '한국외교 1년'",
@@ -2074,7 +4804,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김정은 \"여전히 트럼프에 좋은 감정\"",
@@ -2088,7 +4818,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "핵전쟁 직전까지 갔었다…美-쿠바, 120년 질긴 악연",
@@ -2102,7 +4832,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "천당과 지옥 오간 코스피·뒷걸음질 코스닥…2026 증시 결산",
@@ -2116,7 +4846,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "美는 빅딜로 판 키우는데…韓은 시작부터 '독과점 잣대'로 제동",
@@ -2130,7 +4860,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "혁신 싹부터 자른 공정위…20조 빅딜 무산",
@@ -2144,7 +4874,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "쿠바까지 뻗친 美 '돈로주의'…中 대만 침공·러 팽창 부추길 수도",
@@ -2158,7 +4888,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정점식 \"조정식 국회의장, 통과된 일몰법 3건 정부에 이송해야\"",
@@ -2172,7 +4902,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'살 빼고 싶으면 한국서 사세요'…애타게 기다리던 소식 떴다",
@@ -2186,7 +4916,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준",
@@ -2200,7 +4930,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야, 이틀째 필리버스터 대치…못 끝내면 일몰법 연내처리 무산(종합)",
@@ -2214,7 +4944,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[위메이드 M&A] 경영권 매각, 끝내 해 넘긴다…새 이사진 뽑고도 또 미뤄져 : 네이버 블로그",
@@ -2228,7 +4958,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 22.9% 상승해 5177 마감…코스닥은 15.8% 하락",
@@ -2242,7 +4972,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "조원태 \"아시아나 인수, 항공 생태계 복원 위한 결단…돌아가도 같은 결정\"",
@@ -2256,7 +4986,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[위메이드 M&A] 경영권 매각, 끝내 해 넘긴다…새 이사진 뽑고도 또 미뤄져",
@@ -2270,7 +5000,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 달려간 조상호 세종시장 \"240억원 규모 재정특례 일몰 막아야\"",
@@ -2284,7 +5014,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“탄핵 자신 없다” “당연히 인용”…소추사유 추가도 불명확한 국회",
@@ -2298,7 +5028,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야, ‘조희대 탄핵’ 대치에 D-1 일몰법안 통과 난항…네탓 공방만",
@@ -2312,7 +5042,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "JP모건, M&A 재무자문 '왕좌'… 회계 삼일, 법률 김앤장 1위",
@@ -2326,7 +5056,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코로나 때보다 안 나간다…일본인 2명 중 1명 집콕",
@@ -2340,7 +5070,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "개미들 천불나게 하는 통계... 올해 코스피 상승률 22.9%로 주요 20國 중 1위",
@@ -2354,7 +5084,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "삼성·SK 中공장 장비 반입 허가 해 넘길 듯",
@@ -2368,7 +5098,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "CES서 성과급 투쟁한다는 삼성전자 DX부문 노조",
@@ -2382,7 +5112,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "전통 식문화 재해석 … 경북, K푸드 실험장으로 뜬다",
@@ -2396,7 +5126,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'압도적 1위간 결합'이 문제라는 공정위",
@@ -2410,7 +5140,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "IMF 서슬에, 시중은행 13곳 간판 내려…4대 금융지주 체제로",
@@ -2424,7 +5154,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국내은행 인수한 외국자본…수조원 차익에 '먹튀 논란'",
@@ -2438,7 +5168,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "외화난에 해외점포도 줄폐점…이젠 'K금융' 도전장",
@@ -2452,7 +5182,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정점식 \"조정식 국회의장, 일몰법 3개 속히 정부 이송하라\"",
@@ -2466,7 +5196,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "일몰법안 처리 시한 임박...여야 필리버스터 대치 속 ‘민생 입법’ 비상",
@@ -2480,7 +5210,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다",
@@ -2494,7 +5224,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "롤러코스피 한 해…코스피 22.9%↑·코스닥 15.8%↓",
@@ -2508,7 +5238,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "민영화된 은행…부실 줄었지만 '관치금융'은 여전",
@@ -2522,7 +5252,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "흩어져있던 금융감독기구, 위기 이후 통폐합 빨라져",
@@ -2536,7 +5266,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코트라 부서장들 \"부산 이전하면 투자 기회 경쟁국으로 간다\"",
@@ -2550,7 +5280,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[오그랲] 앤트로픽은 왜 개발자들의 공공의 적이 됐을까?",
@@ -2564,7 +5294,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"日골프장 살린 노하우로 … 이젠 M&A도 돕죠\"",
@@ -2578,7 +5308,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "4대 금융지주 '생산적 금융' 첫해 119조 공급",
@@ -2592,7 +5322,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'4년째 제가 막내예요'…알고 보니 18만명이 사라졌다",
@@ -2606,7 +5336,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "금융도 'AI 비서' 시대 열린다…사람 대신 카드결제·계좌이체",
@@ -2620,7 +5350,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "보험설계사 판매수수료 최대 7년간 나눠 준다",
@@ -2634,7 +5364,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "철강·석화 구조조정 딜레마…줄이자니 시장 놓치고, 버티자니 적자",
@@ -2648,7 +5378,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "살벌한 물가에 주식 계좌도 박살…\"車도 가방도 다 못 사요\"",
@@ -2662,7 +5392,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "신협, 햇빛소득마을에 상호금융업계 첫 대출",
@@ -2676,7 +5406,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'軍적금' 꼬박꼬박 낸 장병에…금융위, 신용평가 가점 추진",
@@ -2690,7 +5420,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "고물가에…세금 깎고 현금 뿌리는 선진국",
@@ -2704,7 +5434,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "호주, 고금리發 부동산 PF 쇼크…4.3조원 투자 국민연금도 불똥",
@@ -2718,7 +5448,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "트럼프 \"쿠바 대표단과 매일 협상…美증시, 역사적 투자 기회\"",
@@ -2732,7 +5462,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"인간은 저능아…AI 기업이 사회 장악\"",
@@ -2747,7 +5477,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "농지·농업시설·농기계 지방세 감면 2029년까지 연장",
@@ -2761,7 +5491,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "2026년 마지막 밤을 팝니다…유통가 '카운트다운' 쟁탈전",
@@ -2775,7 +5505,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
@@ -2789,7 +5519,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 5,177.80 코스닥 779.11",
@@ -2803,7 +5533,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "일시금 대신 할부로 받겠다…석탄발전사 18조 손실 해법",
@@ -2817,7 +5547,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "입학식 아직 멀었는데…책가방 판매 불티",
@@ -2831,7 +5561,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라",
@@ -2845,7 +5575,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "민주당만 겨눈 줄 알았는데…국힘도 뼈아팠던 대학생들 쓴소리",
@@ -2859,7 +5589,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "방사청, 물자 낙찰하한율 83%→90%…\"방산업체 경영 지원\"",
@@ -2873,7 +5603,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "배경훈 \"독파모로 미·중 추격 한계…10조 파라미터 AI 도전\"",
@@ -2887,7 +5617,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "포스코홀딩스 차기 회장 후보 33명 확정…내년 1월 5∼6인 압축",
@@ -2901,7 +5631,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[주식] 코스피 뚝, 제약지수 쑥…알지노믹스 15% 급등",
@@ -2915,7 +5645,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "유엔 보고관, 가수 비에 \"미얀마 공연 취소·재고해 달라\"",
@@ -2929,7 +5659,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "해 넘기는 정년 연장 입법, 공무원연맹 “여야, 정치적 계산 멈추고 결단하라”",
@@ -2943,7 +5673,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "박진선 한국식품산업협회장 신년사, \"K-푸드의 글로벌 시장 확대에 앞장서겠습니다\"",
@@ -2957,7 +5687,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[마켓뷰] 2026 ‘마지막 거래일’ 코스피 하락 마감…코스닥은 상승",
@@ -2971,7 +5701,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "`李 전용기 늦장 이륙` 꼬집은 최은석 의원, 국민의힘 국정감사 공로의원상",
@@ -2985,7 +5715,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "숫자로 본 2026년 코스피…1년새 23% 오르고 최고점 보다 43% 떨어져",
@@ -2999,7 +5729,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "‘9000’ 찍었던 코스피, 5177로 마감…외국인 232조원 팔았다",
@@ -3013,7 +5743,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "구천피 직진 코스피, 5177 마감…고점대비 시총 3100조 증발",
@@ -3027,7 +5757,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 통과한 일몰연장 무용지물 되나… 민생 입법 걸고 여야 '치킨게임'",
@@ -3041,7 +5771,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "‘한여름밤 꿈’ 같았던 2026년 코스피···1년새 23% 올랐지만 최고점보다 43% 추락",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-30T08:08:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53WnhGQnlNS09Ydk81ckJLYjNoYS1OdjEzb2FhVHM5SnpXTGtKX2hYTG5NMWhkV3hUa3plUDJJZnhuTTdRcEt2QmtsVXZGbnFXZlQ5bkZmZndrZ9IBX0FVX3lxTE85NXdla0tzVGFYd2RFdEVoUzFzbFFLNllWNFFCTER5cUdlTTJuX1FiZ2xhQUFCZG5WZml2OThfTlk2T3dDTENxSklzMmw4aGdaeDdvLUxRNHhfUWFxYS1z?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "코스피 올해 22.9% 상승, 주요국 1위…외국인은 262조 순매도",
@@ -3055,7 +5799,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "트럼프는 '3차전쟁' 두려워하는데.. 미국산 대두 산 中, 노림수는 [워싱턴나우+]",
@@ -3069,7 +5813,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "롤러코스터 탄 올해 코스피…고점 대비 급락에도 연간 상승률 G20 1위",
@@ -3083,7 +5827,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "이상휘 국회의원, 2026년 국정감사 우수의원 선정…‘국리민복상’ 수상",
@@ -3097,7 +5841,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“46년 된 잠실중 개축 확정”…잠실 4·6동 중학생 전원 수용 추진",
@@ -3111,7 +5855,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "‘曺탄핵’으로 여야 만난 대학생들...“권력횡포” “이중잣대” 정치권 질타",
@@ -3125,7 +5869,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 1%대 하락 마감…코스닥 사흘 연속 강세",
@@ -3139,7 +5883,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야 '탄핵' 정면충돌‥일몰법 해 넘기나",
@@ -3153,7 +5897,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[신년사] 김교흥 의원 “K-푸드 수출 성과, 국민 식탁까지”",
@@ -3167,7 +5911,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "아워홈, K푸드 수출 다변화···국·탕류 수출 109% ↑",
@@ -3181,7 +5925,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[신년사] 김교흥 \"K-푸드 성장의 결실, 국민의 식탁으로 이어가겠다\"",
@@ -3195,7 +5939,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "거창·산청·함양사건 유족, 국회 찾아 \"배·보상법 통과 촉구\"",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T07:46:08Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OGN0NVNObS05WEM0RnpOWVJqaVF0WmxBQkxYdk1EODhZa0xNQk1kRGJtRVRnYU9idEF5bjBOcTU0aFpxSHhmVVBRYzVfNWRXRnktVmFuR0czV3PSAWBBVV95cUxPV2gxeUZ6ejlGYjAtTVhtWDRfOURBM0h4bF8tN21qRXB2ZDB1OUN5MDlUOTJXdVlLVTM1cy12VWd3TTdrOUpQUF8zWTMxcGxOU1lXU3pwWjFhdlVTNzNQb18?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "위메이드 경영권 매각 또 연기…결국 해 넘긴다",
@@ -3209,7 +5967,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"자녀 공제, 남편이 받을까 아내가 받을까?\"…맞벌이 부부 절세 전략 [절세의 기술] ⑤",
@@ -3223,7 +5981,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "‘여전히 찬란한’ 김혜자…춘사영화제 여우주연상",
@@ -3237,7 +5995,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "9천피에 취했던 2026년, 5177으로 폐장…함께 쓰는 반성문",
@@ -3251,7 +6009,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'9000피' 찍었던 코스피…5177로 올해 거래 마무리",
@@ -3265,7 +6023,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "강달러에 하이닉스 배당금 역송금 경계까지…환율 2.7원 오른 1333원 마감 [김혜란의 FX]",
@@ -3279,7 +6037,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김정재 의원, 국민의힘 ‘2026년도 국정감사 우수의원’ 수상",
@@ -3293,7 +6051,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "4224→9114→5177…AI·반도체에 웃고 운 코스피",
@@ -3307,7 +6065,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[외환] 환율 1333.0원으로 상승…배당금 환전 대기",
@@ -3321,7 +6079,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 올해 마지막 거래일 1.16% 하락",
@@ -3335,7 +6093,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 중수청·경찰청·관세청 등 210명 '마약제로 합수본' 출범",
@@ -3349,7 +6107,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 탄핵소추단 “曺 대법원장 측, 거의 묵비권 행사 수준”",
@@ -3363,7 +6121,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 올해 5177로 마감‥연간 상승률 22.9%",
@@ -3377,7 +6135,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
@@ -3391,7 +6149,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "‘9천’ 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%",
@@ -3405,7 +6163,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[여의도1번지] 曺 탄핵 대치 속 여야 ’일몰법’ 협상 주목",
@@ -3419,7 +6177,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "AI 회의론에 공급 과잉 우려까지…알루미늄값 18개월 만에 최저",
@@ -3433,7 +6191,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'제2의 베네수엘라' 원한 트럼프…쿠바 '백기투항' 요구 [워싱턴나우+]",
@@ -3447,7 +6205,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "해상경정장 도입 국회서 본격 논의…해수부 소관 별도 법률 제정 제안",
@@ -3461,7 +6219,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
@@ -3475,7 +6233,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[장마감 시황] 올해 20% 오른 코스피…종가는 5177.80",
@@ -3489,7 +6247,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "9천피 찍었던 코스피, 5177.80으로 올해 정규장 마감",
@@ -3503,7 +6261,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 반도체 쇼크에 1%대 하락…5177.80 폐장",
@@ -3517,7 +6275,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
@@ -3531,7 +6289,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "이달 코스피 하락에도…우주·신재생·로봇 ETF는 '산타 랠리'(종합)",
@@ -3545,7 +6303,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'9천' 찍었던 코스피, 5,177로 피날레…연간 상승률 22.9%(종합)",
@@ -3559,7 +6317,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "트럼프가 멈춰 세운 쿠바 광산…측근이 '눈독' 들인다는데",
@@ -3573,7 +6331,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "曺 탄핵 \"자신 없다\" 김의겸, 결국 탄핵추진단 사임",
@@ -3587,7 +6345,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“1만피는 헛된 꿈이었나” 코스피 5100선 마감…올해 상승분 80% 반납",
@@ -3601,7 +6359,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "최민희, '당원자격정지 2년' 징계효력정지 가처분 신청",
@@ -3615,7 +6373,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "中, 남중국해 영유권 분쟁 해역서 무력시위…日, 견제 강화(종합)",
@@ -3629,7 +6387,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "반도체 부진 속 코스피↓ 코스닥↑",
@@ -3643,7 +6401,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "[사사건건] 헌재, 양측에 보완 요구…여야의 해석은?",
+      "preview": "",
+      "source": "KBS 뉴스",
+      "date": "2026-12-30T06:59:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQX1FMbnAwa0NCUkVPbmJvTDJqdld2ZTFzeWJ6M0VqUU1tQnJVb3MyczluUWQ1a3hTWUw0U0VVY3ZzbVpNOGtRaldKRzdQZlAyOTdUVFF1U1drZXlOZTNRQnVsT1hzdw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "국회 소추단 “사법부 수장 맞나”…“확인 불가” 반복한 조희대 측에 [지금뉴스]",
@@ -3657,7 +6429,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "관세청, 'K-푸드' 수출 돕는 품목분류 지침서 발간",
@@ -3671,7 +6443,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김길수 영월군수, 국회 찾아 고속도로·철도 현안 논의",
@@ -3685,7 +6457,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "밴스, 이스라엘 안보보좌관과 이란전 향방 논의···“트럼프, 전투 재개 여전히 고려”",
@@ -3699,7 +6471,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 마지막 거래일 코스피는?",
@@ -3713,7 +6485,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "평소 3천 명 수준인데‥'총궐기' 열린 날 국회 앞에 5배 인파",
@@ -3727,7 +6499,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "법무부·국회, 소년사법제도 개선을 위한 정책토론회 개최",
@@ -3741,7 +6513,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'1만피' 바라봤는데...코스피, 고점 대비 45% 폭락한 5,100선으로 올해 마감",
@@ -3755,7 +6527,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "유상범 의원, 국민의힘 선정 ‘2026 국정감사 공로의원’ 수상",
@@ -3769,7 +6541,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "박정하 의원, 국민의힘 선정 ‘2026년도 국정감사 우수의원’ 수상",
@@ -3783,7 +6555,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 올해 마지막 개장일...0.97% 내린 5187.65 마감",
@@ -3797,7 +6569,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한기호 의원, 국민의힘 ‘2026 국정감사 우수의원’ 선정",
@@ -3811,7 +6583,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "폐장일 코스피 1.16%↓ 마감…연간으론 22.9% 상승",
@@ -3825,7 +6597,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "“’외국인 생활감시원’ 검토?“…일본 지사 당선자의 선 넘는 발상",
@@ -3839,7 +6611,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 올해 마지막 거래일 1.16% 하락해 5,177.80서 장 종료",
@@ -3853,7 +6625,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정희용 의원, 국힘 ‘2026 국정감사 공로의원상’ 수상",
@@ -3867,7 +6639,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "동물복지기본법 국회 법안소위 통과..동물단체는 “진전 아닌 퇴보”",
@@ -3881,7 +6653,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "신세계면세점, 명동서 K-푸드 릴레이 전시···이삭토스트·약과 등 국내 브랜드 소개",
+      "preview": "",
+      "source": "주간현대",
+      "date": "2026-12-30T06:41:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBqUzBRRXNKaU1ZdmpJeHFsVElDSUYzanU5OVBRc1htRHpObnVqTzBsel9wZFBheERrcUFndjFwZDlYb00?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "'삼천닥' 외치며 기관 불렀는데…코스피로 더 쏠린 큰손들",
@@ -3895,7 +6681,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[증시-마감] 코스피, '개인 1조 매수'에도 하락…5,177.80에 2026년 마감",
@@ -3909,7 +6695,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "상반기 9385 찍었던 코스피…5177로 올해 마침표",
@@ -3923,7 +6709,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김정재 의원, 국민의힘 국정감사 국토교통위 우수의원상 수상",
@@ -3937,7 +6723,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%",
@@ -3951,7 +6737,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "상반기 두 배 뛰고 하반기 39% 급락…‘롤러코스터’ 코스피 5177.80에 올해 마감",
@@ -3965,7 +6751,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "부산 여야, 산업은행 본점 이전 무산 책임 공방",
@@ -3979,7 +6765,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 금융시장 10대 뉴스]",
@@ -3993,7 +6779,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] '9000' 찍었던 코스피, 5177.8로 올해 거래 마감",
@@ -4007,35 +6793,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
-    },
-    {
-      "title": "원·달러 환율, 2.7원 오른 1333원",
-      "preview": "",
-      "source": "Chosunbiz",
-      "date": "2026-12-30T06:34:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmdNemFIc3l0YmFIbTJ0TVY3R1JvWm12eHU4Z3kzMmdtNnk1QVBRZEZQMVJGdG9DRXZCSmpkRWg3dml3M1JPaTBvcEVRV1pZa244SXhXbUhOLXphTnBQbHRnQm9MNkF0ZkFlcHlWbk9ianYxYWJ3RlBuNk5ITFR6MkF1dnN3QdIBmgFBVV95cUxNMWtzdVN3NDVOdGF5eWZKZ0lVaF9tM1VzNnQyak9tN1YtaXNaMWF1cnVpZng4dlctNjJrMEQ5WmNqVl8teTJra29mMGJGNlRqRjFiNTZETzNnR0lKRXR3ODloWlg4NTVMNTlLVFMtZGZJZTFMVHBFQnNIQTJiQlpBeTZaendKTm9NTDVNcVV6Tnc1ZzZURzh1RklB?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
-    },
-    {
-      "title": "국회도서관 광주분관 북구 유치전…주민 서명 11만 명 돌파",
-      "preview": "",
-      "source": "BBS불교방송",
-      "date": "2026-12-30T06:34:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tWFoxVkF0MWVxWTluLVY5Q1M4ZXRLZTdLcFN0SG1ybTlkcUpwb2VFdUx6czJnUnNscU1QS09TUVQyMVBXcnZ1aFlkNHhERFdQQkZlMlZJREFBMi1zOG5UVG5uclV4MmlPcjg4?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "웹3 투자·인수 거래 3건 중 1건 M&A…상위 3개사에 투자금 64% 집중",
@@ -4049,7 +6807,35 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "국회도서관 광주분관 북구 유치전…주민 서명 11만 명 돌파",
+      "preview": "",
+      "source": "BBS불교방송",
+      "date": "2026-12-30T06:34:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tWFoxVkF0MWVxWTluLVY5Q1M4ZXRLZTdLcFN0SG1ybTlkcUpwb2VFdUx6czJnUnNscU1QS09TUVQyMVBXcnZ1aFlkNHhERFdQQkZlMlZJREFBMi1zOG5UVG5uclV4MmlPcjg4?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "원·달러 환율, 2.7원 오른 1333원",
+      "preview": "",
+      "source": "Chosunbiz",
+      "date": "2026-12-30T06:34:00Z",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmdNemFIc3l0YmFIbTJ0TVY3R1JvWm12eHU4Z3kzMmdtNnk1QVBRZEZQMVJGdG9DRXZCSmpkRWg3dml3M1JPaTBvcEVRV1pZa244SXhXbUhOLXphTnBQbHRnQm9MNkF0ZkFlcHlWbk9ianYxYWJ3RlBuNk5ITFR6MkF1dnN3QdIBmgFBVV95cUxNMWtzdVN3NDVOdGF5eWZKZ0lVaF9tM1VzNnQyak9tN1YtaXNaMWF1cnVpZng4dlctNjJrMEQ5WmNqVl8teTJra29mMGJGNlRqRjFiNTZETzNnR0lKRXR3ODloWlg4NTVMNTlLVFMtZGZJZTFMVHBFQnNIQTJiQlpBeTZaendKTm9NTDVNcVV6Tnc1ZzZURzh1RklB?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 5,177로 올해 거래 마감…연간 상승률 '22.9%'",
@@ -4063,7 +6849,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] '9천' 찍었던 코스피, 5,177.8로 올해 거래 마감",
@@ -4077,7 +6863,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "네이버·두나무 결합 불허…20조 금융 플랫폼 탄생 제동",
@@ -4091,7 +6877,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[외환] 원/달러 환율 2.7원 오른 1,333.0원(15:30 기준가)",
@@ -4105,21 +6891,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
-    },
-    {
-      "title": "美서 대만군 F-16 2대 충돌로 화재…美는 \"미군 소속\"",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-30T06:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fa19TVEhYTkh6NGI2ek5SN0FydGNTMy1PWjR5S2VsZFVWN3BjdEZEb0I4QVRrUk14cndPQU9zcHI4LVpHNVk3UzFHM1Jac21EVUE2MUQxOHNkVGRrb3BHb0hVRG5VV0E?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[엘티씨 M&A]① 창원기전, 2000억에 엘티씨 인수…밸류체인 강화",
@@ -4133,7 +6905,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "美서 대만군 F-16 2대 충돌로 화재…美는 \"미군 소속\"",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-30T06:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fa19TVEhYTkh6NGI2ek5SN0FydGNTMy1PWjR5S2VsZFVWN3BjdEZEb0I4QVRrUk14cndPQU9zcHI4LVpHNVk3UzFHM1Jac21EVUE2MUQxOHNkVGRrb3BHb0hVRG5VV0E?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "이 대통령 \"소득세 과표 '찔끔 조정' 아냐…세금 감면액 2조6000억원\"",
@@ -4147,7 +6933,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "’일몰법 D-1’ 여야 본회의 필버 대치…연내 처리 안갯속",
@@ -4161,7 +6947,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "장동혁 “청년들이 기득권 세대 바다 밑으로 가라앉힐 것\"",
@@ -4175,7 +6961,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "이달희 의원, 국힘 선정 \\'2026 국정감사 우수의원\\' 수상",
@@ -4189,7 +6975,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "후티 “에너지시설 등 4곳 공습” 사우디에 맞대응…추가 공격 예고도",
@@ -4203,7 +6989,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 靑 \"李 대통령, 국민통합위 개편 구상중…'비정치인' 위원장 1월 임명\"",
@@ -4217,7 +7003,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "曺 측 \"소추권 남용, 끝까지 주장할 것\" 국회 측 \"헌재 조기에 정리\"",
@@ -4231,7 +7017,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "탄핵소추단 \"조희대 측 묵비권 수준 회피\"…감사원 문건 추가 공개 예고",
@@ -4245,7 +7031,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
@@ -4259,7 +7045,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[전남광주소식] 북구, 국회도서관 분관 유치 서명운동…11만명 참여",
@@ -4273,7 +7059,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'연세대 서울'로 둔갑한 학력…한준호, 결국 모교에 고개 숙였다",
@@ -4287,7 +7073,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "전남대병원 교수팀, 빈혈 동반 심근경색 환자 시술 시점별 예후 분석",
@@ -4301,7 +7087,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'The space mission that's kept me awake at night'",
@@ -4315,7 +7101,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "李대통령, 신임 검찰총장 후보에 이정현 現직무대행 지명",
@@ -4329,7 +7115,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김길수 영월군수, 국회 찾아 지역 SOC 현안 논의",
@@ -4343,7 +7129,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "4050도 민주당에 등 돌렸다…曺 탄핵 역풍 어디까지",
@@ -4357,7 +7143,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"재판 사항\" 반복한 조희대 측에 국회가 내놓은 답",
@@ -4371,7 +7157,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "푸틴, 김정은에 \"동지적 대화·공동사업 계속 진행할 것\"",
@@ -4385,7 +7171,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "네타냐후, 총리 관저 퇴거 거부…신임 총리는 호텔 생활",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T05:49:03Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdnBEbFRWYU5WYU1JZGlscDltRks0bzJDQXVWMDhiUmFCMUt4aDB1amVCcm53NjBUb0luS0dpYlM5aGtsQ2xfaE5qdEctOVBuZDBidTl4d3NuQW_SAWBBVV95cUxOUW5Xa1VibkEtNmx1eU5sVDF0WDNjbk1vRlFpd01Da0FKc25vWUVsNzIzajlLSVNjbzVpVlF0MUp2QWE2bS1NTEc5S3pYVDZFSl9ZT0xvdXhVWE9HNFcwRFc?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "국회 탄핵소추단 \"격려금 지급 관련 감사원 문서에 '대법원장' 언급 들어 있다\"",
@@ -4399,7 +7199,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한 달에 13번 정전…참다못해 지붕에서 전기 캐는 나라들",
@@ -4413,7 +7213,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 찾은 '조희대 탄핵 규탄' 대학생들…\"'극우'든 '좌빨'이든 이름표 붙이려면 근거 밝혀라\"",
@@ -4427,7 +7227,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 소추단 \"감사원 '대법관 격려금' 문건에 대법원장 언급\"",
@@ -4441,7 +7241,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "AI 인프라 호황의 역설…美 코젠트, 1년 새 주가 87% 폭락",
@@ -4455,7 +7255,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정부, 네이버·두나무 15조 빅딜 제동…신사업 M&A 위축 '후폭풍'",
@@ -4469,7 +7269,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[오후시황] 반도체 약세에 코스피 1.7%↓…바이오·2차전지는 '훨훨'",
@@ -4483,7 +7283,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[이슈체크] 국회 민생법 '필버' 제동…‘취득세 성실신고제’ 등 연내 처리 안갯속",
@@ -4497,7 +7297,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "고금리에 롯데·현대위아 자산 매각, 내년 구조조정 M&A 본격화",
@@ -4511,7 +7311,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "2026년 M&A 127조원 역대 최대, 작년보다 45.7%↑",
@@ -4525,7 +7325,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "네이버·두나무 결합불허…핀테크 \"혁신위축\" 금융권 \"공정경쟁\"",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T05:15:38Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NTV6b0VOOGhoQ2s0SGFLdkxVZ09XSzRNLWIwWVZ2cXRTWWZsRGctYkNzZlJDQUhVNGlMdGNfd2FaZ3ktc21fWXYwMzN3bk5FOS1qR3czZ0lEdk0?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "김의겸 “조희대 탄핵인용, 사실 자신 없다”…논란 일자 사과",
@@ -4539,7 +7353,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "위메이드, 중국계 인사로 이사회 재편…9200억원 경영권 매각 마무리 수순",
@@ -4553,7 +7367,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"美, 이란전 개전 앞두고 주한미군 의료진까지 긴급 차출\"",
@@ -4567,7 +7381,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 증시 마지막날에도…큰손들은 삼전닉스 '팔자'",
@@ -4581,7 +7395,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "아워홈, “K푸드 세계화 공로 인정받았다” 수출 진흥 유공 ‘농림축산식품부 장관 표창’",
@@ -4595,7 +7409,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "수학 '대통일 이론' 핵심 난제 증명 주장...MIT 수학자 검증 착수",
+      "preview": "",
+      "source": "AI타임스",
+      "date": "2026-12-30T05:03:16Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44UUlwdWo5LXFIdVJMcFJEaWNVTndZUEV4REdkcGRkY2FsMy11YXREWkN1LXJ3ZnRuN1pUVGtmeHZ1MTduYzR0bWdVWG1WMi1fcEFWTnRWd0dsV1ZUVV9XVUhpanBHOUVseUE?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
@@ -4609,7 +7437,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "M&A 난항 홈플러스…먼저 팔린 익스프레스, 경영정상화 어디까지",
@@ -4623,7 +7451,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "글로벌은 '메가딜의 해'…삼성·SK에 쏠린 한국의 2026년",
+      "preview": "",
+      "source": "인베스트조선",
+      "date": "2026-12-30T04:55:00Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWRvVklPWWRUYzJPNFNjUm9QLU9hQmJIbFFuZ0FZaHM2Q1FpODU4RW0xUmFBQ3NOV3FSRjVjT3c4X3V5V2ROekNPOFBRSWxyUEtxMzFQWE5pZWkxX1hkM2ZrbDhDcDlGRHNvRzNjYWZxWFZoWEp3dnBMMm5mOVRJOVdTOA?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "구인해도 못 채운 일자리 4년 만에 증가…'일자리 미스매치' 심화",
@@ -4637,7 +7479,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "포항북구 김정재 국회의원, 국민의힘 국정감사 우수의원상 수상…NGO 모니터단 11년 연속 이어 겹경사",
@@ -4651,7 +7493,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[네이버·두나무 결합 무산]조건부 승인안 뒤집은 공정위…이종 산업 M&A 문턱 높였다",
@@ -4665,7 +7507,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정희용 의원, 3년 연속 국민의힘 국감 공로의원상 수상 영예",
@@ -4679,7 +7521,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "노동부, 상습 임금체불 사업주 27명 명단 공개…44명 신용제재",
@@ -4693,7 +7535,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "靑, 김정은 시정연설에 \"북미대화 조속히 이뤄지도록 노력\"",
@@ -4707,7 +7549,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 소추단 \"감사원 문건에 대법원장 나와\"‥문건 공개도 예고",
@@ -4721,7 +7563,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "든든전세주택 내년 4천500가구로 확대…오늘부터 900가구 입주자 모집",
@@ -4735,7 +7577,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "친청계, 김민석 면전서 작심 비판…분열로 한 해 마무리한 與",
@@ -4749,7 +7591,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "태릉CC 세계유산영향평가 완료…2029년 9월 착공 계획",
@@ -4763,7 +7605,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야, 이틀째 무제한토론 대치‥못 끝내면 일몰법 연내처리 무산",
@@ -4777,7 +7619,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야, 이틀째 필리버스터 대치…일몰법 5건 연내 처리 '빨간불'",
@@ -4791,7 +7633,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "한국투자증권, 대면 업무 12종 MTS로 전환",
@@ -4805,7 +7647,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "“50대부터 오히려 독 됩니다”…교수 경고한 ‘만 보 걷기’의 함정",
+      "preview": "",
+      "source": "헬스조선",
+      "date": "2026-12-30T04:14:06Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TcWxBdlAwT2lNam1fSnR0aTMyaWg5bE5oNmdGaVVfQ2t6elNodWM4b1ktYTJ3SGtkQ2UtM0R6Z1JIa1gxaWxlbGM1bUItOW5xMWVFVlpfaWdBaVRzY2JZUGVjUkJ6QUZFWTEwTVFmNFhfSWtTQmQ5UlZxWG13UUU?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "[투쟁보고] 노동개악 초광역특구법 철회 민주노총 국회 앞 행동 12.21~30",
@@ -4819,7 +7675,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "보험사 해외 M&A 대형화…인수 이후 수익성 확보 관건",
@@ -4833,7 +7689,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"공짜 돈 주면 누가 집권하든 OK\"…묻지도 따지지도 않는다",
@@ -4847,7 +7703,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "총선 앞두고 감세 나선 이탈리아…세계 주요국 '돈 풀기' 경쟁",
@@ -4861,7 +7717,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김의겸 \"그렇게까지 자신 없다\"…曺 탄핵 인용에 신중론",
@@ -4875,7 +7731,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
@@ -4889,7 +7745,7 @@ window.NEWS_DATA = {
       ],
       "feed": "BBC World (영문, 미리보기 있음)",
       "feedId": "bbc-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"5년 내 인력 감축\" 섬뜩한 전망…AI 직격탄 맞는 '직업'",
@@ -4903,7 +7759,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 국제",
       "feedId": "hk-intl",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "유아용 침대에 '전동 흔들림'…소비자원 권고에 '리콜 조치'",
@@ -4917,7 +7773,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "성심당 직원 '손가락 절단 사고'…민주노총 \"특별노동감독\" 촉구",
@@ -4931,7 +7787,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "노란우산, 정보유출 내용 추가 확인…주민번호·여권번호 포함",
@@ -4945,7 +7801,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'간편결제 1위' 네이버파이낸셜·'거래소 1위' 두나무 결합 불허",
@@ -4959,7 +7815,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 제약 M&A 활황 속 '전략 변화'",
@@ -4973,7 +7829,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "\"이제 누가 위험 감수하고 M&A 나서겠나\"… 신사업 진출 막는 공정위",
@@ -4987,7 +7843,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "글로벌 보험 M&A 건수 줄고 대형화… 국내 보험사 해외진출 전략 재점검",
@@ -5001,7 +7857,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[전격시사] 대법원장 탄핵 정국 여야, 일몰법안 처리 대치 (이용우) “민생법안 처리해야” vs (박충권) “탄핵소추 철회부터”",
@@ -5015,7 +7871,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "코스피, 장중 1% 약세…올해 마지막 거래일 휘청",
@@ -5029,7 +7885,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "국회 탄핵소추단 측 “법관 증인 필수적”…헌재 직권 조사 촉구",
@@ -5043,7 +7899,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "아워홈, K푸드 해외시장 개척 공로로 장관 표창",
@@ -5057,7 +7913,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "아워홈, 급식 넘어 'K푸드' 수출···성장동력 확보",
+      "preview": "",
+      "source": "현대경제신문",
+      "date": "2026-12-30T02:37:47Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1id2ZBRjRwZ0xxUUNSd3JxWkVMcUJ1b0prOEQ0cWpVaFQ5d1RBSU04V1JVWmFZeEFKRm1uMXNKYlMzaWQ5OWdVejc2N3RveWtTQ3lmU19SWEJBcWppWVBvU2tVUFdIWTDSAWtBVV95cUxQSHdPNjdFRG0ycDUyeWJuaVR5NlY3M2FZbmZIUWtHLXc4TFZ1OURKTjN1NFpIXzV1d1NVYVVFLWdwa0FSb25mUEt4V0hTOFplbDlxdFllWWpNUFpKODUyOEZSa0ZlclRHd0ZnOA?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "전쟁·폭염·시위까지...유럽을 덮친 복합 위기 [자막뉴스]",
@@ -5071,7 +7941,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[딜 인사이드] 126억 채권 쥔 엠플러스, 성원에너텍 M&A 변수로",
@@ -5085,7 +7955,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "'장동혁 사퇴론'에…이기인 \"대표만 바꾼다고 총선 이기나\"",
@@ -5099,7 +7969,7 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김밥 속재료 따라 달라지는 통관 코드에… 관세청, K-푸드 가이드북 발간",
@@ -5113,7 +7983,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[뉴스포커스] 李 \"돌멩이 도움 필요\"…여야, 이틀째 필버 대치",
@@ -5127,7 +7997,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "정희용 의원, 국민의힘 ‘2026 국정감사 공로의원상’ 수상",
@@ -5141,7 +8011,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[뉴스포커스] 李 \"돌멩이 도움 필요\"…여야, 이틀째 필버 대치",
@@ -5155,7 +8025,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "여야, 이틀째 필리버스터 대치…못 끝내면 일몰법 연내처리 무산",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T02:22:49Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yWE90cjdiMFctV0JxemFURFkwUzc4UktyQ1drTjlTaHMzTGc1YkVHaG5wMGFtcTJPOFVPcV8wcDJxQmlJY0ZSUnV6ZUM5MXhGdGpKRl9DSkxENlXSAWBBVV95cUxPeE1YOHlRSC1aSHRGUGRqV2pnai1XZGs2d3plLU5RYmdVR3g2Q0hrczNCU0NmMnpPR0thN1BUWGhxc1l4NXkwdWUzMGowRHdseTVxdHdIS2NSN0k3LTRMZm8?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "고물가·고금리에 얼어붙은 소비…설비투자도 두 달째 감소",
@@ -5169,7 +8053,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만 7천 명 규모",
@@ -5183,7 +8067,7 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "올해 글로벌 M&A 5년만에 5조달러 돌파...삼성전자도 145억달러 '메가딜' 가세",
@@ -5197,7 +8081,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "여야 극한 대치에 본회의 공전 지속…野, 공기관 지방이전 철회 만지작",
@@ -5229,11 +8113,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "발언하는 서영교 국회 탄핵소추단장",
+      "title": "자료 살펴보는 서영교 국회 탄핵소추단장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-30T02:14:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNHBwSEFtdkpQZHljNDlJX3ozdkpKQTEtUDlHQjF4a3hpNVpvZ2hHTUx5bGVuVFVJNHdndWJxY2JiQUMwNElyTkRDTkR5STlTQmdCNWthOHptXzRx?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hT1R4eV9DVjBaSEswNW1XWFlCUk5JTVFLWjFjQTFMZV96enllUk5adGQxZkNNX0J2ZXFRSXd5bEtxaF9tdngxNS1qcDZKM1BxQWM0allFNEs1ZDBX?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -5243,11 +8127,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "자료 살펴보는 서영교 국회 탄핵소추단장",
+      "title": "발언하는 서영교 국회 탄핵소추단장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-30T02:14:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hT1R4eV9DVjBaSEswNW1XWFlCUk5JTVFLWjFjQTFMZV96enllUk5adGQxZkNNX0J2ZXFRSXd5bEtxaF9tdngxNS1qcDZKM1BxQWM0allFNEs1ZDBX?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNHBwSEFtdkpQZHljNDlJX3ozdkpKQTEtUDlHQjF4a3hpNVpvZ2hHTUx5bGVuVFVJNHdndWJxY2JiQUMwNElyTkRDTkR5STlTQmdCNWthOHptXzRx?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -5296,7 +8180,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "일몰법 시한 D-1…\"농성\"vs\"필버\" 여야 줄다리기",
@@ -5467,6 +8351,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
+      "title": "\"美, 이란전 개전 직전 주한미군 의료진까지 차출\"",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-30T01:55:19Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHbVN0RklwclUzWm8tRXlUMG5ZNEMyWEphLXBpOHdONFZDY3hLNV9mVU5RbnM1OFhLb3VicTVZaDJpN3lvRm9uVTk1T2g0b3pkcnBJWlNxQ0lyZUU?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
       "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
       "preview": "",
       "source": "한국경제",
@@ -5549,7 +8447,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
@@ -5563,7 +8461,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "中 위안화 고시환율, 4년 반 만에 달러당 6.7위안 하회",
@@ -5605,7 +8503,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "김태선 의원, \"지방세특례제한법 5건 국회 본회의 통과\"",
@@ -5633,7 +8531,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "관세청, 'K-푸드 품목분류(HS) 가이드북' 발간… 우리 먹거리 수출 통관 길잡이",
@@ -6124,7 +9022,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "The end of the world? Why some experts are worried - and others aren't",
@@ -6251,6 +9149,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/30/2026 11:18:17"
+    },
+    {
+      "title": "\"K-푸드 세계화 공로\"…아워홈, 농식품부 장관 표창",
+      "preview": "",
+      "source": "데일리안",
+      "date": "2026-12-30T01:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaHZMOXN4SmZEdjRfZmluRlptM3Y2RExaOS1NUkF2Tzc2Y3F0NDZrRks4ZTdadHVsbXMwTU02LVpXTHFGZE1yZkFpWVhVUGdwWG1XS0RPS3RROVNzZ0VER1czNVJOWUlfN1NlVzQ3OHZFN09qT1VjTHdGOGx4M2t3dEJuVFQzMlg4TFpienNhTUpxQ1E4LUxmYzZFMFlJLUxCWWZyLWwwZ1h1Q2x1c3VuWDg3V0daZ2x0d3NjZjQwZjFadUxsN3AyeElic2xabV9ZZkI3TGR0WnBsZkRFcXVCUmoyQjg4aW8xbWRfb1hOczdwdU8yM3h0X2RxNUlaQjFsbXFwd0N6TThtbWhw?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "[2027 금융리포트/환율上] 변동성 확대에 엇갈린 전망···1300원대 vs1500원대",
@@ -6645,6 +9557,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
+      "title": "아워홈, 농식품 수출진흥 유공 장관 표창…K-푸드 수출 앞장",
+      "preview": "",
+      "source": "헤럴드경제",
+      "date": "2026-12-30T00:31:27Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wTjc5Tm5EYkEtT2N5SFZjazZ3RWowNkVuSXlRSHAzWjhjWWtSWGtMcm50b3FYeXd5NzNaSzN0N0tVOElicXFXUkFrb2NxWm0taWpVSDh3?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
       "title": "폐장일 코스피, 장초반 1.5% 내린 5150선 등락...D램값 상승세 둔화에 '삼전닉스' 약세",
       "preview": "",
       "source": "오피니언뉴스",
@@ -6897,11 +9823,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "\"한은 기준금리 추가 인상시 이자부담 13조까지 늘어\"",
+      "title": "원·달러 환율, 1원 오른 1331.3원",
       "preview": "",
-      "source": "뉴스투데이",
+      "source": "Chosunbiz",
       "date": "2026-12-30T00:16:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lalY3SzlFdFEwZXFiN0lxVHhMRGpmQ3RwUklQNDAzS0puLTVTV0xDSlplSXZESTVvbGNwTi16R3hiTW5TZDEzSG84T2lLeVFfbExqbjlOa2k0RU5PTXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzA0clpxWVBvbWc5djZ4REdqc0docEZKc205NkVKR2NwOTA5d0hmQmtBdEI2bThFLXpMNkszLVNUUVFBa01kc1pqaGdMSV9JSmt1VWI3OVpsaWlfVDVycXNZcW9xandHT0JHWkc4cVlxTlBFbGJRMWpmNmhCUU9GdlJpa3R5dw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -6911,11 +9837,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "원·달러 환율, 1원 오른 1331.3원",
+      "title": "\"한은 기준금리 추가 인상시 이자부담 13조까지 늘어\"",
       "preview": "",
-      "source": "Chosunbiz",
+      "source": "뉴스투데이",
       "date": "2026-12-30T00:16:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzA0clpxWVBvbWc5djZ4REdqc0docEZKc205NkVKR2NwOTA5d0hmQmtBdEI2bThFLXpMNkszLVNUUVFBa01kc1pqaGdMSV9JSmt1VWI3OVpsaWlfVDVycXNZcW9xandHT0JHWkc4cVlxTlBFbGJRMWpmNmhCUU9GdlJpa3R5dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lalY3SzlFdFEwZXFiN0lxVHhMRGpmQ3RwUklQNDAzS0puLTVTV0xDSlplSXZESTVvbGNwTi16R3hiTW5TZDEzSG84T2lLeVFfbExqbjlOa2k0RU5PTXc?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -7247,11 +10173,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "AI·지정학 리스크 재부각…코스피 약세",
+      "title": "[속보]AI·지정학 리스크에 코스피 5165.55…1.39%↓",
       "preview": "",
-      "source": "마켓인",
+      "source": "edaily.co.kr",
       "date": "2026-12-30T00:03:28Z",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sbDZmOUI1YWRNOHVXSFhXdkNKb2hVN3liSTZKWHczT3dPWENOcHhnVmZNVm42cW92QlJvd1VUd2xCQ0t5eE0yV0RNcEtzRC1BcldxS2JkaS1Jc0otcWJLVVczRDRITTdjWkgxbm5pSHRTUnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXFLdThhdUxlaUNRZTRKMUw3VGZacWgyZHktX3NKSk40Vmk5a2haZ1d5c1hIZFNDRGY0NWVlRzdKUFpOQmdIZk1weExTb09zM0FtdzRqdnpBYmxrc3N4U0IwbGNJSWhPdnZrWnNCX0JvN2NkRG1DMW5xamVvcE42MA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -7261,11 +10187,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
-      "title": "[속보]AI·지정학 리스크에 코스피 5165.55…1.39%↓",
+      "title": "AI·지정학 리스크 재부각…코스피 약세",
       "preview": "",
-      "source": "edaily.co.kr",
+      "source": "마켓인",
       "date": "2026-12-30T00:03:28Z",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXFLdThhdUxlaUNRZTRKMUw3VGZacWgyZHktX3NKSk40Vmk5a2haZ1d5c1hIZFNDRGY0NWVlRzdKUFpOQmdIZk1weExTb09zM0FtdzRqdnpBYmxrc3N4U0IwbGNJSWhPdnZrWnNCX0JvN2NkRG1DMW5xamVvcE42MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sbDZmOUI1YWRNOHVXSFhXdkNKb2hVN3liSTZKWHczT3dPWENOcHhnVmZNVm42cW92QlJvd1VUd2xCQ0t5eE0yV0RNcEtzRC1BcldxS2JkaS1Jc0otcWJLVVczRDRITTdjWkgxbm5pSHRTUnM?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -7441,6 +10367,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/30/2026 11:18:17"
+    },
+    {
+      "title": "아워홈, 농식품 수출진흥 유공 장관 표창…K푸드 수출 성과 인정",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-29T23:47:19Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUHJ5ZGhXZVRpY1pJN1ZlUFZwTlZ6VEkyMmtCUUxzVWp0bWE1Wld1WWh1R1lSQVowLUJpLWlGTTg5OHhqQ0dCTlQwS0JqbmY3aW9xRzkzb1FFbTFvYmxN?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
@@ -7874,7 +10814,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "전지현·차태현 '엽기적인 그녀' 25년 만에 日재개봉",
@@ -8057,7 +10997,21 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
+    },
+    {
+      "title": "‘2명 사망·6명 실종’ 독일 아파트 붕괴 사고, 고의 유발?···경찰 수사 착수",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-29T22:29:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NUzdXZ2xZUjhJLVNwb0VtYlVFTGZmLU9wQ0o0czR3V0FjaXF2TkttVDhqT1JYMXd2Y3RscGg0LTN6ek8tX0FzTG13UXh0OGM1QlBKUXlzMjR2Z9IBX0FVX3lxTFBBVjdoRlNwc1J1dmtKUUNLQmpjUUliQ3hWTWd6c3VrX0tWVEJDakF1UFdhWnllZHkyODhNY3RBQjI2X0RpdkdFQWpsaGlLdmh5dTF2aDMtV2dxaHV5QjJn?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
     },
     {
       "title": "\"이마트, 스타벅스 회복에 실적 기대감…목표가↑\"-키움",
@@ -8253,7 +11207,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "[속보] 김정은 \"북중관계 발전, 국가대외정책 제1의 전략적 과업\"",
@@ -8435,7 +11389,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
@@ -8564,6 +11518,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 11:18:17"
     },
     {
+      "title": "[2026 美·中 관계] 만남은 잦았고 합의는 미뤄졌다… '관리된 경쟁'의 해",
+      "preview": "",
+      "source": "글로벌이코노믹",
+      "date": "2026-12-29T20:25:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnZtQ3VCVWZDZ0U5ODJzT1hfQjRrX0FCcUJYV1BBaFVCMEMwYkZtNGdjaUptbm1wNXFQNTVwV0daS0RLLVZOS21GYVJWNmstWFFIVG5ISVhlcFlHUWJHWGp3ZkJyeXlCZjAzYThXbEl3R0l6bHFuVTM2allMVDd2ZUt3?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
       "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등",
       "preview": "",
       "source": "연합뉴스TV",
@@ -8631,7 +11599,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "밴스, 이스라엘 안보보좌관과 회동…트럼프, 이란 군사작전 재개 검토",
@@ -8957,11 +11925,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
-      "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 29일자",
+      "title": "“개미, 코스피 7764까지 올라야 본전… 손실 29조 추정”",
       "preview": "",
       "source": "Chosunbiz",
       "date": "2026-12-29T15:35:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNel84Z08xUjl1OUlSQW1UUDJYRlRReWRxOG1ya1BMM1ZBaFFsX2JvOWZ3anRicTY2ZHRueGdCN2RNMkN5WG5tS1FhWl9lMklxSTVubWNtQ3BWTE00cWI5SHdaQkthTTBJYWp1VzlxSWNEN3pjZVJtblNSRnlCWkVsQTFOOURNUHJo0gGcAUFVX3lxTE9mQnBqZmNlUV9TQ2xrdjVoUTZvX1NtTUZaWXU1dmlfWU1iVGd1aHluS3lMeXh4M21UZHhuU0g4T1BmSVRJbUgxZFdFeEs5aE5wQVNPNW1TMHlyZzU2SUNBeVRvbVdWQnJwcHJha2xuN015MXJ3MUgzMFZIRDdpdHFEM21yV2puZjRqcWJGZHp4M3lOVEZvWWVPQ0VFMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1B0NmlmWVYwZEJuNFlpMVJNLTY2N0Z2NG1tX1JHd3VuMmVuRUdRcFYwVU9OazdPU2JXTGtwOUU4QTk0T0F2MXpGa2FBSnVlSTBkQ3dwdmllZDZsX3Q3Z1VjdDN6bFRUd0pDSGpaMTN6U1kwUDB0ei16N0xGRzFoTkdjNHRRVFlV0gGcAUFVX3lxTE1CTGQ4bkZSYW9aN2ZQSW84LVlGOEMxTnZ4aGRoYWtBcC1WLUxoRDNIeWlxbEx5N0FQVGRjUEN0T2c5c25ySzR6ZlNZWEtOa19JXzV1MzE1eUs3cVdXWjdOTzVSaVNOVjRrRUdhWFFoTms3Z1ZEYzl1cUhUYjVuSUJoR0lXUU93eTVoLU1jQkozWW1lZ3J3bVhBNHBWUQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -8971,11 +11939,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
-      "title": "“개미, 코스피 7764까지 올라야 본전… 손실 29조 추정”",
+      "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 29일자",
       "preview": "",
       "source": "Chosunbiz",
       "date": "2026-12-29T15:35:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1B0NmlmWVYwZEJuNFlpMVJNLTY2N0Z2NG1tX1JHd3VuMmVuRUdRcFYwVU9OazdPU2JXTGtwOUU4QTk0T0F2MXpGa2FBSnVlSTBkQ3dwdmllZDZsX3Q3Z1VjdDN6bFRUd0pDSGpaMTN6U1kwUDB0ei16N0xGRzFoTkdjNHRRVFlV0gGcAUFVX3lxTE1CTGQ4bkZSYW9aN2ZQSW84LVlGOEMxTnZ4aGRoYWtBcC1WLUxoRDNIeWlxbEx5N0FQVGRjUEN0T2c5c25ySzR6ZlNZWEtOa19JXzV1MzE1eUs3cVdXWjdOTzVSaVNOVjRrRUdhWFFoTms3Z1ZEYzl1cUhUYjVuSUJoR0lXUU93eTVoLU1jQkozWW1lZ3J3bVhBNHBWUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNel84Z08xUjl1OUlSQW1UUDJYRlRReWRxOG1ya1BMM1ZBaFFsX2JvOWZ3anRicTY2ZHRueGdCN2RNMkN5WG5tS1FhWl9lMklxSTVubWNtQ3BWTE00cWI5SHdaQkthTTBJYWp1VzlxSWNEN3pjZVJtblNSRnlCWkVsQTFOOURNUHJo0gGcAUFVX3lxTE9mQnBqZmNlUV9TQ2xrdjVoUTZvX1NtTUZaWXU1dmlfWU1iVGd1aHluS3lMeXh4M21UZHhuU0g4T1BmSVRJbUgxZFdFeEs5aE5wQVNPNW1TMHlyZzU2SUNBeVRvbVdWQnJwcHJha2xuN015MXJ3MUgzMFZIRDdpdHFEM21yV2puZjRqcWJGZHp4M3lOVEZvWWVPQ0VFMA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -9097,20 +12065,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
-      "title": "\"실처럼 얇아진 철선\"…고가 붕괴 12시간 전 '위험' 신호",
-      "preview": "지난 5월 3명이 숨진 서울 서소문 고가 붕괴 사고는 붕괴 12시간 전에 이미 한계에 다다랐던 것으로 드러났습니다. 언제 무너져도 이상하지 않은…",
-      "source": "SBS",
-      "date": "2026-12-29T14:45:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915165",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/30/2026 01:58:14"
-    },
-    {
       "title": "이탈리아, 내년 가을까지 우크라 무기 지원 중단 전망",
       "preview": "",
       "source": "YTN",
@@ -9122,6 +12076,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/30/2026 01:58:14"
+    },
+    {
+      "title": "\"실처럼 얇아진 철선\"…고가 붕괴 12시간 전 '위험' 신호",
+      "preview": "지난 5월 3명이 숨진 서울 서소문 고가 붕괴 사고는 붕괴 12시간 전에 이미 한계에 다다랐던 것으로 드러났습니다. 언제 무너져도 이상하지 않은…",
+      "source": "SBS",
+      "date": "2026-12-29T14:45:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915165",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
@@ -9430,7 +12398,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "헌재, 국회 측에 ‘6가지 탄핵소추 사유 모두’ 보완 요구",
@@ -12024,20 +14992,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
-      "title": "이억원 금융위원장 \"성장 온기 골목까지…서민금융 지원 강화할 것\"",
-      "preview": "▲ 이억원 금융위원장이억원 금융위원장이 오늘 전통시장을 방문해 민생현장을 살피고 정부가 추진하는 서민금융지원 방안들을 설명했습니다.이…",
-      "source": "SBS",
-      "date": "2026-12-29T07:26:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914905",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/30/2026 01:58:14"
-    },
-    {
       "title": "헌재, 국회 측에 6개 탄핵소추 사유별 보완 요구",
       "preview": "",
       "source": "Chosunbiz",
@@ -12049,6 +15003,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/30/2026 01:58:14"
+    },
+    {
+      "title": "이억원 금융위원장 \"성장 온기 골목까지…서민금융 지원 강화할 것\"",
+      "preview": "▲ 이억원 금융위원장이억원 금융위원장이 오늘 전통시장을 방문해 민생현장을 살피고 정부가 추진하는 서민금융지원 방안들을 설명했습니다.이…",
+      "source": "SBS",
+      "date": "2026-12-29T07:26:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914905",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
@@ -13001,14 +15969,14 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
-      "title": "본회의 개의선언하는 조정식 국회의장",
+      "title": "[속보]국회 “실체적 진실 규명” vs 조희대 측 “변론 전 각하”…곧 탄핵심판 시작",
       "preview": "",
-      "source": "연합뉴스",
+      "source": "경향신문",
       "date": "2026-12-29T05:52:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Tc25WLWNDYnVFR1RnSmNoNU5wQm9mWXVONjJSd1dzb2VFSlNfM1lIR0dDMjlQMnBhY3AyN3ZSUFkyMDFCTi11SFVHZ1hCSkFSZ0tIc0FmNkVTVWvSAWBBVV95cUxOeDlDcjR2VEU5REJEV0Zmb1Z4eGpzMVpGdFR4S0tmVWN3aDBlaElDYWMyQUx3OEJfOXAxUlA1VlRQTTFxeUw0Nkd4Vl9ubWlVNE56b21lTXhWSVVVaXM1RmM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FMG0zS2xqcWhoTzFpWThwM3MzWVRzWWVqWjBBQWJBT015NEhJUDU5NUpVRGE2Wng5WGFwTFk1Q3ZWOVlhb0kyS18xY2NxRXYzaVZtbTJfZl9QUdIBX0FVX3lxTE5KN0RHb3dwdHZDNjZkeWxiQnpCSVRPQ096QWcwcUtJYzRvaDhsS0RwbjNtOFVjbzJlamJsYS1zZzFTamNXWndqQlB3LVNBa1N1S2dEQzRfZnlNaTZwd3Zr?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -13018,11 +15986,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/30/2026 01:58:14"
     },
     {
-      "title": "[속보]국회 “실체적 진실 규명” vs 조희대 측 “변론 전 각하”…곧 탄핵심판 시작",
+      "title": "본회의 개의선언하는 조정식 국회의장",
       "preview": "",
-      "source": "경향신문",
+      "source": "연합뉴스",
       "date": "2026-12-29T05:52:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FMG0zS2xqcWhoTzFpWThwM3MzWVRzWWVqWjBBQWJBT015NEhJUDU5NUpVRGE2Wng5WGFwTFk1Q3ZWOVlhb0kyS18xY2NxRXYzaVZtbTJfZl9QUdIBX0FVX3lxTE5KN0RHb3dwdHZDNjZkeWxiQnpCSVRPQ096QWcwcUtJYzRvaDhsS0RwbjNtOFVjbzJlamJsYS1zZzFTamNXWndqQlB3LVNBa1N1S2dEQzRfZnlNaTZwd3Zr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Tc25WLWNDYnVFR1RnSmNoNU5wQm9mWXVONjJSd1dzb2VFSlNfM1lIR0dDMjlQMnBhY3AyN3ZSUFkyMDFCTi11SFVHZ1hCSkFSZ0tIc0FmNkVTVWvSAWBBVV95cUxOeDlDcjR2VEU5REJEV0Zmb1Z4eGpzMVpGdFR4S0tmVWN3aDBlaElDYWMyQUx3OEJfOXAxUlA1VlRQTTFxeUw0Nkd4Vl9ubWlVNE56b21lTXhWSVVVaXM1RmM?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -13239,7 +16207,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "쩐 타인 먼 국회의장, “시스템별 시범 사업 넘어 국회 AI 종합 전략 세워야…”",
@@ -14474,20 +17442,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 13:02:56"
     },
     {
-      "title": "조희대 탄핵 첫 변론준비기일…여야 여론전 ’고삐’",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-29T02:05:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiZWNCd2JyMlUzeDFDRFFyWGhxNi13WEsteTF1anFOLU5mNm1YRTEzcVk3RGJ0dVFJbzcza2ZHTEM5Qkw2bVJVZWhvZ3dyYzNrMElJaDhhdE9JaklmUVR2NlhKb0pZRnc?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/29/2026 13:02:56"
-    },
-    {
       "title": "김동선의 6000억 M&A 구상…자회사 수혈이 먼저",
       "preview": "",
       "source": "자본시장뉴스",
@@ -14499,6 +17453,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
+      "collectedAt": "12/29/2026 13:02:56"
+    },
+    {
+      "title": "조희대 탄핵 첫 변론준비기일…여야 여론전 ’고삐’",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-29T02:05:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiZWNCd2JyMlUzeDFDRFFyWGhxNi13WEsteTF1anFOLU5mNm1YRTEzcVk3RGJ0dVFJbzcza2ZHTEM5Qkw2bVJVZWhvZ3dyYzNrMElJaDhhdE9JaklmUVR2NlhKb0pZRnc?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/29/2026 13:02:56"
     },
     {
@@ -14555,7 +17523,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "與 “국힘, 국민 발목 붙잡아⋯일몰법 처리 약속 지켜야”",
@@ -15245,11 +18213,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 13:02:56"
     },
     {
-      "title": "쿠바 공습에도 코스피 상승",
+      "title": "환율, 미국 쿠바 공습에 영향은?",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-29T01:00:28Z",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ULUJmWWZXbXZUZ1lqWUJOSWphd1VaQXVJWTZBLTEwQ3Z3VEcybEl6M3V2cm1vaUdfWDBvYXVxaDlBU1YzSENtZ2lIOTY3YzBhQmtnU0oyaTdwekppRXYwY0R2Wm44alJvdjFsQzRvZDFDTWlTQ0hoQ9IBeEFVX3lxTE1ULUJmWWZXbXZUZ1lqWUJOSWphd1VaQXVJWTZBLTEwQ3Z3VEcybEl6M3V2cm1vaUdfWDBvYXVxaDlBU1YzSENtZ2lIOTY3YzBhQmtnU0oyaTdwekppRXYwY0R2Wm44alJvdjFsQzRvZDFDTWlTQ0hoQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hMVlLY21Wd2VjbXA5aWhjS3pBc09oR1R0UUtIVUxDcVMtWGpJbWpFRHdfZXRTZHFQLWM4OEZUc05jYWEwNUk3aGltSGM3YUR4S3ZZMnFqekUwSXVIU1kwMXl5UjR5Nm9BNEpIZk9yRldfNktuNzhYX9IBeEFVX3lxTE9hMVlLY21Wd2VjbXA5aWhjS3pBc09oR1R0UUtIVUxDcVMtWGpJbWpFRHdfZXRTZHFQLWM4OEZUc05jYWEwNUk3aGltSGM3YUR4S3ZZMnFqekUwSXVIU1kwMXl5UjR5Nm9BNEpIZk9yRldfNktuNzhYXw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -15259,11 +18227,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 13:02:56"
     },
     {
-      "title": "환율, 미국 쿠바 공습에 영향은?",
+      "title": "쿠바 공습에도 코스피 상승",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-29T01:00:28Z",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hMVlLY21Wd2VjbXA5aWhjS3pBc09oR1R0UUtIVUxDcVMtWGpJbWpFRHdfZXRTZHFQLWM4OEZUc05jYWEwNUk3aGltSGM3YUR4S3ZZMnFqekUwSXVIU1kwMXl5UjR5Nm9BNEpIZk9yRldfNktuNzhYX9IBeEFVX3lxTE9hMVlLY21Wd2VjbXA5aWhjS3pBc09oR1R0UUtIVUxDcVMtWGpJbWpFRHdfZXRTZHFQLWM4OEZUc05jYWEwNUk3aGltSGM3YUR4S3ZZMnFqekUwSXVIU1kwMXl5UjR5Nm9BNEpIZk9yRldfNktuNzhYXw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ULUJmWWZXbXZUZ1lqWUJOSWphd1VaQXVJWTZBLTEwQ3Z3VEcybEl6M3V2cm1vaUdfWDBvYXVxaDlBU1YzSENtZ2lIOTY3YzBhQmtnU0oyaTdwekppRXYwY0R2Wm44alJvdjFsQzRvZDFDTWlTQ0hoQ9IBeEFVX3lxTE1ULUJmWWZXbXZUZ1lqWUJOSWphd1VaQXVJWTZBLTEwQ3Z3VEcybEl6M3V2cm1vaUdfWDBvYXVxaDlBU1YzSENtZ2lIOTY3YzBhQmtnU0oyaTdwekppRXYwY0R2Wm44alJvdjFsQzRvZDFDTWlTQ0hoQw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -16069,7 +19037,7 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "2026-12-31T01:50:31+09:00"
+      "collectedAt": "12/31/2026 01:50:31"
     },
     {
       "title": "조정식 국회의장 만난 시흥 노동계, 시흥도시공사 평가급 예산 복원 요청",
@@ -17486,6 +20454,34 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 04:48:30"
     },
     {
+      "title": "“한국어 몰라 맨땅에 헤딩… 다문화가 무기로”",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-28T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1weW9xUlh1dzZhMkRtRkUyclBNc3VLT3JERzBNSmxYOXEzM1QzSzlSc2RtODFpQlFNVDUyU2N2aFZTSUl5Sll6aDdzUzdOZHk5aTFvWExPWkRoeVljbUludmpJTHpJNnhJX08yOUFwdUkwVnJs0gFmQVVfeXFMTldFNXVnU3ZLWTJ4eE5YYlExdllqaUVxbXY2R3hzWFlMWW5sTWZ0MWtoVkh3TWRpMTJoWV9GWUtmWTFCSTROc1A2dVdVYkZrQjdzV0UyS3Bvd3BTYlJtdUlNaldnTXhR?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/30/2026 01:58:14"
+    },
+    {
+      "title": "쿠바 타격직후 원-달러 환율 1340원대로… 비트코인 3.2% 하락",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-28T19:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sUkJYRUhoVE1YZ2pMV1lkZ25mR2FzMmxiQVpBMFJVN2pCYXJMdmpTTW45aXdvU01NUHh4U0ZQakgyVVJSVDdXZ0pzLWZNNkcybDJlQTYwRmhUWkF2Q0FPT1pJa3pFMUZ5U0s3RU0tSWFsSFlPeEHSAWZBVV95cUxNZjNweG90TWRBV21aM2o0cGhScFM4UGo4YWJtTmJQcmg2TmVEU3F3VWNwRlNDSkZrOENNam9xTWtDbzFub21ReC1ZWUZwOVVFTGFmMTdJNmN0YV9rVldsNGdBd1FYZUE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/29/2026 04:48:30"
+    },
+    {
       "title": "‘대법관 증인’ 공방… 국회측 “신성불가침 아냐” 曺측 “재판독립 침해”",
       "preview": "",
       "source": "동아일보",
@@ -17512,34 +20508,6 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
       "collectedAt": "12/29/2026 13:02:56"
-    },
-    {
-      "title": "쿠바 타격직후 원-달러 환율 1340원대로… 비트코인 3.2% 하락",
-      "preview": "",
-      "source": "동아일보",
-      "date": "2026-12-28T19:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sUkJYRUhoVE1YZ2pMV1lkZ25mR2FzMmxiQVpBMFJVN2pCYXJMdmpTTW45aXdvU01NUHh4U0ZQakgyVVJSVDdXZ0pzLWZNNkcybDJlQTYwRmhUWkF2Q0FPT1pJa3pFMUZ5U0s3RU0tSWFsSFlPeEHSAWZBVV95cUxNZjNweG90TWRBV21aM2o0cGhScFM4UGo4YWJtTmJQcmg2TmVEU3F3VWNwRlNDSkZrOENNam9xTWtDbzFub21ReC1ZWUZwOVVFTGFmMTdJNmN0YV9rVldsNGdBd1FYZUE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/29/2026 04:48:30"
-    },
-    {
-      "title": "“한국어 몰라 맨땅에 헤딩… 다문화가 무기로”",
-      "preview": "",
-      "source": "동아일보",
-      "date": "2026-12-28T19:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1weW9xUlh1dzZhMkRtRkUyclBNc3VLT3JERzBNSmxYOXEzM1QzSzlSc2RtODFpQlFNVDUyU2N2aFZTSUl5Sll6aDdzUzdOZHk5aTFvWExPWkRoeVljbUludmpJTHpJNnhJX08yOUFwdUkwVnJs0gFmQVVfeXFMTldFNXVnU3ZLWTJ4eE5YYlExdllqaUVxbXY2R3hzWFlMWW5sTWZ0MWtoVkh3TWRpMTJoWV9GWUtmWTFCSTROc1A2dVdVYkZrQjdzV0UyS3Bvd3BTYlJtdUlNaldnTXhR?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/30/2026 01:58:14"
     },
     {
       "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
@@ -19097,11 +22065,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 04:48:30"
     },
     {
-      "title": "국회에 울려퍼진 대학가 탄핵 반대 목소리… “선(先)탄핵·후(後)설득은 민주주의 아냐”",
+      "title": "국민의힘, 시국선언 대학생들 만난다…30일 국회서 좌담회",
       "preview": "",
-      "source": "한양경제",
+      "source": "매일신문",
       "date": "2026-12-28T09:45:00Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nYzN4dl9rc3UyX05JU3RUd0M4UFNFci1hNnRWZ2JYbnFnOUZNTzE5cnNIZUVnd0dBN3p2UGhXMTdHR1JnbkVlbFk4YTZRSFpoQ09QcG9tVmR1WTZ2UUFGSzRrUi1sWkJ4VnNna1dtWk9RUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXZUhjTXFTMWZRMzBtN3RsdFctc3MteDh4elJKZjlpVEswZGxUbFFJQVNCZHVmZGo4dVlXdExDZDg2Q1lTTHNabk5FNXNjbWZjWWdFVWJTMGpHRzNIRHlEcUln?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -19111,11 +22079,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 04:48:30"
     },
     {
-      "title": "국민의힘, 시국선언 대학생들 만난다…30일 국회서 좌담회",
+      "title": "국회에 울려퍼진 대학가 탄핵 반대 목소리… “선(先)탄핵·후(後)설득은 민주주의 아냐”",
       "preview": "",
-      "source": "매일신문",
+      "source": "한양경제",
       "date": "2026-12-28T09:45:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXZUhjTXFTMWZRMzBtN3RsdFctc3MteDh4elJKZjlpVEswZGxUbFFJQVNCZHVmZGo4dVlXdExDZDg2Q1lTTHNabk5FNXNjbWZjWWdFVWJTMGpHRzNIRHlEcUln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nYzN4dl9rc3UyX05JU3RUd0M4UFNFci1hNnRWZ2JYbnFnOUZNTzE5cnNIZUVnd0dBN3p2UGhXMTdHR1JnbkVlbFk4YTZRSFpoQ09QcG9tVmR1WTZ2UUFGSzRrUi1sWkJ4VnNna1dtWk9RUQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -21132,11 +24100,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 04:48:30"
     },
     {
-      "title": "[여의도1번지] ’조희대 탄핵’ 첫 법정 공방 D-1…여야 여론전 집중",
+      "title": "국회 대리인단, 조희대 대법원장 직접 신문 신청…\"曺, 첫 변론기일 출석해야\"",
       "preview": "",
-      "source": "연합뉴스TV",
+      "source": "뉴스핌",
       "date": "2026-12-28T07:19:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WldSTTJacGRTeVJXaGFzMUduRWVnWTRfOVNzajJOZGJ4ZVdScURRR0QyNmJkTE1pSWVGd1JsUG9kOFdBZkNFRG0zcW42clJ4YmxyTVl1aC1FUEVHY2VTaEFBTXFpOTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XZU8yZmdtTGc4Z3RUaXo1QkZIX1BfRC1wbU9ZUzlXWEtkeDEtcnpTV1JOQ3d5WmVJRllNVERCVUlPZ3lEczRad1ZOVGtMVm5UaDNJWjdDM01oMEda?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -21146,11 +24114,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/29/2026 04:48:30"
     },
     {
-      "title": "국회 대리인단, 조희대 대법원장 직접 신문 신청…\"曺, 첫 변론기일 출석해야\"",
+      "title": "[여의도1번지] ’조희대 탄핵’ 첫 법정 공방 D-1…여야 여론전 집중",
       "preview": "",
-      "source": "뉴스핌",
+      "source": "연합뉴스TV",
       "date": "2026-12-28T07:19:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XZU8yZmdtTGc4Z3RUaXo1QkZIX1BfRC1wbU9ZUzlXWEtkeDEtcnpTV1JOQ3d5WmVJRllNVERCVUlPZ3lEczRad1ZOVGtMVm5UaDNJWjdDM01oMEda?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WldSTTJacGRTeVJXaGFzMUduRWVnWTRfOVNzajJOZGJ4ZVdScURRR0QyNmJkTE1pSWVGd1JsUG9kOFdBZkNFRG0zcW42clJ4YmxyTVl1aC1FUEVHY2VTaEFBTXFpOTQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -23164,11 +26132,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 10:45:37"
     },
     {
-      "title": "서울 아파트 월세 물건 20% 급증…세제개편에 집주인 '월세 전환'",
-      "preview": "▲ 서울 서초구와 성동구, 광진구 등 한강벨트 일대 아파트 단지 모습서울 아파트 임대차 시장에서 월세 물건이 빠르게 늘고 있습니다.정…",
+      "title": "세금 안 내고 명품 호화생활…관세청, 고액 체납자 합동 가택수색",
+      "preview": "▲ 관세청 고액·악성 체납자 국세청·지방정부 합동수색거액의 세금을 내지 않고 명품 가방과 시계 등을 가진 채 호화생활을 해온 고액 체…",
       "source": "SBS",
       "date": "2026-12-28T01:03:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912079",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912082",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -23178,11 +26146,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 10:45:37"
     },
     {
-      "title": "세금 안 내고 명품 호화생활…관세청, 고액 체납자 합동 가택수색",
-      "preview": "▲ 관세청 고액·악성 체납자 국세청·지방정부 합동수색거액의 세금을 내지 않고 명품 가방과 시계 등을 가진 채 호화생활을 해온 고액 체…",
+      "title": "서울 아파트 월세 물건 20% 급증…세제개편에 집주인 '월세 전환'",
+      "preview": "▲ 서울 서초구와 성동구, 광진구 등 한강벨트 일대 아파트 단지 모습서울 아파트 임대차 시장에서 월세 물건이 빠르게 늘고 있습니다.정…",
       "source": "SBS",
       "date": "2026-12-28T01:03:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912082",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912079",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -23543,11 +26511,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 10:45:37"
     },
     {
-      "title": "[개장시황] 코스피 1%대 하락…‘삼전닉스’ 동반 약세",
+      "title": "환율, 1330원대 중반서 등락…미·중 긴장 완화에 상승세 주춤",
       "preview": "",
-      "source": "남도일보",
+      "source": "뉴스투데이",
       "date": "2026-12-28T00:39:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zSHhJN3ZGRnlmaC1NcTB3YWN2VV9zX3FRSUZDZDlqaS15WE5Xc3BoelVsai1KZmZvOUFzMl9ZSXlJbjViRkhzWkF4dGNvS1k1aDhyQTNYVU1qMjV3cUcwNG1RTTZfMVJDa0ZGc9IBcEFVX3lxTE9sM3JGVHR0dU1Tai1aNXR4Mlp4b1l3QmlvdkpBYU9iM0VxTnpOd3lGdmM3aEkyaVk1UHRTNklIeGNpelJDaUp5OFlieDdlSjRhQ2I5ZHgxNjBhbEtxMURZQ05wTkZmTUhybG1heDd2NEI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fODZpUlgxdDVlLXpQU3duVGNxVHJkUHBnYkgyUGE3NVo1bmhOcHJULVpmLUE5aUduRTBuS3VROEZISC1CckxtY3Y5WEh2ZG85WGtSTzBaQWdEMXM2MGc?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -23557,11 +26525,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 10:45:37"
     },
     {
-      "title": "환율, 1330원대 중반서 등락…미·중 긴장 완화에 상승세 주춤",
+      "title": "[개장시황] 코스피 1%대 하락…‘삼전닉스’ 동반 약세",
       "preview": "",
-      "source": "뉴스투데이",
+      "source": "남도일보",
       "date": "2026-12-28T00:39:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fODZpUlgxdDVlLXpQU3duVGNxVHJkUHBnYkgyUGE3NVo1bmhOcHJULVpmLUE5aUduRTBuS3VROEZISC1CckxtY3Y5WEh2ZG85WGtSTzBaQWdEMXM2MGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zSHhJN3ZGRnlmaC1NcTB3YWN2VV9zX3FRSUZDZDlqaS15WE5Xc3BoelVsai1KZmZvOUFzMl9ZSXlJbjViRkhzWkF4dGNvS1k1aDhyQTNYVU1qMjV3cUcwNG1RTTZfMVJDa0ZGc9IBcEFVX3lxTE9sM3JGVHR0dU1Tai1aNXR4Mlp4b1l3QmlvdkpBYU9iM0VxTnpOd3lGdmM3aEkyaVk1UHRTNklIeGNpelJDaUp5OFlieDdlSjRhQ2I5ZHgxNjBhbEtxMURZQ05wTkZmTUhybG1heDd2NEI?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -25967,6 +28935,48 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 00:53:52"
     },
     {
+      "title": "[올해의 금융권 주요 뉴스 ⑨] 금융권 M&A 확대… 비은행 포트폴리오 재편",
+      "preview": "",
+      "source": "한국보험신문",
+      "date": "2026-12-27T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUVhENTJETEFuWEN3TVZzcVY4NGhBdXdFaE9uTEJ5VTloc3VZcHpsUHhzV01xNXBfXzU1ZmlWaFh3OFhrMWg2bDhIN1FLYmc1b2g3d1FnZHdPcnpqdTNMSkFqMEo3U1NJcmx30gFvQVVfeXFMT0g3bEN4VTJ5dVlqVFNFUThxS0JtUWRQUUlUaEtjcHhKazdPeWdHMzdZdnZSMTNBNnBQSHp2Q0llUFdYYUptdWJjcDVacl9tWFB3dXkzeWdXa2pCbDBGc0VVSU5GN3lRRVR1a3Vrckdz?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/28/2026 10:45:37"
+    },
+    {
+      "title": "CJ제일제당 채용·연봉·복지 총정리… 윤석환 대표와 K푸드 재편",
+      "preview": "",
+      "source": "뉴스클레임",
+      "date": "2026-12-27T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWTJaQXU0XzRTcVhRSlBxQmQ4cTRDQ25ycm1rSElEYlE2ZWFHemFaSVV4SWI1QUE1ZkVSSlpMeGhOdndlREJsRXNwZ1E4U2lZM2hiRGM2QVgyWHZQQTVzUGVEZzZ4VkRrbzRtcUkxNW_SAXRBVV95cUxPTmVKa2t3bXhZQ0c4VVpDb2dCV1dUSWR0bExyYTB3VUt0eFBfM251N3ZaOWxrRm95SXVDNklzME54ektUQVF2X2ZQbDVCNVhxSVFqeXdZc2RqSXFVaGRIenFTejgwZ3ZzUVdPSkdpZDVaSVN2VA?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/29/2026 04:48:30"
+    },
+    {
+      "title": "[올해의 금융권 주요 뉴스 ①] 금리 인상기 진입, 기업·가계 이자 부담 커져",
+      "preview": "",
+      "source": "한국보험신문",
+      "date": "2026-12-27T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZNWZPV2Z5R0pLeTNEcUJjdUJkY3FSZFRfOE0xZFJLaFoyeEZEQlI1cjlEcXBMMWY4NzBOYkJWV0dRMjhOSVpnLWhnaHZDOVZBcUVvQmlXOGduQjg0UzJNMUFtUlZuZ1pHTkRr0gFvQVVfeXFMUFlrZmMxdkdzRng4T0JDSmNhNThLQjZDTlQzWWFLVzk5UHE0RmtaQnlzU2tPNG16ajlQVktnYk5qRmxsc3RwZnhOVHJhUUFxVlYyXzlGTDJ0VTR4Y3lKRzFKeVBlWEpVUi1WT3JfOVNR?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/28/2026 00:53:52"
+    },
+    {
       "title": "정치 베테랑부터 법조인·경제통까지 금배지 도전장…강릉 보선 달구는 여야 주자들",
       "preview": "",
       "source": "강원일보",
@@ -26007,48 +29017,6 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/28/2026 00:53:52"
-    },
-    {
-      "title": "[올해의 금융권 주요 뉴스 ①] 금리 인상기 진입, 기업·가계 이자 부담 커져",
-      "preview": "",
-      "source": "한국보험신문",
-      "date": "2026-12-27T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZNWZPV2Z5R0pLeTNEcUJjdUJkY3FSZFRfOE0xZFJLaFoyeEZEQlI1cjlEcXBMMWY4NzBOYkJWV0dRMjhOSVpnLWhnaHZDOVZBcUVvQmlXOGduQjg0UzJNMUFtUlZuZ1pHTkRr0gFvQVVfeXFMUFlrZmMxdkdzRng4T0JDSmNhNThLQjZDTlQzWWFLVzk5UHE0RmtaQnlzU2tPNG16ajlQVktnYk5qRmxsc3RwZnhOVHJhUUFxVlYyXzlGTDJ0VTR4Y3lKRzFKeVBlWEpVUi1WT3JfOVNR?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/28/2026 00:53:52"
-    },
-    {
-      "title": "[올해의 금융권 주요 뉴스 ⑨] 금융권 M&A 확대… 비은행 포트폴리오 재편",
-      "preview": "",
-      "source": "한국보험신문",
-      "date": "2026-12-27T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUVhENTJETEFuWEN3TVZzcVY4NGhBdXdFaE9uTEJ5VTloc3VZcHpsUHhzV01xNXBfXzU1ZmlWaFh3OFhrMWg2bDhIN1FLYmc1b2g3d1FnZHdPcnpqdTNMSkFqMEo3U1NJcmx30gFvQVVfeXFMT0g3bEN4VTJ5dVlqVFNFUThxS0JtUWRQUUlUaEtjcHhKazdPeWdHMzdZdnZSMTNBNnBQSHp2Q0llUFdYYUptdWJjcDVacl9tWFB3dXkzeWdXa2pCbDBGc0VVSU5GN3lRRVR1a3Vrckdz?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/28/2026 10:45:37"
-    },
-    {
-      "title": "CJ제일제당 채용·연봉·복지 총정리… 윤석환 대표와 K푸드 재편",
-      "preview": "",
-      "source": "뉴스클레임",
-      "date": "2026-12-27T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWTJaQXU0XzRTcVhRSlBxQmQ4cTRDQ25ycm1rSElEYlE2ZWFHemFaSVV4SWI1QUE1ZkVSSlpMeGhOdndlREJsRXNwZ1E4U2lZM2hiRGM2QVgyWHZQQTVzUGVEZzZ4VkRrbzRtcUkxNW_SAXRBVV95cUxPTmVKa2t3bXhZQ0c4VVpDb2dCV1dUSWR0bExyYTB3VUt0eFBfM251N3ZaOWxrRm95SXVDNklzME54ektUQVF2X2ZQbDVCNVhxSVFqeXdZc2RqSXFVaGRIenFTejgwZ3ZzUVdPSkdpZDVaSVN2VA?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/29/2026 04:48:30"
     },
     {
       "title": "이스라엘, 헤즈볼라 고위 지휘관 제거 이어 레바논 동부 공습",
@@ -27901,6 +30869,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 00:53:52"
     },
     {
+      "title": "[키워드로 읽는 경제] K-푸드",
+      "preview": "",
+      "source": "톱클래스",
+      "date": "2026-12-27T08:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zLVhpdGFhUktrdjU5VVpYN0Y0UkliU21uOFdnblFUVmRHcGZHWDRFUk8zUzQ2UnZORDJVZXM4SDFwa21lWlZrellXLVhENGZTOHJLbktOaDdkU2VrVGw0b05JNmYzR29LUk5xUdIBcEFVX3lxTE9nZmJDZmdmcmdzS2U4NG1fLVVFTEI1RVhLbFJSNVlYWTVHaUJMWlVYVEE5ODlha29Ka21MWVZFSlFWLVdUaXJiTkY2T29lTWFSb1FIUnR1bElLaTBmbGZqUU92eGFLZS16ZGFPNXN3T3Q?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "2026-12-31T11:00:07+09:00"
+    },
+    {
       "title": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
       "preview": "",
       "source": "한국경제",
@@ -28671,20 +31653,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/28/2026 00:53:52"
     },
     {
-      "title": "한은 \"내년 기준금리, 물가·성장·금융안정 상황 종합해 결정\"",
-      "preview": "",
-      "source": "노컷뉴스",
-      "date": "2026-12-27T06:17:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvVUVtVFdoSTkteG1NSkU0bE9xZ1laMC1iTTNhdEVZNURvOTJHSmtPTDkxWW5UODM5NkpkeWVSYUFQcDIxbWtjNUVwZFAwOTBvT2xLcQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/28/2026 00:53:52"
-    },
-    {
       "title": "[속보] 중고생들 교복 행진, 여야 당사 향해 출발",
       "preview": "",
       "source": "국제신문",
@@ -28696,6 +31664,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/28/2026 00:53:52"
+    },
+    {
+      "title": "한은 \"내년 기준금리, 물가·성장·금융안정 상황 종합해 결정\"",
+      "preview": "",
+      "source": "노컷뉴스",
+      "date": "2026-12-27T06:17:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvVUVtVFdoSTkteG1NSkU0bE9xZ1laMC1iTTNhdEVZNURvOTJHSmtPTDkxWW5UODM5NkpkeWVSYUFQcDIxbWtjNUVwZFAwOTBvT2xLcQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/28/2026 00:53:52"
     },
     {
@@ -30566,6 +33548,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
+      "title": "[영상] 나라 새 곳간 201조, 내 지갑·우리 동네엔 뭐가 오나ㅣ머니카운터",
+      "preview": "",
+      "source": "경인방송 뉴스",
+      "date": "2026-12-27T00:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QT2xsVTFHdDlQTTRSOTdNOVJSY0Z3RUJEU0hsOHV6OGtudTlJQnBfd0xVX2tqbGtvVFlKdnFpVFdvRjFPTlMxOFNOSmd4Wkg5OVZlNVVHVG50dkVGQXBYQXk3bWvSAWhBVV95cUxNOXlhMmJWWHk4TUFFWU1jQlRwNzE4OUw4ZURRanJxV2hSdFpWbTRGWkkweWVMMjVudWtpbFpGQmwzRmJSWU9IeGVFMlc5ZFhpY01kNVVwZmgzZ29RUHBvc0NleGJnekpoVQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/27/2026 10:04:16"
+    },
+    {
       "title": "사흘 남은 증시, 진짜 변수는 폐장 뒤에 온다 [주간증시]",
       "preview": "",
       "source": "에너지경제신문",
@@ -30591,20 +33587,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
-      "collectedAt": "12/27/2026 10:04:16"
-    },
-    {
-      "title": "[영상] 나라 새 곳간 201조, 내 지갑·우리 동네엔 뭐가 오나ㅣ머니카운터",
-      "preview": "",
-      "source": "경인방송 뉴스",
-      "date": "2026-12-27T00:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QT2xsVTFHdDlQTTRSOTdNOVJSY0Z3RUJEU0hsOHV6OGtudTlJQnBfd0xVX2tqbGtvVFlKdnFpVFdvRjFPTlMxOFNOSmd4Wkg5OVZlNVVHVG50dkVGQXBYQXk3bWvSAWhBVV95cUxNOXlhMmJWWHk4TUFFWU1jQlRwNzE4OUw4ZURRanJxV2hSdFpWbTRGWkkweWVMMjVudWtpbFpGQmwzRmJSWU9IeGVFMlc5ZFhpY01kNVVwZmgzZ29RUHBvc0NleGJnekpoVQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
@@ -31281,11 +34263,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
-      "title": "올해 코스피 신규 상장 1곳 그쳐",
+      "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
       "preview": "",
-      "source": "데일리바이트",
+      "source": "연합뉴스",
       "date": "2026-12-26T22:02:09Z",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0FFa21zUW9Ya0xhYXVVUk11anVzckR2WVNjS2RpMVFXVG0yV2RSc2ZLRWFrVmRoSTlUcmg5NkRBNVF3a1pXTnBuTG02OVJnYzhBWnItTEhCRVZWb2wwNy1xanZqc2Z2NFBKV2JCNlBieU9XZzlhekRaeWZJV3hFbzRhbGNZWXRDZGs1MFNLbE1rT3VhcVFTMw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTHpPUEc3VVVHRnA2TWR4aWpGOWVOTjlQYnR0anVFNGxtanNkSW81ckY0TVdrX19TUTlsZFAzWERlbDItdVFDUERFY0EyRWxXNTRFTnNySFhzM3fSAWBBVV95cUxPakc5LV9PNkNWZkhnLVZ0cmZURFhkMTNXeW5Ncm5sbl9CcGxWNFJRVFhKNncyUVZZaVRqOVV6RWVCZ3prZFRrS2xfX3pWMDBWNnVXVWVHY1hReUJvLTFKOEk?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -31295,11 +34277,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
-      "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+      "title": "올해 코스피 신규 상장 1곳 그쳐",
       "preview": "",
-      "source": "연합뉴스",
+      "source": "데일리바이트",
       "date": "2026-12-26T22:02:09Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTHpPUEc3VVVHRnA2TWR4aWpGOWVOTjlQYnR0anVFNGxtanNkSW81ckY0TVdrX19TUTlsZFAzWERlbDItdVFDUERFY0EyRWxXNTRFTnNySFhzM3fSAWBBVV95cUxPakc5LV9PNkNWZkhnLVZ0cmZURFhkMTNXeW5Ncm5sbl9CcGxWNFJRVFhKNncyUVZZaVRqOVV6RWVCZ3prZFRrS2xfX3pWMDBWNnVXVWVHY1hReUJvLTFKOEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0FFa21zUW9Ya0xhYXVVUk11anVzckR2WVNjS2RpMVFXVG0yV2RSc2ZLRWFrVmRoSTlUcmg5NkRBNVF3a1pXTnBuTG02OVJnYzhBWnItTEhCRVZWb2wwNy1xanZqc2Z2NFBKV2JCNlBieU9XZzlhekRaeWZJV3hFbzRhbGNZWXRDZGs1MFNLbE1rT3VhcVFTMw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -31449,6 +34431,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
+      "title": "외인 순매도 232조 ‘사상 최대’… 리먼사태 7배",
+      "preview": "",
+      "source": "IT조선",
+      "date": "2026-12-26T22:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVmRtemQ4dTVaMjZyUFVvX2pqWS1rZlpRTVVrUDFpeEtJUGM3Q3BmNzY3TnlHVGJOTkRKV29KbWctdHA2aU1IaWNKU2o1clhYbERZcmJmckRGVlY3RFc4MWEzd1hmNktHRDZDU2RZamLSAXRBVV95cUxNejJhUVpKVGhjRXU0RkVBbDFiQkpQSGtBa216aThZQW5wMXBfeVJDSmJCcDBBQXVuNExNUmN4blV3Wk1yNUFEb2R4dndZdmhSQ0FNR0pkOFpSOTE5eHowQlhFVDUyREJiYWMydWxtZ0pYVEtQUg?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/27/2026 10:04:16"
+    },
+    {
       "title": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페]",
       "preview": "",
       "source": "서울경제",
@@ -31474,20 +34470,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "12/27/2026 10:04:16"
-    },
-    {
-      "title": "외인 순매도 232조 ‘사상 최대’… 리먼사태 7배",
-      "preview": "",
-      "source": "IT조선",
-      "date": "2026-12-26T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVmRtemQ4dTVaMjZyUFVvX2pqWS1rZlpRTVVrUDFpeEtJUGM3Q3BmNzY3TnlHVGJOTkRKV29KbWctdHA2aU1IaWNKU2o1clhYbERZcmJmckRGVlY3RFc4MWEzd1hmNktHRDZDU2RZamLSAXRBVV95cUxNejJhUVpKVGhjRXU0RkVBbDFiQkpQSGtBa216aThZQW5wMXBfeVJDSmJCcDBBQXVuNExNUmN4blV3Wk1yNUFEb2R4dndZdmhSQ0FNR0pkOFpSOTE5eHowQlhFVDUyREJiYWMydWxtZ0pYVEtQUg?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
@@ -31673,6 +34655,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
+      "title": "하락장에 물타고 반등장에 탈출…지친 개미들 '사팔'에 갇힌 코스피",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-26T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2NGdzd0R4cDI5dm82TUp5OXJlTDhQV243ODZKSjUybl9LZ0IxUlRCamlOM0pXUUVVMHhzcE5aRTVnMllWZElwaXNSaHp6Y19fQWYtcTRpUmlrWmhWbFRz?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/27/2026 10:04:16"
+    },
+    {
       "title": "지방자치 버팀목 이·통장, 법적 보호 기반 마련 나선다",
       "preview": "",
       "source": "충청투데이",
@@ -31762,20 +34758,6 @@ window.NEWS_DATA = {
       "source": "뉴스1",
       "date": "2026-12-26T21:00:00Z",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nVTRWc0cyZlRMTUotN1NuMzB0XzZDbG42R1pfUGRkTmdXaEoxVllteHE2RTVMZ3JvTjJ3MXVtaloxUzVXaktEaWdaVHZ6Ri1OVzF3QVdmVG9UOXRYOGlr?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/27/2026 10:04:16"
-    },
-    {
-      "title": "하락장에 물타고 반등장에 탈출…지친 개미들 '사팔'에 갇힌 코스피",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-12-26T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2NGdzd0R4cDI5dm82TUp5OXJlTDhQV243ODZKSjUybl9LZ0IxUlRCamlOM0pXUUVVMHhzcE5aRTVnMllWZElwaXNSaHp6Y19fQWYtcTRpUmlrWmhWbFRz?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -32653,20 +35635,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "대학가 ‘조희대 탄핵 반대’ 확산에…국회 소추단, 대학생 직접 만난다",
-      "preview": "",
-      "source": "전남일보|진일보",
-      "date": "2026-12-26T09:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPYjllOU5pRks3MGphWGVIZFJaR2NfMjI5MVpwUUZPRmg3aEYxZ0xLZVRRTVgyZWxvc25ocnNDM3RyazNkTFlXSjkyQ3pJbDhhbGhRb2hNQUliTlNILVc2azZhbTJOQTFqLVloVlV3RQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/27/2026 00:32:47"
-    },
-    {
       "title": "최태원이 다시 묻는 한국 경제의 성장 공식",
       "preview": "",
       "source": "주간조선",
@@ -32678,6 +35646,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/27/2026 00:32:47"
+    },
+    {
+      "title": "대학가 ‘조희대 탄핵 반대’ 확산에…국회 소추단, 대학생 직접 만난다",
+      "preview": "",
+      "source": "전남일보|진일보",
+      "date": "2026-12-26T09:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPYjllOU5pRks3MGphWGVIZFJaR2NfMjI5MVpwUUZPRmg3aEYxZ0xLZVRRTVgyZWxvc25ocnNDM3RyazNkTFlXSjkyQ3pJbDhhbGhRb2hNQUliTlNILVc2azZhbTJOQTFqLVloVlV3RQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
@@ -32919,11 +35901,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "한동훈 \"李대통령이 탄핵 취소 말해야… 이리 가면 끌려내려 올 것\"",
+      "title": "조희대 탄핵소추단 \"위법 입증 자료 충분\"...박주민 \"각하·기각될 일 없을 것\"",
       "preview": "",
-      "source": "조선일보",
+      "source": "한국일보",
       "date": "2026-12-26T07:58:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlfMEFPdDNYWWNIQlloOWVJaWhWZ1otNkltMUxBRXp0cURUZ1I1Yy1Lc3hYUFZiUzlTS05EN1FSQzhBQllwZzZlYktLTl9POUwxVWgwMkRjY2Yzc0pTeGFncjR3THVIYnpLa2xiZjBBb0YwRDltN2FRZW1SLTI4THVTUGhOUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BU2RndVVTS2Y0V3puUU9OeWp4TGJCbXFRZFBEcl80d2FQNzRYLW12VUxweGtoVTE5dFRBZzg1VUNkZkdOalZGMmRFNXNYV0FHTjNpT2pRZE1jdlZJQl9KVS1oMUt6ZHg0VlZ0dDBn0gFzQVVfeXFMT2xFR0FTamQ0QXBpVnFPVzVka01qTVYzSUFQb2ppZm1hN0NZMG1kcEF4cHFITEtWN21VZVlPVDFHRTdHbjM1Y003UHRZVTZ1OTlpTlNpX2tXODQ5MUtwVlZ4QWlQaDg1NGVzRVNnX3pZend3aw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -32933,11 +35915,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "조희대 탄핵소추단 \"위법 입증 자료 충분\"...박주민 \"각하·기각될 일 없을 것\"",
+      "title": "한동훈 \"李대통령이 탄핵 취소 말해야… 이리 가면 끌려내려 올 것\"",
       "preview": "",
-      "source": "한국일보",
+      "source": "조선일보",
       "date": "2026-12-26T07:58:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BU2RndVVTS2Y0V3puUU9OeWp4TGJCbXFRZFBEcl80d2FQNzRYLW12VUxweGtoVTE5dFRBZzg1VUNkZkdOalZGMmRFNXNYV0FHTjNpT2pRZE1jdlZJQl9KVS1oMUt6ZHg0VlZ0dDBn0gFzQVVfeXFMT2xFR0FTamQ0QXBpVnFPVzVka01qTVYzSUFQb2ppZm1hN0NZMG1kcEF4cHFITEtWN21VZVlPVDFHRTdHbjM1Y003UHRZVTZ1OTlpTlNpX2tXODQ5MUtwVlZ4QWlQaDg1NGVzRVNnX3pZend3aw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlfMEFPdDNYWWNIQlloOWVJaWhWZ1otNkltMUxBRXp0cURUZ1I1Yy1Lc3hYUFZiUzlTS05EN1FSQzhBQllwZzZlYktLTl9POUwxVWgwMkRjY2Yzc0pTeGFncjR3THVIYnpLa2xiZjBBb0YwRDltN2FRZW1SLTI4THVTUGhOUQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -34025,20 +37007,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-26T03:00:02Z",
-      "link": "https://www.hankyung.com/article/202612262875i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/27/2026 00:32:47"
-    },
-    {
       "title": "하루 만에 96% 뛴 美 재생에너지 기업…무슨 일이",
       "preview": "",
       "source": "한국경제",
@@ -34053,11 +37021,25 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "[1346호 ER커버스토리] 한국경제 판 바뀌었다",
+      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-26T03:00:02Z",
+      "link": "https://www.hankyung.com/article/202612262875i",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "한국경제 · 국제",
+      "feedId": "hk-intl",
+      "collectedAt": "12/27/2026 00:32:47"
+    },
+    {
+      "title": "[한국경제 판 바뀌었다④] 해킹 공화국, 대한민국",
       "preview": "",
       "source": "ER 이코노믹리뷰",
       "date": "2026-12-26T03:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFSGxQeFh3dVU4S1QwNnBhdHc0bGFibDJXNE1PMThVbVhVeFR3N3MzVy1LS3g4aWRPUG9ZaDJkZHIzVkZRVzl4S3VERTRiWDVXWE5mRUduN1BYa2Fxb0swTlZ1M1JpVW9yVElZRw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNGhMQmx6UV9JTGRBek9tS01UVzNycTRhX09lXzQ3MXM5d202aXE3RjJWUHhXS1RpWmpsNHktRXVEYTdUSDdFN3Z4b1RMbXQ3Q1owbnNvRk5ZdGJXQjU2SDYyRlNmSXMzLTVJbw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -34067,11 +37049,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "[한국경제 판 바뀌었다③] 고개 숙인 스타벅스…브랜딩 재정비 총력",
+      "title": "[한국경제 판 바뀌었다①] 호르무즈 봉쇄에 요동친 K산업…공급망 다시 짠다",
       "preview": "",
       "source": "ER 이코노믹리뷰",
       "date": "2026-12-26T03:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nc0k3U1VZRmJ5RGtJR25YWlM5Z0dPZHJSOTBXM1dCNDJ2R1NFRUhVUTdycUtZYWNCZ3h5SnZsVmpKekIzT3RLSE1QWFdXUTduUjZidzVlV3ZjdWpIRGNaM1VqSmlYYXNaQkRWMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVnd1cmRURmNoQTRpdUFhWkZVVmdhcWlTU0dJY1JVZXlhMHp6NUZ3T09MVkMtVGRGdktyRnQ3VGpyOHhpZzJ1bE83VmhsaVVBcTJKa1E3aFMzeEdYYU01MHZBS3V5c3I1ak1aMA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -34095,11 +37077,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "[한국경제 판 바뀌었다④] 해킹 공화국, 대한민국",
+      "title": "[1346호 ER커버스토리] 한국경제 판 바뀌었다",
       "preview": "",
       "source": "ER 이코노믹리뷰",
       "date": "2026-12-26T03:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNGhMQmx6UV9JTGRBek9tS01UVzNycTRhX09lXzQ3MXM5d202aXE3RjJWUHhXS1RpWmpsNHktRXVEYTdUSDdFN3Z4b1RMbXQ3Q1owbnNvRk5ZdGJXQjU2SDYyRlNmSXMzLTVJbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFSGxQeFh3dVU4S1QwNnBhdHc0bGFibDJXNE1PMThVbVhVeFR3N3MzVy1LS3g4aWRPUG9ZaDJkZHIzVkZRVzl4S3VERTRiWDVXWE5mRUduN1BYa2Fxb0swTlZ1M1JpVW9yVElZRw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -34109,11 +37091,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
-      "title": "[한국경제 판 바뀌었다①] 호르무즈 봉쇄에 요동친 K산업…공급망 다시 짠다",
+      "title": "[한국경제 판 바뀌었다③] 고개 숙인 스타벅스…브랜딩 재정비 총력",
       "preview": "",
       "source": "ER 이코노믹리뷰",
       "date": "2026-12-26T03:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVnd1cmRURmNoQTRpdUFhWkZVVmdhcWlTU0dJY1JVZXlhMHp6NUZ3T09MVkMtVGRGdktyRnQ3VGpyOHhpZzJ1bE83VmhsaVVBcTJKa1E3aFMzeEdYYU01MHZBS3V5c3I1ak1aMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nc0k3U1VZRmJ5RGtJR25YWlM5Z0dPZHJSOTBXM1dCNDJ2R1NFRUhVUTdycUtZYWNCZ3h5SnZsVmpKekIzT3RLSE1QWFdXUTduUjZidzVlV3ZjdWpIRGNaM1VqSmlYYXNaQkRWMA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -34543,20 +37525,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/26/2026 10:53:07"
     },
     {
-      "title": "성탄절 여야 협력 강조 속 사법 갈등 충돌 : 정치",
-      "preview": "",
-      "source": "기독일보",
-      "date": "2026-12-26T01:13:30Z",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5UHpkd3JIOHp2WS1EaGdVYWY3a2QtRnFGT2NwRm14SVFBV1pQUmV0czhqODhXZkZ3UmRJcEpzeldhZzJ3ckZSZlQySkFhdXVIYTVVV2drNA?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/26/2026 10:53:07"
-    },
-    {
       "title": "성탄절 여야 협력 강조 속 사법 갈등 충돌",
       "preview": "",
       "source": "기독일보",
@@ -34569,6 +37537,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/27/2026 00:32:47"
+    },
+    {
+      "title": "성탄절 여야 협력 강조 속 사법 갈등 충돌 : 정치",
+      "preview": "",
+      "source": "기독일보",
+      "date": "2026-12-26T01:13:30Z",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5UHpkd3JIOHp2WS1EaGdVYWY3a2QtRnFGT2NwRm14SVFBV1pQUmV0czhqODhXZkZ3UmRJcEpzeldhZzJ3ckZSZlQySkFhdXVIYTVVV2drNA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/26/2026 10:53:07"
     },
     {
       "title": "與 박주민 \"조희대 탄핵 각하·기각될 일 없을 것\"",
@@ -39158,20 +42140,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/26/2026 01:16:37"
     },
     {
-      "title": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
-      "preview": "",
-      "source": "서울경제",
-      "date": "2026-12-25T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ETWtuU0N1WjNuSHdlaXJCVUxZbzVGT2dFNHN2Rnh3azFDRTBCdElyb1pZc3JlZEt2NlhPdmo0c0xuZzE3WVdBUU1YbU5PUkEzQnfSAVNBVV95cUxOQUszQ08tMzVFS3dKaVlUWWM2N2ZXYWhGS2EtSWo1WHd1UlVjdFI4ZXJSRHNxMnZOZHZ0SzVTMndidkpjMVZHd1YwS2szSDVYTlkwdw?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/27/2026 00:32:47"
-    },
-    {
       "title": "[세계날씨 이럴수가] 눈에 파묻힌 미국, 펄펄 끓는 브라질… 지구촌 두 얼굴의 성탄절",
       "preview": "",
       "source": "천지일보",
@@ -39183,6 +42151,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/27/2026 00:32:47"
+    },
+    {
+      "title": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
+      "preview": "",
+      "source": "서울경제",
+      "date": "2026-12-25T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ETWtuU0N1WjNuSHdlaXJCVUxZbzVGT2dFNHN2Rnh3azFDRTBCdElyb1pZc3JlZEt2NlhPdmo0c0xuZzE3WVdBUU1YbU5PUkEzQnfSAVNBVV95cUxOQUszQ08tMzVFS3dKaVlUWWM2N2ZXYWhGS2EtSWo1WHd1UlVjdFI4ZXJSRHNxMnZOZHZ0SzVTMndidkpjMVZHd1YwS2szSDVYTlkwdw?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/27/2026 00:32:47"
     },
     {
@@ -39285,20 +42267,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/25/2026 10:57:12"
     },
     {
-      "title": "여야, 성탄 메시지 속 온도차…\"대화·협력\" vs \"민생고·책임\"",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-25T01:27:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kS2J4dGxJdWNtYlJIYzFjWTNDS2cxbUw2ZlRHU2NUQjNyNGgtQzlxX3Jpa2J6TzZkWTdLT09GdHZhNFRPUTQ3UzVfaGFNNUhrT2RvcE1zQTNUeHBUZXpnd2RSaDlVWW8?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/25/2026 10:57:12"
-    },
-    {
       "title": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망",
       "preview": "",
       "source": "이코노미스트",
@@ -39310,6 +42278,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/25/2026 10:57:12"
+    },
+    {
+      "title": "여야, 성탄 메시지 속 온도차…\"대화·협력\" vs \"민생고·책임\"",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-25T01:27:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kS2J4dGxJdWNtYlJIYzFjWTNDS2cxbUw2ZlRHU2NUQjNyNGgtQzlxX3Jpa2J6TzZkWTdLT09GdHZhNFRPUTQ3UzVfaGFNNUhrT2RvcE1zQTNUeHBUZXpnd2RSaDlVWW8?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/25/2026 10:57:12"
     },
     {
@@ -39706,20 +42688,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/25/2026 10:57:12"
     },
     {
-      "title": "아디다스도 중국풍 재킷 내놨다…세계 패션계 파고든 中 전통미 [차이나 워치]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-25T00:09:44Z",
-      "link": "https://www.hankyung.com/article/202612251882i",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/26/2026 01:16:37"
-    },
-    {
       "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
       "preview": "",
       "source": "한국경제",
@@ -39732,6 +42700,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/25/2026 10:57:12"
+    },
+    {
+      "title": "아디다스도 중국풍 재킷 내놨다…세계 패션계 파고든 中 전통미 [차이나 워치]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-25T00:09:44Z",
+      "link": "https://www.hankyung.com/article/202612251882i",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
+      "collectedAt": "12/26/2026 01:16:37"
     },
     {
       "title": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
@@ -41682,20 +44664,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/25/2026 01:10:34"
     },
     {
-      "title": "[M&A] 티맵모빌리티, 골드만삭스 품으로…SK스퀘어 지분 매각 By FinancialPost",
-      "preview": "",
-      "source": "Investing.com 한국어",
-      "date": "2026-12-24T09:59:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10bFhMaFk0SzZVQU8yVFJTcFhfYkRSRVlSVnRBSWNwTXJua0gwajlqRnpwNlpJSEx6Z0RiS2FNa3pXbWc1eGpNVlpHSlRCZlJhV2FxYi14Sk5sZE5xb3M4bVpaZ2ptM25nclpWNVUwLXo?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/26/2026 01:16:37"
-    },
-    {
       "title": "내년 코스피 장밋빛? 증권사, 최고 9000 전망",
       "preview": "",
       "source": "국제신문",
@@ -41708,6 +44676,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/25/2026 01:10:34"
+    },
+    {
+      "title": "[M&A] 티맵모빌리티, 골드만삭스 품으로…SK스퀘어 지분 매각 By FinancialPost",
+      "preview": "",
+      "source": "Investing.com 한국어",
+      "date": "2026-12-24T09:59:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10bFhMaFk0SzZVQU8yVFJTcFhfYkRSRVlSVnRBSWNwTXJua0gwajlqRnpwNlpJSEx6Z0RiS2FNa3pXbWc1eGpNVlpHSlRCZlJhV2FxYi14Sk5sZE5xb3M4bVpaZ2ptM25nclpWNVUwLXo?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/26/2026 01:16:37"
     },
     {
       "title": "섬 65곳 전력 운영 갈등 국회로…노조 \"한전이 직접 운영해야\"",
@@ -43142,20 +46124,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/25/2026 01:10:34"
     },
     {
-      "title": "반도체주 회복에도 외국인 매도…코스피 소폭 상승",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-24T07:59:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mS2ZvVkdKVDRUdXU2Qm1hOGlqMFNOUkRGMTh4T3RCVnNjcFczSXlJTUFfdTNMa2ZqenRHUFNiUUkzdUJLMTJLQ3ZoSkNpbmNLZ2N3U05WUThHWjRwZktEUEhHTXItUnM?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/25/2026 01:10:34"
-    },
-    {
       "title": "금융위 신임 금융정책국장에 이동훈 대변인",
       "preview": "▲ 금융위 금융정책국장에 이동훈 대변인금융위원회가 신임 금융정책국장으로 이동훈 대변인을 임명했다고 밝혔습니다.이 국장은 1971년생으…",
       "source": "SBS",
@@ -43167,6 +46135,20 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
+      "collectedAt": "12/25/2026 01:10:34"
+    },
+    {
+      "title": "반도체주 회복에도 외국인 매도…코스피 소폭 상승",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-24T07:59:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mS2ZvVkdKVDRUdXU2Qm1hOGlqMFNOUkRGMTh4T3RCVnNjcFczSXlJTUFfdTNMa2ZqenRHUFNiUUkzdUJLMTJLQ3ZoSkNpbmNLZ2N3U05WUThHWjRwZktEUEhHTXItUnM?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/25/2026 01:10:34"
     },
     {
@@ -46642,11 +49624,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "[개장시황] 코스피, '개인·기관' 동반 매수에 5260선 출발",
+      "title": "원·달러 환율, 1.2원 내린 1337.7원",
       "preview": "",
-      "source": "뉴스핌",
+      "source": "Chosunbiz",
       "date": "2026-12-24T00:25:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40b1FWdV82bWR5d3Fjdm0xRHdidUd0YXpkdjdidkZEMnoxUjVlX2x0QTBFQWdBWG1scS14N0VDNHk0WFpIRzVzS21aVnR2ei1DaTFxVm02RThHYXBV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlhkQXZhd0VucW56WDFac1hZOG11STYtdTgtbXZyNzBJZG9weWdTWVRfTG5SbUJqQUVEZkxlanc0bF9EVXRKQTE4SVFxdGZDaHdyYzhsQ2paSGx6MGJuMDJKY1oyaldhMmEwZDdpSmd6NTRpeXJkVFpvcmlmZG81bDI4MklRUdIBmgFBVV95cUxNNmM1VGRvY3RtUFg2MVk4UGJpOUFXeTlvM1g0c1ExN090c3lrU0V3X2huMHowM2N6bThBRDJwOE0yd3NhXzFsSUxxS1JEeDVES1UyX0xQYk16c21MWkduVjc2NzlPLXN0OE5QWWk2SksxTGN1NHc4dWlFMU1lWWppNmNaOXdEWVNnME9qX0JXMWNwSkQ0cHFlekRB?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -46656,11 +49638,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "원·달러 환율, 1.2원 내린 1337.7원",
+      "title": "[개장시황] 코스피, '개인·기관' 동반 매수에 5260선 출발",
       "preview": "",
-      "source": "Chosunbiz",
+      "source": "뉴스핌",
       "date": "2026-12-24T00:25:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlhkQXZhd0VucW56WDFac1hZOG11STYtdTgtbXZyNzBJZG9weWdTWVRfTG5SbUJqQUVEZkxlanc0bF9EVXRKQTE4SVFxdGZDaHdyYzhsQ2paSGx6MGJuMDJKY1oyaldhMmEwZDdpSmd6NTRpeXJkVFpvcmlmZG81bDI4MklRUdIBmgFBVV95cUxNNmM1VGRvY3RtUFg2MVk4UGJpOUFXeTlvM1g0c1ExN090c3lrU0V3X2huMHowM2N6bThBRDJwOE0yd3NhXzFsSUxxS1JEeDVES1UyX0xQYk16c21MWkduVjc2NzlPLXN0OE5QWWk2SksxTGN1NHc4dWlFMU1lWWppNmNaOXdEWVNnME9qX0JXMWNwSkQ0cHFlekRB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40b1FWdV82bWR5d3Fjdm0xRHdidUd0YXpkdjdidkZEMnoxUjVlX2x0QTBFQWdBWG1scS14N0VDNHk0WFpIRzVzS21aVnR2ei1DaTFxVm02RThHYXBV?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -46950,11 +49932,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "[속보] 코스피 69.88p(1.34%) 오른 5293.32(개장)",
+      "title": "코스피, 美 증시 반등에 1.34% 상승한 5,293.32에 출발",
       "preview": "",
-      "source": "이투데이",
+      "source": "연합인포맥스",
       "date": "2026-12-24T00:03:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xQ3RWZWJCSENocG1iOWhRZ3VDS3FQdWlQUG5zWWVTVkFIdVBCLUFRdWhWVEM3SFVmTTMzNHdqXzNYb01FbGNOdDA5NkJOd1plc2sxMg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lM2pLcVRzNUlSenNCQWE3bDVucm5XY1V0ZFdYaDQwa1pRcXRpQVdRcF9VaEtBVUhzenJNbkRoTHJRZ1BPRURRY09lcEtaZGtHaHdrZVZ4RU9KSU03c1o5S2FfV3FuYlFhWi15aGJmUknSAXRBVV95cUxNODlkd1M5V0pnN1NzSzNfZWZqMHRYSDJ5TnpKWC1mSm00QXNwLWhBdUpJZ25jTFhfR1k4M3JsQ18xNkhYd09MWFVwb2dSR1ZrTmd0dEJibFNmLXlrMGR2SUcwcnNORkhSeGJTTURzVDkyemgyZw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -46964,11 +49946,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "코스피, 美 증시 반등에 1.34% 상승한 5,293.32에 출발",
+      "title": "[속보] 코스피 69.88p(1.34%) 오른 5293.32(개장)",
       "preview": "",
-      "source": "연합인포맥스",
+      "source": "이투데이",
       "date": "2026-12-24T00:03:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lM2pLcVRzNUlSenNCQWE3bDVucm5XY1V0ZFdYaDQwa1pRcXRpQVdRcF9VaEtBVUhzenJNbkRoTHJRZ1BPRURRY09lcEtaZGtHaHdrZVZ4RU9KSU03c1o5S2FfV3FuYlFhWi15aGJmUknSAXRBVV95cUxNODlkd1M5V0pnN1NzSzNfZWZqMHRYSDJ5TnpKWC1mSm00QXNwLWhBdUpJZ25jTFhfR1k4M3JsQ18xNkhYd09MWFVwb2dSR1ZrTmd0dEJibFNmLXlrMGR2SUcwcnNORkhSeGJTTURzVDkyemgyZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xQ3RWZWJCSENocG1iOWhRZ3VDS3FQdWlQUG5zWWVTVkFIdVBCLUFRdWhWVEM3SFVmTTMzNHdqXzNYb01FbGNOdDA5NkJOd1plc2sxMg?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -47944,18 +50926,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "신약 도입 3조 풀고 M&A엔 2.7조…글로벌 무대서 보폭 넓힌다",
+      "title": "국회 앞으로 온 대학생들···조희대 대법원장 탄핵소추 규탄 집회 [현장 화보]",
       "preview": "",
-      "source": "서울경제",
+      "source": "경향신문",
       "date": "2026-12-23T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EeXAyTzNIY2M4Qi1WYkpSY1BRbEVSWml2S1dnWHVPSmpUZE9BdC1Lc3lnUlVwVXJPT0Q4SW5SclJva0VZUGhBZGhwc0lndjVBX2fSAVNBVV95cUxNRlMtdVc1RDFBQWE3X2pfUDZqenBQUl9jU240TjlvX3lRWFpVYzBlcFBqZk1obk9PNlkyaVVTVlJRQm5PM1FSR08tX0hIUFhtRVVEMA?oc=5",
-      "tab": "ma",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80R3pPVXp0c0NqcktJN1hjblRBaElKelFhQktJNHBNTndmdENBc3A0XzM4ODFYTklKVWlNcDIxb0JSSmRCN241SjRUR09PVWVtdzVTblhyY2VIX3V5cGQ40gFfQVVfeXFMTzRHek9VenRzQ2pyS0k3WGNuVEFoSUp6UWFCS0k0cE1Od2Z0Q0FzcDRfMzg4MVhOSUpVaU1wMjFvQlJKZEI3bjVKNFRHT09VZW13NVNuWHJjZUhfdXlwZDg?oc=5",
+      "tab": "kpol",
       "tabs": [
-        "ma"
+        "kpol"
       ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/26/2026 01:16:37"
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/24/2026 11:00:13"
     },
     {
       "title": "삼양은 中에 공장, 오리온은 베트남에 물류센터…K-푸드 영토 확장",
@@ -47972,18 +50954,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/27/2026 10:04:16"
     },
     {
-      "title": "국회 앞으로 온 대학생들···조희대 대법원장 탄핵소추 규탄 집회 [현장 화보]",
+      "title": "신약 도입 3조 풀고 M&A엔 2.7조…글로벌 무대서 보폭 넓힌다",
       "preview": "",
-      "source": "경향신문",
+      "source": "서울경제",
       "date": "2026-12-23T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80R3pPVXp0c0NqcktJN1hjblRBaElKelFhQktJNHBNTndmdENBc3A0XzM4ODFYTklKVWlNcDIxb0JSSmRCN241SjRUR09PVWVtdzVTblhyY2VIX3V5cGQ40gFfQVVfeXFMTzRHek9VenRzQ2pyS0k3WGNuVEFoSUp6UWFCS0k0cE1Od2Z0Q0FzcDRfMzg4MVhOSUpVaU1wMjFvQlJKZEI3bjVKNFRHT09VZW13NVNuWHJjZUhfdXlwZDg?oc=5",
-      "tab": "kpol",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EeXAyTzNIY2M4Qi1WYkpSY1BRbEVSWml2S1dnWHVPSmpUZE9BdC1Lc3lnUlVwVXJPT0Q4SW5SclJva0VZUGhBZGhwc0lndjVBX2fSAVNBVV95cUxNRlMtdVc1RDFBQWE3X2pfUDZqenBQUl9jU240TjlvX3lRWFpVYzBlcFBqZk1obk9PNlkyaVVTVlJRQm5PM1FSR08tX0hIUFhtRVVEMA?oc=5",
+      "tab": "ma",
       "tabs": [
-        "kpol"
+        "ma"
       ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/24/2026 11:00:13"
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/26/2026 01:16:37"
     },
     {
       "title": "대중 반도체 규제법 버텨낸 코스피…동맹국 반발 확산 [마켓 프리뷰]",
@@ -48672,11 +51654,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 11:00:13"
     },
     {
-      "title": "국회, ‘李 선거법 파기환송’ 관련 전현직 법관 15명 ‘曺탄핵’ 증인 신청",
+      "title": "[종합] \"조희대 탄핵은 사법부 장악 시도\"…대학생 8500명 국회 앞 총궐기",
       "preview": "",
-      "source": "조선일보",
+      "source": "뉴스핌",
       "date": "2026-12-23T15:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYV92MWp4a1didXZmWmNOU0NtZktWc1VaS0VUWTNBV3ptZjc5dnJFc0hzelpWUVAyZGM0YThENEtsWklPMGlJMWlwN2luNExLc3pRLVBmb0V1TzVZenlYbGpCY3QxdVRnVlZ2bENWQ2c5b09MbWcyV3VlSS15YVVyM3NFLXRQZE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQU0JWaXVPU0dvYU5UVFJWMk93Wlk5ZjNUem5MdzMwSGJRRWJFNHU0WHVlZW1najNDVGRYT3VlY05DSm5ueGlHZEpLYUM1TU9qWEpla2lWa3NZOHdV?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -48686,11 +51668,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "[종합] \"조희대 탄핵은 사법부 장악 시도\"…대학생 8500명 국회 앞 총궐기",
+      "title": "국회, ‘李 선거법 파기환송’ 관련 전현직 법관 15명 ‘曺탄핵’ 증인 신청",
       "preview": "",
-      "source": "뉴스핌",
+      "source": "조선일보",
       "date": "2026-12-23T15:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQU0JWaXVPU0dvYU5UVFJWMk93Wlk5ZjNUem5MdzMwSGJRRWJFNHU0WHVlZW1najNDVGRYT3VlY05DSm5ueGlHZEpLYUM1TU9qWEpla2lWa3NZOHdV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYV92MWp4a1didXZmWmNOU0NtZktWc1VaS0VUWTNBV3ptZjc5dnJFc0hzelpWUVAyZGM0YThENEtsWklPMGlJMWlwN2luNExLc3pRLVBmb0V1TzVZenlYbGpCY3QxdVRnVlZ2bENWQ2c5b09MbWcyV3VlSS15YVVyM3NFLXRQZE0?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -48714,20 +51696,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "여야 정면 대치에 본회의 자동 산회…‘일몰법 처리’ 비상",
-      "preview": "",
-      "source": "브릿지경제",
-      "date": "2026-12-23T15:38:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oMlYzVS03SG85NDdnalN6Y3djMEdDdGdUS3JfQWxRNDNNMnhVWEd3aXVMUlYzYUFGdEdVYkZQTEMyZERqdUZKQ0FXVnVYOTFCMmlhQ0tGYzV6dw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/24/2026 01:20:05"
-    },
-    {
       "title": "기상·식사·운동·취침… 4개만큼은 ‘시간 말뚝’ 박자",
       "preview": "",
       "source": "조선일보",
@@ -48740,6 +51708,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
       "collectedAt": "12/24/2026 11:00:13"
+    },
+    {
+      "title": "여야 정면 대치에 본회의 자동 산회…‘일몰법 처리’ 비상",
+      "preview": "",
+      "source": "브릿지경제",
+      "date": "2026-12-23T15:38:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oMlYzVS03SG85NDdnalN6Y3djMEdDdGdUS3JfQWxRNDNNMnhVWEd3aXVMUlYzYUFGdEdVYkZQTEMyZERqdUZKQ0FXVnVYOTFCMmlhQ0tGYzV6dw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/24/2026 01:20:05"
     },
     {
       "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 23일자",
@@ -48924,20 +51906,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "국내 외식 프랜차이즈 '경쟁 방식·M&A 공식'이 바뀌었다",
-      "preview": "",
-      "source": "중기이코노미",
-      "date": "2026-12-23T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1R3lhS1BRSFN1dmxmbE5tUGstOWJNeTlreVY1SXdUU3gwclRWZlBaR0M4N2xBdjVDcF9qWUF2TWU3QmU5VWxYQjZtMzZFZEZ6RndnaklMempWMUoyWWhET1dtdkdFMVkzdXc?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/24/2026 01:20:05"
-    },
-    {
       "title": "\"코스피, 연말·내년 초 반등 후 재하락, 내년 3분기 초까지 약세\"…김영익 교수 전망",
       "preview": "",
       "source": "뉴시스",
@@ -48949,6 +51917,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/24/2026 01:20:05"
+    },
+    {
+      "title": "국내 외식 프랜차이즈 '경쟁 방식·M&A 공식'이 바뀌었다",
+      "preview": "",
+      "source": "중기이코노미",
+      "date": "2026-12-23T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1R3lhS1BRSFN1dmxmbE5tUGstOWJNeTlreVY1SXdUU3gwclRWZlBaR0M4N2xBdjVDcF9qWUF2TWU3QmU5VWxYQjZtMzZFZEZ6RndnaklMempWMUoyWWhET1dtdkdFMVkzdXc?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
@@ -49653,11 +52635,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "“민생 뺑소니지!” 국민의힘, 국회의장실 항의 방문 [현장영상]",
+      "title": "[속보]대학생들, 여의도 집결 후 본집회 열어···참가자 8500명으로 늘어",
       "preview": "",
-      "source": "채널A",
+      "source": "경향신문",
       "date": "2026-12-23T13:09:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMXRnb1RTU3NZUWE1NnRvTzlsV0h2aDVqUzdvTFk0V296aTBfZkM0ODlnZUo1ZlBIUHlKX05fNVhISzRWYjBLUzdoLTRlaTUzRlg2UlF5ZEJTaTNWd3fSAWNBVV95cUxQeklhX0YtS1JUQjhoazFmVHV6czItLVpRT0xmcG1BWmVzOFVPbVJ3Y3djSXNDTTJQeXBPdThFM0tFSDNHME5xTE8tTTY2YlJMa3ZsMWozMkNKTG9hN1FCUVluelU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rc0FUdWN4OFlwNVVfaDhmMmliUENSZGpRb2l4OU9xY3Zna3BPNGhCNm5JbTNkTlBUd1ByejVrSnFoQ1NrZER5NGxNRFZCb0wtUk5UUXBTYmREQdIBX0FVX3lxTFBpT3JjTlRoMWlZbTE0eThlYkdCcjNITGsxanFBMzBTMXg4T2w4MzJVcTRqV1FwR1pVclNYVnd4V3pKQXQxTUN4Mk5oSjB1V1lCOW9PX1ZvcF9BR1Qxam1R?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -49667,11 +52649,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "[속보]대학생들, 여의도 집결 후 본집회 열어···참가자 8500명으로 늘어",
+      "title": "“민생 뺑소니지!” 국민의힘, 국회의장실 항의 방문 [현장영상]",
       "preview": "",
-      "source": "경향신문",
+      "source": "채널A",
       "date": "2026-12-23T13:09:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rc0FUdWN4OFlwNVVfaDhmMmliUENSZGpRb2l4OU9xY3Zna3BPNGhCNm5JbTNkTlBUd1ByejVrSnFoQ1NrZER5NGxNRFZCb0wtUk5UUXBTYmREQdIBX0FVX3lxTFBpT3JjTlRoMWlZbTE0eThlYkdCcjNITGsxanFBMzBTMXg4T2w4MzJVcTRqV1FwR1pVclNYVnd4V3pKQXQxTUN4Mk5oSjB1V1lCOW9PX1ZvcF9BR1Qxam1R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMXRnb1RTU3NZUWE1NnRvTzlsV0h2aDVqUzdvTFk0V296aTBfZkM0ODlnZUo1ZlBIUHlKX05fNVhISzRWYjBLUzdoLTRlaTUzRlg2UlF5ZEJTaTNWd3fSAWNBVV95cUxQeklhX0YtS1JUQjhoazFmVHV6czItLVpRT0xmcG1BWmVzOFVPbVJ3Y3djSXNDTTJQeXBPdThFM0tFSDNHME5xTE8tTTY2YlJMa3ZsMWozMkNKTG9hN1FCUVluelU?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -49807,11 +52789,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "10월까지 출생아 7년 만에 최다…역대 최고 증가율",
-      "preview": "올해 들어 10월까지 태어난 아이가 24만 3천 명을 넘어서며 7년 만에 가장 많았습니다.1년 전 같은 기간보다 14% 가까이 늘어 1981년 …",
+      "title": "새벽까지 부어라 마셔라?…\"짧고 굵게\" 사무실 송년회",
+      "preview": "송년회를 즐기는 장소와 방식도 달라지고 있습니다. 식당 대신 사무실이나 집에 모여 배달음식으로 한 끼를 나누고 작은 선물로 마음을 전하는 건데요.안희재 기자가 취재했습니다.",
       "source": "SBS",
       "date": "2026-12-23T12:55:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907329",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907324",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -49821,11 +52803,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "새벽까지 부어라 마셔라?…\"짧고 굵게\" 사무실 송년회",
-      "preview": "송년회를 즐기는 장소와 방식도 달라지고 있습니다. 식당 대신 사무실이나 집에 모여 배달음식으로 한 끼를 나누고 작은 선물로 마음을 전하는 건데요.안희재 기자가 취재했습니다.",
+      "title": "10월까지 출생아 7년 만에 최다…역대 최고 증가율",
+      "preview": "올해 들어 10월까지 태어난 아이가 24만 3천 명을 넘어서며 7년 만에 가장 많았습니다.1년 전 같은 기간보다 14% 가까이 늘어 1981년 …",
       "source": "SBS",
       "date": "2026-12-23T12:55:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907324",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907329",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -50185,20 +53167,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "2년 만에 또 거리로…대학생들 ‘신촌→국회’ 행진",
-      "preview": "",
-      "source": "KBS 뉴스",
-      "date": "2026-12-23T12:02:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ySE1qYzBfamZENzlRTkIxYjU3NE95cjJrVlduMXBhX2s5ZjRBNFlRYUFPd0M2Z3JjVk9EREZnbzNqUkx4U2dBS0hOaENuN1FGelU5MEU2ekx6RGFxYUtNdWV4NFgwZw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/24/2026 11:00:13"
-    },
-    {
       "title": "대학생 첫 총궐기…‘신촌→국회’ 행진",
       "preview": "",
       "source": "KBS 뉴스",
@@ -50211,6 +53179,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/24/2026 01:20:05"
+    },
+    {
+      "title": "2년 만에 또 거리로…대학생들 ‘신촌→국회’ 행진",
+      "preview": "",
+      "source": "KBS 뉴스",
+      "date": "2026-12-23T12:02:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ySE1qYzBfamZENzlRTkIxYjU3NE95cjJrVlduMXBhX2s5ZjRBNFlRYUFPd0M2Z3JjVk9EREZnbzNqUkx4U2dBS0hOaENuN1FGelU5MEU2ekx6RGFxYUtNdWV4NFgwZw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/24/2026 11:00:13"
     },
     {
       "title": "[뉴스특보] ’탄핵 규탄’ 총궐기대회…대학생 5천명 국회 도보행진",
@@ -50451,20 +53433,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "\"중동 미군 공격한 이란 드론에서 엔비디아 AI 칩 발견\"",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-23T11:14:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTdGFheVN2Y0Nla0MyazU3SFVsUG5jWmo0dGtQd1NxVENNeVM5UlNiZ2s1QXM0NE9USzExQkpNd1RrX2I0OTIzMmNBNHAtaXR2UEEwX29IMlQySU5H?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/24/2026 11:00:13"
-    },
-    {
       "title": "[현장연결] 대학 공동행동, 신촌 집회 마무리…국회로 행진",
       "preview": "",
       "source": "연합뉴스TV",
@@ -50477,6 +53445,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/24/2026 01:20:05"
+    },
+    {
+      "title": "\"중동 미군 공격한 이란 드론에서 엔비디아 AI 칩 발견\"",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-23T11:14:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTdGFheVN2Y0Nla0MyazU3SFVsUG5jWmo0dGtQd1NxVENNeVM5UlNiZ2s1QXM0NE9USzExQkpNd1RrX2I0OTIzMmNBNHAtaXR2UEEwX29IMlQySU5H?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/24/2026 11:00:13"
     },
     {
       "title": "[속보] ’조희대 탄핵규탄’ 대학생 5천여명 국회로 행진 시작",
@@ -52959,11 +55941,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "금감원 \"올해 결산부터 자금부정통제 의무공시 확대\"",
-      "preview": "▲ 금융감독원올해부터 내부회계관리제도 운영의무가 있는 모든 회사는 운영실태보고서에 '자금부정통제'를 의무적으로 공시해야…",
+      "title": "\"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\"",
+      "preview": "▲ 서울 강남구 압구정 현대아파트 단지 일대내년 주택가격은 전국적으로 하락 전환하겠지만 서울은 상승세가 이어질 것이라는 관측이 나왔습…",
       "source": "SBS",
       "date": "2026-12-23T04:28:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906563",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906559",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -52973,11 +55955,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/24/2026 01:20:05"
     },
     {
-      "title": "\"내년 집값 상저하고…전국 하락 전환하고 서울은 소폭 상승\"",
-      "preview": "▲ 서울 강남구 압구정 현대아파트 단지 일대내년 주택가격은 전국적으로 하락 전환하겠지만 서울은 상승세가 이어질 것이라는 관측이 나왔습…",
+      "title": "금감원 \"올해 결산부터 자금부정통제 의무공시 확대\"",
+      "preview": "▲ 금융감독원올해부터 내부회계관리제도 운영의무가 있는 모든 회사는 운영실태보고서에 '자금부정통제'를 의무적으로 공시해야…",
       "source": "SBS",
       "date": "2026-12-23T04:28:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906559",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906563",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -54247,20 +57229,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 10:50:05"
     },
     {
-      "title": "이기인, '曺 탄핵 반대' 대학생 행진에 \"오늘 국회에 주인 온다...열어달라\"",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-23T00:53:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKcmVPWTNqVkxTYXRmOU1Ic0lFak56TjdWTE1rUEY1c2JpRnZxRFlXQ2tiNEtzZDVycGI3S1k4TktmTUVPd1VxcE5qZ3RIZnNtYUxxWV91Yk5UOWc2?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/23/2026 10:50:05"
-    },
-    {
       "title": "코스피, 장 초반 2% 상승 강세… 외국인·기관 '사자'에 5200선 회복",
       "preview": "",
       "source": "대전일보",
@@ -54272,6 +57240,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/23/2026 10:50:05"
+    },
+    {
+      "title": "이기인, '曺 탄핵 반대' 대학생 행진에 \"오늘 국회에 주인 온다...열어달라\"",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-23T00:53:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKcmVPWTNqVkxTYXRmOU1Ic0lFak56TjdWTE1rUEY1c2JpRnZxRFlXQ2tiNEtzZDVycGI3S1k4TktmTUVPd1VxcE5qZ3RIZnNtYUxxWV91Yk5UOWc2?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/23/2026 10:50:05"
     },
     {
@@ -56571,6 +59553,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 10:50:05"
     },
     {
+      "title": "[오늘의 국회일정](23일·수)",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-22T22:00:02Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wWkpLUjFmRUYyNUsxVjVUUHdMXzFKSHphMkNHTG42X2dVeEd1eTJFcC1GS1J3RTBBWnpkRkFxOHF3ZEt4ckR1QlBJbWh5emhaY28tQ2pJWEt4OEnSAWBBVV95cUxNemh4b3J4b21aamlfN2hXc3pxLUN2SDFJcjhlVEo4MVFpcThoTC04QWZ6eHY5VkZiRUNVMnhKeTAwNGxTTW8xSmZRVWVDd0I3RU5uZThFckpWdGhLeGxTQVo?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/23/2026 10:50:05"
+    },
+    {
       "title": "'우리가 몰랐던 AI가 따로 있었다?'…빅테크의 복잡한 속내",
       "preview": "",
       "source": "한국경제",
@@ -56596,20 +59592,6 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
-      "collectedAt": "12/23/2026 10:50:05"
-    },
-    {
-      "title": "[오늘의 국회일정](23일·수)",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-12-22T22:00:02Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wWkpLUjFmRUYyNUsxVjVUUHdMXzFKSHphMkNHTG42X2dVeEd1eTJFcC1GS1J3RTBBWnpkRkFxOHF3ZEt4ckR1QlBJbWh5emhaY28tQ2pJWEt4OEnSAWBBVV95cUxNemh4b3J4b21aamlfN2hXc3pxLUN2SDFJcjhlVEo4MVFpcThoTC04QWZ6eHY5VkZiRUNVMnhKeTAwNGxTTW8xSmZRVWVDd0I3RU5uZThFckpWdGhLeGxTQVo?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
       "collectedAt": "12/23/2026 10:50:05"
     },
     {
@@ -57971,11 +60953,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 01:30:11"
     },
     {
-      "title": "외국인 부동산 '위법 의심' 543건…절반이 서울",
-      "preview": "국토교통부가 외국인 부동산 거래 중 위법이 의심되는 사례 543건을 적발했습니다.계약일이나 거래가격을 허위 신고한 경우가 249건으로 가장 많았…",
+      "title": "서민 저금리 대출 확대…입대주택 문턱도 낮춘다",
+      "preview": "일자리만큼이나 서민들의 어깨를 무겁게 하는 건 대출 이자와 주거비 부담일 텐데요. 정부는 내년 신용도가 낮은 서민들을 위한 저금리 대출을 확대하고 임대주택 입주 문턱도 낮추기로 했습니다.이어서 민경호 기자입니다.",
       "source": "SBS",
       "date": "2026-12-22T12:39:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905368",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905356",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -57985,11 +60967,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 01:30:11"
     },
     {
-      "title": "서민 저금리 대출 확대…입대주택 문턱도 낮춘다",
-      "preview": "일자리만큼이나 서민들의 어깨를 무겁게 하는 건 대출 이자와 주거비 부담일 텐데요. 정부는 내년 신용도가 낮은 서민들을 위한 저금리 대출을 확대하고 임대주택 입주 문턱도 낮추기로 했습니다.이어서 민경호 기자입니다.",
+      "title": "외국인 부동산 '위법 의심' 543건…절반이 서울",
+      "preview": "국토교통부가 외국인 부동산 거래 중 위법이 의심되는 사례 543건을 적발했습니다.계약일이나 거래가격을 허위 신고한 경우가 249건으로 가장 많았…",
       "source": "SBS",
       "date": "2026-12-22T12:39:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905356",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905368",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -59120,20 +62102,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 01:30:11"
     },
     {
-      "title": "김천농협, ‘K-푸드+ 수출탑’ 최우수상 수상",
-      "preview": "",
-      "source": "농민신문",
-      "date": "2026-12-22T09:12:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xODh1MjRaQzhpak9saVNTT211c3VNRXZLLTlWdWdiX09ranMycmVSWTZyRzY2bDEzb05Pd3J6N3dQdW1LTmczWGhsU2tGd2t2R1dZWHg0UVFCUQ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/23/2026 01:30:11"
-    },
-    {
       "title": "내일 신촌서 국회까지 5000명 행진…오후 2~9시 연세로 통제",
       "preview": "",
       "source": "주간경향",
@@ -59145,6 +62113,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/23/2026 01:30:11"
+    },
+    {
+      "title": "김천농협, ‘K-푸드+ 수출탑’ 최우수상 수상",
+      "preview": "",
+      "source": "농민신문",
+      "date": "2026-12-22T09:12:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xODh1MjRaQzhpak9saVNTT211c3VNRXZLLTlWdWdiX09ranMycmVSWTZyRzY2bDEzb05Pd3J6N3dQdW1LTmczWGhsU2tGd2t2R1dZWHg0UVFCUQ?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
       "collectedAt": "12/23/2026 01:30:11"
     },
     {
@@ -66011,20 +68993,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/22/2026 11:55:39"
     },
     {
-      "title": "여야 ‘32쪽’ 공식 답변 이끌어낸 대학가…시국선언에서 공동행동으로",
-      "preview": "",
-      "source": "쿠키뉴스",
-      "date": "2026-12-21T21:00:08Z",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MOEQ1QXRsQ0hURzJLUHZTbHYzeW1UaEV2bWlzcndEdFFmNUdYVTdXeUw3azhCLWJjWllhdTJxRjhVYVBBMldEZmp2dnVvSkRnazFYUzlPcmJvbnRrVzZmVnFpWQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/22/2026 11:55:39"
-    },
-    {
       "title": "“노벨상 노린 트럼프, 김정은과 ‘주한미군 철수’ 직거래 가능”",
       "preview": "",
       "source": "조선일보",
@@ -66039,11 +69007,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 01:30:11"
     },
     {
-      "title": "국회, 오늘 본회의…일몰법안 놓고서 여야 대치",
+      "title": "여야 ‘32쪽’ 공식 답변 이끌어낸 대학가…시국선언에서 공동행동으로",
       "preview": "",
-      "source": "조세일보",
-      "date": "2026-12-21T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kajM4RFJ6NjJ3eWpkZEVOMmd1N2lEdG5NcDFfTEhyNGdqZVdKSjZlYzdSeVQ3OVJFMFd6bnI1b1pQQVB2enZXZjNFdFlyU2R4U2ZibHlUa1lIcHVSd2Zj?oc=5",
+      "source": "쿠키뉴스",
+      "date": "2026-12-21T21:00:08Z",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MOEQ1QXRsQ0hURzJLUHZTbHYzeW1UaEV2bWlzcndEdFFmNUdYVTdXeUw3azhCLWJjWllhdTJxRjhVYVBBMldEZmp2dnVvSkRnazFYUzlPcmJvbnRrVzZmVnFpWQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -66065,6 +69033,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
       "collectedAt": "12/26/2026 10:53:07"
+    },
+    {
+      "title": "국회, 오늘 본회의…일몰법안 놓고서 여야 대치",
+      "preview": "",
+      "source": "조세일보",
+      "date": "2026-12-21T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kajM4RFJ6NjJ3eWpkZEVOMmd1N2lEdG5NcDFfTEhyNGdqZVdKSjZlYzdSeVQ3OVJFMFd6bnI1b1pQQVB2enZXZjNFdFlyU2R4U2ZibHlUa1lIcHVSd2Zj?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/22/2026 11:55:39"
     },
     {
       "title": "네타냐후 \"미국 없이 이란 공습 준비…아이젠코트 총리가 취소\"",
@@ -68364,20 +71346,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/22/2026 03:39:54"
     },
     {
-      "title": "국세청, 역외탈세 정조준…법인 35곳·개인 11명 조사",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-21T08:52:38Z",
-      "link": "https://www.hankyung.com/article/2026122136391",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/22/2026 03:39:54"
-    },
-    {
       "title": "배당주 변수된 '해킹·주가누르기 방지법'",
       "preview": "",
       "source": "한국경제",
@@ -68389,6 +71357,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/22/2026 03:39:54"
+    },
+    {
+      "title": "국세청, 역외탈세 정조준…법인 35곳·개인 11명 조사",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-21T08:52:38Z",
+      "link": "https://www.hankyung.com/article/2026122136391",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
       "collectedAt": "12/22/2026 03:39:54"
     },
     {
@@ -72621,6 +75603,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
+      "title": "코스피 상승 개장",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-21T00:15:02Z",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wTGxmLUtjUVpUZ05jWlFtT3E5Tl9NQzFBRndhLWxESUctV20zNUxrMzVQMW5xc0lBOWctUzk2aEpnRzhrTE9aclV3QUQzNXdEUkZhSTdjOEVkalBGaU5MTVRwU0dmQQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/21/2026 09:48:31"
+    },
+    {
       "title": "상승하는 코스피-코스닥",
       "preview": "",
       "source": "뉴시스",
@@ -72640,20 +75636,6 @@ window.NEWS_DATA = {
       "source": "뉴시스",
       "date": "2026-12-21T00:15:02Z",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZXJLd0h6elE1QWpKM3lGdC1iQlpFUGw3aXdjdFVnS0NmeHo5YndVWVZyS0ZSNENGMmRyUXNrZy1ONUN3SnRDX2FXVzEtRnk5aVVkWXZEUEg3WWMwNFdZaFRxYl9GQQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/21/2026 09:48:31"
-    },
-    {
-      "title": "코스피 상승 개장",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-12-21T00:15:02Z",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wTGxmLUtjUVpUZ05jWlFtT3E5Tl9NQzFBRndhLWxESUctV20zNUxrMzVQMW5xc0lBOWctUzk2aEpnRzhrTE9aclV3QUQzNXdEUkZhSTdjOEVkalBGaU5MTVRwU0dmQQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -73476,11 +76458,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "코스피 바닥찍고 반등할까…반등장에서 주목할 업종은 [1분 브리프]",
+      "title": "[분석] 산타랠리 마지막 관문..코스피, 이벤트 소화 후 저가 매수 기대",
       "preview": "",
-      "source": "아시아경제",
+      "source": "알파경제",
       "date": "2026-12-20T23:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42bTcyODBKcnZxdDZldnRMUDFIRlFSdmZmcFF0Wi1TRndyb2k2ZlpfNTMxbU9McFZDODl6VmRzMHJOR2JxS3hSSkRZeldtYVctd1JybGc3UjdCakVKbk1raQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEaHJUQnBJZVk2blRoN1hRS3NoYlZVdEItV3NpZTJDNEFMQUU4bDRYOGRXdWVOM2hhZFloMkFJYTFCT2dWbXU5VHVIZ0J3bVc1blN2YWdweUNPNDdpeFBCWWFyYi1qWjJKTWNoWlRB?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -73490,11 +76472,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "[분석] 산타랠리 마지막 관문..코스피, 이벤트 소화 후 저가 매수 기대",
+      "title": "코스피 바닥찍고 반등할까…반등장에서 주목할 업종은 [1분 브리프]",
       "preview": "",
-      "source": "알파경제",
+      "source": "아시아경제",
       "date": "2026-12-20T23:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEaHJUQnBJZVk2blRoN1hRS3NoYlZVdEItV3NpZTJDNEFMQUU4bDRYOGRXdWVOM2hhZFloMkFJYTFCT2dWbXU5VHVIZ0J3bVc1blN2YWdweUNPNDdpeFBCWWFyYi1qWjJKTWNoWlRB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42bTcyODBKcnZxdDZldnRMUDFIRlFSdmZmcFF0Wi1TRndyb2k2ZlpfNTMxbU9McFZDODl6VmRzMHJOR2JxS3hSSkRZeldtYVctd1JybGc3UjdCakVKbk1raQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -74162,11 +77144,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "연말 반등 모색하는 코스피…美 물가·韓 수출실적 변수[주간 증시 전망]",
+      "title": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다",
       "preview": "",
-      "source": "서울경제",
+      "source": "뉴스1",
       "date": "2026-12-20T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa3lmZXRFR3RmaE5VM01FNDZLNGN1aHZXNUh6VmgwSXUtRndhOTByczg0c1ROWjJjUzB4VkdyRGhGcklUSG1JZTVDNGJKVmduZmfSAVNBVV95cUxNUjk1UXFTTHRGaWRTUEpFa3lEZFozcjlQMXdnNkgzV3djVTkyaGZRNjAzanhJRGlIQmlZQWZnLWFNX2k5MGFackR6ZzAyYUVjT0hvTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNzZpNVBXQmpSMVpUYmlkVVEyOXdvZFZBdjNoWHpCSFNDd1V3aVhqTUVjQUtVTUM2RUVLSWhKckZVc0dEVEJzcktzdjAtZXNyWkdGcDBVbFYyWUE?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -74176,17 +77158,17 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "[2026 국회 결산(上)]병원계 숙원 법안 잇단 결실과 지역·필수의료 지원 기반 마련",
+      "title": "[데스크칼럼] 반도체에 올인한 한국경제, 괜찮나",
       "preview": "",
-      "source": "병원신문",
+      "source": "IT조선",
       "date": "2026-12-20T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCU1lkNGxBcnlHVGIxaXZ0OEY1X1BrcGVHbFl1bEFSVUVQT2RyZ3NHbUpfbXhoc3hJRXZEYmVHQWV4bVlLNjFoUy1nSE9fdVM2U3hpYjFsb2ZSbDNXb0tZeXFkdkRlOWE2RkE?oc=5",
-      "tab": "kpol",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GQklGdUFBRDRzZzBzaE5lZnFyZ0NPRmhUbEZJRTE3REdJSnB5TTdnUmg5TjBJcHFLbU40el90V1Z0ejhhSUhnb19nQWctTGNVUzZ4VmIyWjFBQzZGbnBJaFFSMnRSbDUxTXY2anVQb3TSAXRBVV95cUxNMzJzNUxSNDAtM0NKZ3czQTBYZ245M3RtaG9DaUJ6aXZPMHFvX1hyYXRPci1xNmZISG92MnEzM2Y4OUMzam10OGhLRnNSeXI0aHVETmlMaDZkeWlqT2ptMXlaYkhoaTZLSHJFelJSMENldEhBRQ?oc=5",
+      "tab": "kecon",
       "tabs": [
-        "kpol"
+        "kecon"
       ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
@@ -74218,11 +77200,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "[데스크칼럼] 반도체에 올인한 한국경제, 괜찮나",
+      "title": "연말 반등 모색하는 코스피…美 물가·韓 수출실적 변수[주간 증시 전망]",
       "preview": "",
-      "source": "IT조선",
+      "source": "서울경제",
       "date": "2026-12-20T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GQklGdUFBRDRzZzBzaE5lZnFyZ0NPRmhUbEZJRTE3REdJSnB5TTdnUmg5TjBJcHFLbU40el90V1Z0ejhhSUhnb19nQWctTGNVUzZ4VmIyWjFBQzZGbnBJaFFSMnRSbDUxTXY2anVQb3TSAXRBVV95cUxNMzJzNUxSNDAtM0NKZ3czQTBYZ245M3RtaG9DaUJ6aXZPMHFvX1hyYXRPci1xNmZISG92MnEzM2Y4OUMzam10OGhLRnNSeXI0aHVETmlMaDZkeWlqT2ptMXlaYkhoaTZLSHJFelJSMENldEhBRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa3lmZXRFR3RmaE5VM01FNDZLNGN1aHZXNUh6VmgwSXUtRndhOTByczg0c1ROWjJjUzB4VkdyRGhGcklUSG1JZTVDNGJKVmduZmfSAVNBVV95cUxNUjk1UXFTTHRGaWRTUEpFa3lEZFozcjlQMXdnNkgzV3djVTkyaGZRNjAzanhJRGlIQmlZQWZnLWFNX2k5MGFackR6ZzAyYUVjT0hvTQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -74232,17 +77214,17 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다",
+      "title": "[2026 국회 결산(上)]병원계 숙원 법안 잇단 결실과 지역·필수의료 지원 기반 마련",
       "preview": "",
-      "source": "뉴스1",
+      "source": "병원신문",
       "date": "2026-12-20T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNzZpNVBXQmpSMVpUYmlkVVEyOXdvZFZBdjNoWHpCSFNDd1V3aVhqTUVjQUtVTUM2RUVLSWhKckZVc0dEVEJzcktzdjAtZXNyWkdGcDBVbFYyWUE?oc=5",
-      "tab": "kecon",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCU1lkNGxBcnlHVGIxaXZ0OEY1X1BrcGVHbFl1bEFSVUVQT2RyZ3NHbUpfbXhoc3hJRXZEYmVHQWV4bVlLNjFoUy1nSE9fdVM2U3hpYjFsb2ZSbDNXb0tZeXFkdkRlOWE2RkE?oc=5",
+      "tab": "kpol",
       "tabs": [
-        "kecon"
+        "kpol"
       ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
@@ -74316,11 +77298,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/22/2026 03:39:54"
     },
     {
-      "title": "복기왕, 철도로 ‘한 시간 생활권’ 논의…국회서 역세권 일자리 해법 모색",
+      "title": "5000명 서강대교 건너 국회로…대학가 '曺탄핵 규탄' 슈퍼위크",
       "preview": "",
-      "source": "녹색경제신문",
+      "source": "뉴시스",
       "date": "2026-12-20T20:05:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16d25iZHpjRGVxelZScWh2ZThFVU5LdVR6S2tfS2g5M2MzeVFucnVBZE9UWklIR3pGcUVKWWlwZzluMzU3YlpKclFLSUlDYlNSVGRuQ1RJZFlJQlByQm1YSmJYSnNEWGVu?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEWmhMNEZkMGViNGNmcU51XzZLSVJlUThJbWJLeW1na0cyeWtBOGVHeFFpVzFwR0RKWkQ2OGc1Y3Q2bzZXVlExaVNCTUpESXdGaFN4d0Z6TWxfQ3Jpbjgwc9IBeEFVX3lxTFBlcHd6VFRETkZlX1ZzMWUxZmJRXzNFRjFlLTNDQjFmWkh5R0VpZTQwNXV1NGRoXzlmVnhrYzhzR2F4WGs1MUxFNnc5RlUzTWotTVlDUTk5NFFVVHFhZlVnZ2I5ZFpiOGxlUDVOT1c3akdaeTFlb1I1Mw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -74330,11 +77312,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "5000명 서강대교 건너 국회로…대학가 '曺탄핵 규탄' 슈퍼위크",
+      "title": "복기왕, 철도로 ‘한 시간 생활권’ 논의…국회서 역세권 일자리 해법 모색",
       "preview": "",
-      "source": "뉴시스",
+      "source": "녹색경제신문",
       "date": "2026-12-20T20:05:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEWmhMNEZkMGViNGNmcU51XzZLSVJlUThJbWJLeW1na0cyeWtBOGVHeFFpVzFwR0RKWkQ2OGc1Y3Q2bzZXVlExaVNCTUpESXdGaFN4d0Z6TWxfQ3Jpbjgwc9IBeEFVX3lxTFBlcHd6VFRETkZlX1ZzMWUxZmJRXzNFRjFlLTNDQjFmWkh5R0VpZTQwNXV1NGRoXzlmVnhrYzhzR2F4WGs1MUxFNnc5RlUzTWotTVlDUTk5NFFVVHFhZlVnZ2I5ZFpiOGxlUDVOT1c3akdaeTFlb1I1Mw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16d25iZHpjRGVxelZScWh2ZThFVU5LdVR6S2tfS2g5M2MzeVFucnVBZE9UWklIR3pGcUVKWWlwZzluMzU3YlpKclFLSUlDYlNSVGRuQ1RJZFlJQlByQm1YSmJYSnNEWGVu?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -74624,11 +77606,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "신탁업 혁신 입법 지연 4년… 종합 재산관리 제도 개선 시급",
+      "title": "여야 의원들, 의협 특사경 반대 농성장 방문",
       "preview": "",
-      "source": "한국보험신문",
+      "source": "헬스포커스뉴스",
       "date": "2026-12-20T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9va1ZmakZlQ0xnOUQ4d0prb04zcVM1Z3NCNzZVZEljTl9LM1pYMDJLa216SDFFR2QwRXdUU2JPNHdNYTVYbmJkaGgyckFmRFhaZmRmRzJJTmNVc2gzMWM2V2kxbTdKZkZpbVh30gFvQVVfeXFMTmg0M3h4YlUxNHBfZEVBZVlROU1hWktwRlRsWk8wY1VYbnZ2azhOM3lncndVNkI0NFZuMVhmSm8ydkJMeGtjb3lIQ0RCX1lYMGRVUFMzNUQ3YzlvQjFTWGRzNzRxUWM3ZzRaUWljTU1F?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZ1RCc2RuaUlfanBGTVlsTEJLRGFOcUE0dFhvYTA3V3Z3LTh0amxRUnpWYks1WDk5eV9ndGZ5TExhSExRRnk3QVl6Q3RjcHpPQnkyZXZadW9fNTFsaURYckdxU1l6VWIzaTZERkMybkpuUQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -74666,11 +77648,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 09:48:31"
     },
     {
-      "title": "여야 의원들, 의협 특사경 반대 농성장 방문",
+      "title": "신탁업 혁신 입법 지연 4년… 종합 재산관리 제도 개선 시급",
       "preview": "",
-      "source": "헬스포커스뉴스",
+      "source": "한국보험신문",
       "date": "2026-12-20T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZ1RCc2RuaUlfanBGTVlsTEJLRGFOcUE0dFhvYTA3V3Z3LTh0amxRUnpWYks1WDk5eV9ndGZ5TExhSExRRnk3QVl6Q3RjcHpPQnkyZXZadW9fNTFsaURYckdxU1l6VWIzaTZERkMybkpuUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9va1ZmakZlQ0xnOUQ4d0prb04zcVM1Z3NCNzZVZEljTl9LM1pYMDJLa216SDFFR2QwRXdUU2JPNHdNYTVYbmJkaGgyckFmRFhaZmRmRzJJTmNVc2gzMWM2V2kxbTdKZkZpbVh30gFvQVVfeXFMTmg0M3h4YlUxNHBfZEVBZVlROU1hWktwRlRsWk8wY1VYbnZ2azhOM3lncndVNkI0NFZuMVhmSm8ydkJMeGtjb3lIQ0RCX1lYMGRVUFMzNUQ3YzlvQjFTWGRzNzRxUWM3ZzRaUWljTU1F?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -78874,20 +81856,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/21/2026 00:04:34"
     },
     {
-      "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
-      "preview": "",
-      "source": "비즈워치",
-      "date": "2026-12-20T01:00:03Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/21/2026 00:04:34"
-    },
-    {
       "title": "“60억 자산가인데 은퇴 후 생활비가 걱정”…60대 부부의 재테크 전략",
       "preview": "",
       "source": "한국경제",
@@ -78899,6 +81867,20 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
+      "collectedAt": "12/21/2026 00:04:34"
+    },
+    {
+      "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+      "preview": "",
+      "source": "비즈워치",
+      "date": "2026-12-20T01:00:03Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/21/2026 00:04:34"
     },
     {
@@ -79434,20 +82416,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/20/2026 09:12:48"
     },
     {
-      "title": "[청년 가격표] 직구 가격 정하는 세 숫자...환율·운송비·면세 한도",
-      "preview": "",
-      "source": "청년일보",
-      "date": "2026-12-19T23:00:01Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUnNvaF9EYkk3WHNsUHBoMTlTRU9TNjFHSmp5MXJUR01aaXVkTGxwLS02ZkhpWkkwdUJSUFpsNUM0YURDZVozd0RQdlRaTS04VlJ6Tjl0a2wyNjUxN1A3ODRJMUhncW8?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/20/2026 09:12:48"
-    },
-    {
       "title": "'보험 부자'도 빠뜨리기 쉬운 3가지 보장 공백",
       "preview": "",
       "source": "한국경제",
@@ -79459,6 +82427,20 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
+      "collectedAt": "12/20/2026 09:12:48"
+    },
+    {
+      "title": "[청년 가격표] 직구 가격 정하는 세 숫자...환율·운송비·면세 한도",
+      "preview": "",
+      "source": "청년일보",
+      "date": "2026-12-19T23:00:01Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUnNvaF9EYkk3WHNsUHBoMTlTRU9TNjFHSmp5MXJUR01aaXVkTGxwLS02ZkhpWkkwdUJSUFpsNUM0YURDZVozd0RQdlRaTS04VlJ6Tjl0a2wyNjUxN1A3ODRJMUhncW8?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/20/2026 09:12:48"
     },
     {
@@ -79939,39 +82921,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/20/2026 09:12:48"
     },
     {
-      "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다",
+      "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
       "preview": "",
-      "source": "뉴스1",
+      "source": "머니투데이",
       "date": "2026-12-19T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QalV4WGVQVDlRcjJ6QUczemJkZjBQWkNLallXN0ZaaEtZZEJKMjV4R0QtcDB1b0hRbTZkY3NBY2w1NWUwNDBqaUFsZkZPTExrQzJfd3FPelV0QThPUUdR?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/20/2026 09:12:48"
-    },
-    {
-      "title": "조희대 탄핵 후폭풍에 정국 냉각…연말 민생법안 처리도 비상",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-12-19T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3ckhhcGY1Uzk1ZXZlaHplM0dLc1ZqbWhfc2I5dWhtVmFNQ01QWEcyaTgwUFEyd2Jnb3lsbFNlODN0V1AxTzZOb0xOY2NJcEZPME91MG5YY1Ixb3ZZdm91btIBeEFVX3lxTE8xeEp2czY2bUtMRjV1T3BQeVJHcldRSURzOHd0TjRWZWVkTDh2dWl3cjJoR0UtYW1BUVhUZklXSzlJaXRUN1RJOGpjYks5RENiNm9XcXJpMG1fS3pRd2JMRjNXVFFPQnRIb3N3YVBJdFpWeHhpQ1lKQg?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/20/2026 09:12:48"
-    },
-    {
-      "title": "조희대 탄핵·한준호 논란에 민생법안 ‘올스톱’ 위기",
-      "preview": "",
-      "source": "에너지경제신문",
-      "date": "2026-12-19T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdnFrX1BKR3B2SGVGb0hPTFdYeXVMMERjLVFsbWxXdFhVbGVBRUdDdEU3Z2FYZXU5dUwzVWtrZDhMMlg1MnBKbkVvUGtybVp5eXdrWmxKUXlHZDg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -80009,17 +82963,45 @@ window.NEWS_DATA = {
       "collectedAt": "12/20/2026 09:12:48"
     },
     {
-      "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
+      "title": "조희대 탄핵 후폭풍에 정국 냉각…연말 민생법안 처리도 비상",
       "preview": "",
-      "source": "머니투데이",
+      "source": "뉴시스",
       "date": "2026-12-19T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3ckhhcGY1Uzk1ZXZlaHplM0dLc1ZqbWhfc2I5dWhtVmFNQ01QWEcyaTgwUFEyd2Jnb3lsbFNlODN0V1AxTzZOb0xOY2NJcEZPME91MG5YY1Ixb3ZZdm91btIBeEFVX3lxTE8xeEp2czY2bUtMRjV1T3BQeVJHcldRSURzOHd0TjRWZWVkTDh2dWl3cjJoR0UtYW1BUVhUZklXSzlJaXRUN1RJOGpjYks5RENiNm9XcXJpMG1fS3pRd2JMRjNXVFFPQnRIb3N3YVBJdFpWeHhpQ1lKQg?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/20/2026 09:12:48"
+    },
+    {
+      "title": "조희대 탄핵·한준호 논란에 민생법안 ‘올스톱’ 위기",
+      "preview": "",
+      "source": "에너지경제신문",
+      "date": "2026-12-19T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OdnFrX1BKR3B2SGVGb0hPTFdYeXVMMERjLVFsbWxXdFhVbGVBRUdDdEU3Z2FYZXU5dUwzVWtrZDhMMlg1MnBKbkVvUGtybVp5eXdrWmxKUXlHZDg?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/20/2026 09:12:48"
+    },
+    {
+      "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-19T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QalV4WGVQVDlRcjJ6QUczemJkZjBQWkNLallXN0ZaaEtZZEJKMjV4R0QtcDB1b0hRbTZkY3NBY2w1NWUwNDBqaUFsZkZPTExrQzJfd3FPelV0QThPUUdR?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/20/2026 09:12:48"
     },
     {
@@ -81647,11 +84629,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 23:53:11"
     },
     {
-      "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+      "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
       "preview": "",
       "source": "한국경제",
       "date": "2026-12-19T07:00:02Z",
-      "link": "https://www.hankyung.com/article/202612114789i",
+      "link": "https://www.hankyung.com/article/202612114433i",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -81661,11 +84643,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 23:53:11"
     },
     {
-      "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+      "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
       "preview": "",
       "source": "한국경제",
       "date": "2026-12-19T07:00:02Z",
-      "link": "https://www.hankyung.com/article/202612114433i",
+      "link": "https://www.hankyung.com/article/202612114789i",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -81927,20 +84909,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 23:53:11"
     },
     {
-      "title": "李대통령, 골프 애호가 트럼프에 '황금빛 드라이버' 선물",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-19T05:15:05Z",
-      "link": "https://www.hankyung.com/article/202612190258i",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/19/2026 23:53:11"
-    },
-    {
       "title": "李대통령, 골프 애호가 트럼프에 '황금빛 드라이버' 선물",
       "preview": "",
       "source": "한국경제",
@@ -81953,6 +84921,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/20/2026 09:12:48"
+    },
+    {
+      "title": "李대통령, 골프 애호가 트럼프에 '황금빛 드라이버' 선물",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-19T05:15:05Z",
+      "link": "https://www.hankyung.com/article/202612190258i",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "한국경제 · 정치",
+      "feedId": "hk-poli",
+      "collectedAt": "12/19/2026 23:53:11"
     },
     {
       "title": "소병훈 의원, ‘2026 국정감사 우수의원’ 수상…국민 삶 살핀 정책 국감 인정",
@@ -83524,6 +86506,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 09:55:54"
     },
     {
+      "title": "[다음주 환율전망] 위험자산 선호 회복에 1330원대…美 추가 긴축·중동 불안 변수",
+      "preview": "",
+      "source": "굿모닝경제",
+      "date": "2026-12-18T22:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6dUMwc2Z1MVM2ZVhnRVBIWFg5VWdtUkVDN0dGd3dFdFpfdlh0WWxlZDVUeWlrelBJWXZBTy1sRzgxbEYzV2ZMMTdnLVpPLWRFVDNfTTRQcmRzdFNYckpiMDN6VmZtN3hWX1M4ZA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/19/2026 09:55:54"
+    },
+    {
       "title": "[주간증시전망] 코스피, 美물가·AI 투심에 영향권…연말 산타랠리, 가능할까",
       "preview": "",
       "source": "아주경제",
@@ -83549,20 +86545,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "12/19/2026 09:55:54"
-    },
-    {
-      "title": "[다음주 환율전망] 위험자산 선호 회복에 1330원대…美 추가 긴축·중동 불안 변수",
-      "preview": "",
-      "source": "굿모닝경제",
-      "date": "2026-12-18T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6dUMwc2Z1MVM2ZVhnRVBIWFg5VWdtUkVDN0dGd3dFdFpfdlh0WWxlZDVUeWlrelBJWXZBTy1sRzgxbEYzV2ZMMTdnLVpPLWRFVDNfTTRQcmRzdFNYckpiMDN6VmZtN3hWX1M4ZA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
       "collectedAt": "12/19/2026 09:55:54"
     },
     {
@@ -83707,20 +86689,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 09:55:54"
     },
     {
-      "title": "G20에 뽐낸 트럼프의 자랑 '트럼프 내셔널 도럴 마이애미' [박종원의 그때 여기]",
-      "preview": "",
-      "source": "파이낸셜뉴스",
-      "date": "2026-12-18T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NeU5TRVF1YVBqa3E1cnhyamVTa1RTazdWQnlNX1EwOHV2bWxBY25pYU1Vbko3T2gtRkFVNDBjQTVTb0RVbkZhZzhhRmZjMTNzc0gtOE51Z2lvQQ?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/19/2026 09:55:54"
-    },
-    {
       "title": "“물병 던지는 여야와 대비”…고대가 보여준 ‘민주화 이후 민주주의’",
       "preview": "",
       "source": "중앙일보",
@@ -83760,6 +86728,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/19/2026 09:55:54"
+    },
+    {
+      "title": "G20에 뽐낸 트럼프의 자랑 '트럼프 내셔널 도럴 마이애미' [박종원의 그때 여기]",
+      "preview": "",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-18T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NeU5TRVF1YVBqa3E1cnhyamVTa1RTazdWQnlNX1EwOHV2bWxBY25pYU1Vbko3T2gtRkFVNDBjQTVTb0RVbkZhZzhhRmZjMTNzc0gtOE51Z2lvQQ?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/19/2026 09:55:54"
     },
     {
@@ -86006,20 +88988,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 00:37:19"
     },
     {
-      "title": "국방부 \"日 독도 영유권 부당 주장, 단호 대응\"",
-      "preview": "",
-      "source": "이데일리",
-      "date": "2026-12-18T08:30:36Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YaVZNYjRCU0lOZFNtSG82YVhyb1l6Szcxdk1aZmNlQ3RGN29JTWtDTnZvRENtZEpjU21WWFRRWGUwbzZNX293OVFHcGF6U0V2WklOUG5LRmVuVnd6ODNqOHNGTzdvZUVpZWhZ?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/19/2026 00:37:19"
-    },
-    {
       "title": "[포토] 韓·페루 '조선 협력'",
       "preview": "",
       "source": "한국경제",
@@ -86031,6 +88999,20 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 정치",
       "feedId": "hk-poli",
+      "collectedAt": "12/19/2026 00:37:19"
+    },
+    {
+      "title": "국방부 \"日 독도 영유권 부당 주장, 단호 대응\"",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-18T08:30:36Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YaVZNYjRCU0lOZFNtSG82YVhyb1l6Szcxdk1aZmNlQ3RGN29JTWtDTnZvRENtZEpjU21WWFRRWGUwbzZNX293OVFHcGF6U0V2WklOUG5LRmVuVnd6ODNqOHNGTzdvZUVpZWhZ?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/19/2026 00:37:19"
     },
     {
@@ -88204,11 +91186,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 00:37:19"
     },
     {
-      "title": "대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합2보)",
+      "title": "대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합)",
       "preview": "",
-      "source": "연합뉴스",
+      "source": "매일경제 마켓",
       "date": "2026-12-18T05:55:16Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpTDZTTzdxLWphR3RZZzRoanN2eXFDX3lobklOWlc2MDAxYWd1VVV6SDZiUF91eWcwNFhFcXZXbGhqbzBVcjA0QlV5RkhMdG5Jb1dPSnE4SjZRcmfSAWBBVV95cUxNNXBoTlozNVJ3VEZ5YXZ4bG4wTFhEVi1KbzZRQ3VWV1VFNG10SVhKd09QWHIyLVlYOUV1TFFOcGw2aXRwVXFXdFVIZmI4bUkxVm5PS2hTWFVIa0NwSDlWSUU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ENWhWdDFfZTRkRDBNV0RtVlJNN1dyd2tFb0Y3V2l3UHFqdjQzX29mN3BjYzlvR3NSakNZZGJJVWxCSEdGOEh5OUJ4ai1wX2ZfZXc?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -88218,11 +91200,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/19/2026 00:37:19"
     },
     {
-      "title": "대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합)",
+      "title": "대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합2보)",
       "preview": "",
-      "source": "매일경제 마켓",
+      "source": "연합뉴스",
       "date": "2026-12-18T05:55:16Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ENWhWdDFfZTRkRDBNV0RtVlJNN1dyd2tFb0Y3V2l3UHFqdjQzX29mN3BjYzlvR3NSakNZZGJJVWxCSEdGOEh5OUJ4ai1wX2ZfZXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpTDZTTzdxLWphR3RZZzRoanN2eXFDX3lobklOWlc2MDAxYWd1VVV6SDZiUF91eWcwNFhFcXZXbGhqbzBVcjA0QlV5RkhMdG5Jb1dPSnE4SjZRcmfSAWBBVV95cUxNNXBoTlozNVJ3VEZ5YXZ4bG4wTFhEVi1KbzZRQ3VWV1VFNG10SVhKd09QWHIyLVlYOUV1TFFOcGw2aXRwVXFXdFVIZmI4bUkxVm5PS2hTWFVIa0NwSDlWSUU?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -92687,11 +95669,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 10:03:08"
     },
     {
-      "title": "필리핀 부통령 탄핵… 두테르테 가문의 몰락",
+      "title": "가혹행위로 자위대원 1명 사망 … ‘총리 후보’ 고이즈미 최대 위기",
       "preview": "",
       "source": "조선일보",
       "date": "2026-12-17T15:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEVLWHhDN1VDWVZuaE95MWEtU2RUdFB2dDFudXk5N28yZjNNTzRscHVMMXpzS21icG9pbWg2Qm9TTEhZY0lIUEFMclEzSWZVOG5kZFhuMW5VNW50MFVwU2prYzJaWG9EaEk4TVBIYTYzR2YxVjlVNEZpWEJjcEZkYW5GSm1VVVJCNHNCcXM1Yks4cmVPSHNlWmNqalU1UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFZlWGtjMDdnM3ZDcFdDdHBzNEhIQy1kbG9vU3NLSk14bV9PN0hJZ1NFbExlSmJFbk1hX3NFemZxMjdOZ1dBNDhSN0o2OHhJVFJ1TFoxUjZHZ2ZEd0U5S0RCZFFPYmFPS3oxamM3MllPQmtPeFpOLWZ0N3EtaFNVRlBoT2d2aTZNTmRUQXE2NUR0RzV6Mnh5WXZjZnRpUQ?oc=5",
       "tab": "world",
       "tabs": [
         "world"
@@ -92701,11 +95683,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 10:03:08"
     },
     {
-      "title": "가혹행위로 자위대원 1명 사망 … ‘총리 후보’ 고이즈미 최대 위기",
+      "title": "필리핀 부통령 탄핵… 두테르테 가문의 몰락",
       "preview": "",
       "source": "조선일보",
       "date": "2026-12-17T15:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFZlWGtjMDdnM3ZDcFdDdHBzNEhIQy1kbG9vU3NLSk14bV9PN0hJZ1NFbExlSmJFbk1hX3NFemZxMjdOZ1dBNDhSN0o2OHhJVFJ1TFoxUjZHZ2ZEd0U5S0RCZFFPYmFPS3oxamM3MllPQmtPeFpOLWZ0N3EtaFNVRlBoT2d2aTZNTmRUQXE2NUR0RzV6Mnh5WXZjZnRpUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEVLWHhDN1VDWVZuaE95MWEtU2RUdFB2dDFudXk5N28yZjNNTzRscHVMMXpzS21icG9pbWg2Qm9TTEhZY0lIUEFMclEzSWZVOG5kZFhuMW5VNW50MFVwU2prYzJaWG9EaEk4TVBIYTYzR2YxVjlVNEZpWEJjcEZkYW5GSm1VVVJCNHNCcXM1Yks4cmVPSHNlWmNqalU1UQ?oc=5",
       "tab": "world",
       "tabs": [
         "world"
@@ -93893,20 +96875,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
-      "title": "국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-17T11:00:04Z",
-      "link": "https://www.hankyung.com/article/202612176695H",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/18/2026 00:38:30"
-    },
-    {
       "title": "삼겹살 단짝인데 '쌀 때 살걸'…일주일 새 가격 2배 뛰었다 [프라이스&]",
       "preview": "",
       "source": "한국경제",
@@ -93918,6 +96886,20 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
+      "collectedAt": "12/18/2026 00:38:30"
+    },
+    {
+      "title": "국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-17T11:00:04Z",
+      "link": "https://www.hankyung.com/article/202612176695H",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "한국경제 · 정치",
+      "feedId": "hk-poli",
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
@@ -94846,20 +97828,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
-      "title": "[포토] 통합 대한항공 '이륙'",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-17T08:54:31Z",
-      "link": "https://www.hankyung.com/article/2026121772681",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/18/2026 00:38:30"
-    },
-    {
       "title": "서영교, 이종석 선임한 曺에 “법조 카르텔 끝판왕 아닌가”",
       "preview": "",
       "source": "시사저널",
@@ -94871,6 +97839,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/18/2026 00:38:30"
+    },
+    {
+      "title": "[포토] 통합 대한항공 '이륙'",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-17T08:54:31Z",
+      "link": "https://www.hankyung.com/article/2026121772681",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
@@ -95406,20 +98388,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
-      "title": "내년 자율주행 실증도시 추가 지정…차량 200대→3천 대로",
-      "preview": "▲ 광주에서 스스로 주행하는 자율주행차정부가 광주에서 시행 중인 자율주행 실증도시에 자율주행차 1천 대를 집중 투입하고, 4~5곳의 …",
-      "source": "SBS",
-      "date": "2026-12-17T08:32:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898365",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/18/2026 00:38:30"
-    },
-    {
       "title": "박지원 의원 , 국회 등원 첫해 민주당 ‘ 국정감사 우수의원 ’ 선정 !",
       "preview": "",
       "source": "https://www.sisakoreanews.kr/",
@@ -95431,6 +98399,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/18/2026 00:38:30"
+    },
+    {
+      "title": "내년 자율주행 실증도시 추가 지정…차량 200대→3천 대로",
+      "preview": "▲ 광주에서 스스로 주행하는 자율주행차정부가 광주에서 시행 중인 자율주행 실증도시에 자율주행차 1천 대를 집중 투입하고, 4~5곳의 …",
+      "source": "SBS",
+      "date": "2026-12-17T08:32:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898365",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
@@ -95840,6 +98822,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
+      "title": "농식품부, K-푸드+ 수출 확대 이끈 기업·농가 50곳에 수출탑 수여",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-17T08:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KanVxeUs2SHU4THRYMU1zMUNGbjVoTzZwcy1BMkZURkhBclVVYTBMdXg0VW45dHAxYm9iTjEzQnJLMlBHMjRHLTl6TGtMMGttMk5aYUJ3bFUyUQ?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/18/2026 00:38:30"
+    },
+    {
       "title": "불닭 열풍에 12억9000만 달러 수출…삼양식품, K푸드 수출탑 4년 연속 대상",
       "preview": "",
       "source": "아주경제",
@@ -95901,20 +98897,6 @@ window.NEWS_DATA = {
       "source": "뉴시스",
       "date": "2026-12-17T08:00:00Z",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FeUQzbVlvRWtuWHFtTGtXU3lzbm50TzZva3ZsSTdqblVxUEFMRnUyUTJRN3FmQjNxQXNrZUUyMERjZTZvNkxmbTZ4UnViZ25KT0tlOEthYlo1TFNqdGdJcNIBeEFVX3lxTE9vV1hsNXJlRnJtcmp6ejNSanBFa3lRT0J3d3JXOUZwRmp4a3NuMUUyOGwzUFJUejkxMjNQeXljbHk0dXY5cnBIam9heXlpUVg1cEhrTXJTTDZES2EyTG0tTGs3aTdZbjdWYUhHS0R4SVNLT3kzVEdEQw?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/18/2026 00:38:30"
-    },
-    {
-      "title": "농식품부, K-푸드+ 수출 확대 이끈 기업·농가 50곳에 수출탑 수여",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-12-17T08:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KanVxeUs2SHU4THRYMU1zMUNGbjVoTzZwcy1BMkZURkhBclVVYTBMdXg0VW45dHAxYm9iTjEzQnJLMlBHMjRHLTl6TGtMMGttMk5aYUJ3bFUyUQ?oc=5",
       "tab": "kfood",
       "tabs": [
         "kfood"
@@ -96876,20 +99858,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/23/2026 10:50:05"
     },
     {
-      "title": "전현희 의원, 민주당 국정감사 우수의원 3년 연속 수상",
-      "preview": "",
-      "source": "성광일보",
-      "date": "2026-12-17T06:51:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FX2ZEay1ORE9UX1VncW50MU1pcTJRZU5LOFRFQVVVdmNra2xFM1I4dDE0VzQ0UTRrZ18wNExGWDRmalFZM1BMR3hldUV6Z1diQXphZw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/18/2026 00:38:30"
-    },
-    {
       "title": "트럼프, ’엡스틴 파일’ 추가공개 법안에 거부권…“위헌·과거 이슈“",
       "preview": "",
       "source": "연합뉴스TV",
@@ -96901,6 +99869,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/18/2026 00:38:30"
+    },
+    {
+      "title": "전현희 의원, 민주당 국정감사 우수의원 3년 연속 수상",
+      "preview": "",
+      "source": "성광일보",
+      "date": "2026-12-17T06:51:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FX2ZEay1ORE9UX1VncW50MU1pcTJRZU5LOFRFQVVVdmNra2xFM1I4dDE0VzQ0UTRrZ18wNExGWDRmalFZM1BMR3hldUV6Z1diQXphZw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/18/2026 00:38:30"
     },
     {
@@ -99313,11 +102295,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 10:57:36"
     },
     {
-      "title": "반도체주 강세에…코스피, 3% 급등해 5192.30 출발",
+      "title": "코스피, 장 초반 1.5% 상승…반도체주 강세에 5100선 회복",
       "preview": "",
-      "source": "전자신문",
+      "source": "강원도민일보",
       "date": "2026-12-17T00:33:54Z",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11SWRURHBSWUJOYTZldFpoRmwyMjJ5Z2hOMTNyOWlLeWUxVC05b1hoTzg4NkxlemxpNlJFWll5NkZzYXpFNXlPX1dxWl92QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZmx2UzdmdHNIdm1ubk84N1hjZXZueVdiZFBHdk5xSzhzVGFZSTlCdThhLUNRR1Zqem9JZFVwT1gwNnc0SVVyWG9PYzZaT3hoYzBvVlVBcjRRSVFRYmkwNlBPWGdlekU?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -99327,11 +102309,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 10:57:36"
     },
     {
-      "title": "코스피, 장 초반 1.5% 상승…반도체주 강세에 5100선 회복",
+      "title": "반도체주 강세에…코스피, 3% 급등해 5192.30 출발",
       "preview": "",
-      "source": "강원도민일보",
+      "source": "전자신문",
       "date": "2026-12-17T00:33:54Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZmx2UzdmdHNIdm1ubk84N1hjZXZueVdiZFBHdk5xSzhzVGFZSTlCdThhLUNRR1Zqem9JZFVwT1gwNnc0SVVyWG9PYzZaT3hoYzBvVlVBcjRRSVFRYmkwNlBPWGdlekU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11SWRURHBSWUJOYTZldFpoRmwyMjJ5Z2hOMTNyOWlLeWUxVC05b1hoTzg4NkxlemxpNlJFWll5NkZzYXpFNXlPX1dxWl92QQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -99901,20 +102883,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 10:57:36"
     },
     {
-      "title": "北, 탄도미사일 쏘고도 보도 안 해…최근 세 차례 발사 모두 함구",
-      "preview": "",
-      "source": "동아일보",
-      "date": "2026-12-17T00:11:05Z",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LOTEyVjBOUEtYTk9XSElrQWRSU0dDVjZCLVRweTk4OTk5bGx6RGYtMldHT19hWnJJSFNmTFdseVdIdmJidjFxZG9RMHR0V3Z1RnpaWG9XcTZ1V2dfRzhNRTNjdnhCZl9YYlY0bDE5bmtNLV9fNTJj0gFmQVVfeXFMTnlRNHdfR3dzMmsxalNKU2p0WkttZWpZNEFvOVA1TWNialh1ZzNlRTVxSERRY1FwNzl2RE9jSGE1RjJybmo4alBNY1ZUNG14VEFWN0pGbXI1MTN4ZUhVNjNnby05eDhn?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/19/2026 00:37:19"
-    },
-    {
       "title": "부천시 등 8개 개인과 기관 ‘2026 국회 어린이안전대상’ 수상",
       "preview": "",
       "source": "안전신문",
@@ -99927,6 +102895,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/17/2026 10:57:36"
+    },
+    {
+      "title": "北, 탄도미사일 쏘고도 보도 안 해…최근 세 차례 발사 모두 함구",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-17T00:11:05Z",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LOTEyVjBOUEtYTk9XSElrQWRSU0dDVjZCLVRweTk4OTk5bGx6RGYtMldHT19hWnJJSFNmTFdseVdIdmJidjFxZG9RMHR0V3Z1RnpaWG9XcTZ1V2dfRzhNRTNjdnhCZl9YYlY0bDE5bmtNLV9fNTJj0gFmQVVfeXFMTnlRNHdfR3dzMmsxalNKU2p0WkttZWpZNEFvOVA1TWNialh1ZzNlRTVxSERRY1FwNzl2RE9jSGE1RjJybmo4alBNY1ZUNG14VEFWN0pGbXI1MTN4ZUhVNjNnby05eDhn?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/19/2026 00:37:19"
     },
     {
       "title": "코스피, 3.03% 오른 5192.30 출발…반도체 훈풍 여파",
@@ -100559,20 +103541,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 10:57:36"
     },
     {
-      "title": "[카카오모빌리티 M&A] 김범수 재판받느라…카카오 알짜 모빌리티 뺏겼다",
-      "preview": "",
-      "source": "딜사이트",
-      "date": "2026-12-16T23:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13blFhTXB2TGQ3eTl6dUkwZzdOc3FNN01OclZKdkJWZkJyc2xVYzB6VGtPUjN0dER6M0RjbTRUM0NjVmdVM0NrbXNTUGljVmc?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/17/2026 10:57:36"
-    },
-    {
       "title": "[분석] 코스피, 12월 첫 5000 하회..반도체 코어 비중 유지",
       "preview": "",
       "source": "알파경제",
@@ -100584,6 +103552,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/17/2026 10:57:36"
+    },
+    {
+      "title": "[카카오모빌리티 M&A] 김범수 재판받느라…카카오 알짜 모빌리티 뺏겼다",
+      "preview": "",
+      "source": "딜사이트",
+      "date": "2026-12-16T23:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13blFhTXB2TGQ3eTl6dUkwZzdOc3FNN01OclZKdkJWZkJyc2xVYzB6VGtPUjN0dER6M0RjbTRUM0NjVmdVM0NrbXNTUGljVmc?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/17/2026 10:57:36"
     },
     {
@@ -103418,20 +106400,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 04:18:29"
     },
     {
-      "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-16T08:52:54Z",
-      "link": "https://www.hankyung.com/article/2026121645471",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/17/2026 04:18:29"
-    },
-    {
       "title": "'대출 옥죄기'에 고삐 풀린 마이너스 통장",
       "preview": "",
       "source": "한국경제",
@@ -103444,6 +106412,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/16/2026 18:38:50"
+    },
+    {
+      "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-16T08:52:54Z",
+      "link": "https://www.hankyung.com/article/2026121645471",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
+      "collectedAt": "12/17/2026 04:18:29"
     },
     {
       "title": "역사박물관·우리은행, 근현대 금융사 연구 협력",
@@ -103670,20 +106652,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "\"실패해도 돼\" 7년 시행착오, 혁신 마중물 됐다",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-16T08:41:37Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWFdtNDh3VjlueDFfRGpXRTF0OFNDM1hwMzhqRkpYdkQzMXU5ZG5xdmlVZXM0bUxqdHAtYWpsY0FqVjNpM3Byb09MUHU3UVYwYzZqZjFZZTU5QQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/16/2026 18:38:50"
-    },
-    {
       "title": "1원짜리 동전보다 작은 뇌 칩…韓 연구진, 7년 만에 해냈다",
       "preview": "",
       "source": "한국경제",
@@ -103696,6 +106664,20 @@ window.NEWS_DATA = {
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
       "collectedAt": "12/17/2026 04:18:29"
+    },
+    {
+      "title": "\"실패해도 돼\" 7년 시행착오, 혁신 마중물 됐다",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-16T08:41:37Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWFdtNDh3VjlueDFfRGpXRTF0OFNDM1hwMzhqRkpYdkQzMXU5ZG5xdmlVZXM0bUxqdHAtYWpsY0FqVjNpM3Byb09MUHU3UVYwYzZqZjFZZTU5QQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/16/2026 18:38:50"
     },
     {
       "title": "[천자칼럼] 돌아온 저축의 시대",
@@ -104596,18 +107578,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사”",
+      "title": "코스피, 장 초반 급락 딛고 5000선 사수…외국인 9거래일 연속 ‘팔자’",
       "preview": "",
-      "source": "한겨레",
+      "source": "더나은미래",
       "date": "2026-12-16T07:57:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5",
-      "tab": "world",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GV3daZEkydzZSRzJuN0RUdDlCdjJRMG9RZXNCZG45QmplNWUxVnVjRXcxOGJRRXZDUkFDYW15RmZwejNhUy1QWlREbXpLRG5HTHc?oc=5",
+      "tab": "kecon",
       "tabs": [
-        "world"
+        "kecon"
       ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/17/2026 04:18:29"
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/16/2026 18:38:50"
     },
     {
       "title": "피 터지게 싸우던 여야, 연봉 ‘셀프 인상’…1억6540만원 된다",
@@ -104624,18 +107606,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 04:18:29"
     },
     {
-      "title": "코스피, 장 초반 급락 딛고 5000선 사수…외국인 9거래일 연속 ‘팔자’",
+      "title": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사”",
       "preview": "",
-      "source": "더나은미래",
+      "source": "한겨레",
       "date": "2026-12-16T07:57:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GV3daZEkydzZSRzJuN0RUdDlCdjJRMG9RZXNCZG45QmplNWUxVnVjRXcxOGJRRXZDUkFDYW15RmZwejNhUy1QWlREbXpLRG5HTHc?oc=5",
-      "tab": "kecon",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5",
+      "tab": "world",
       "tabs": [
-        "kecon"
+        "world"
       ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/16/2026 18:38:50"
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/17/2026 04:18:29"
     },
     {
       "title": "M&A도 쉽지 않네…국내 최다 무인카페 만월경, 회생계획안 제출 기한 연기",
@@ -105996,20 +108978,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 04:18:29"
     },
     {
-      "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자'",
-      "preview": "",
-      "source": "이투데이",
-      "date": "2026-12-16T06:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QMXNTUkVXQ085TmRyLUJHdmRZcUhscElIWWhybTY3bjJhSmN5N29vd1NIOU5PNEJFTllLVDE5YUxlcW9jZGtQZUNYLUdoa0ZWTm9tbg?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/17/2026 04:18:29"
-    },
-    {
       "title": "코스피, 美 긴축 우려에도 상승 마감…코스닥 1%대 하락",
       "preview": "",
       "source": "조세일보",
@@ -106022,6 +108990,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/16/2026 18:38:50"
+    },
+    {
+      "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자'",
+      "preview": "",
+      "source": "이투데이",
+      "date": "2026-12-16T06:41:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QMXNTUkVXQ085TmRyLUJHdmRZcUhscElIWWhybTY3bjJhSmN5N29vd1NIOU5PNEJFTllLVDE5YUxlcW9jZGtQZUNYLUdoa0ZWTm9tbg?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/17/2026 04:18:29"
     },
     {
       "title": "4800대에서 돌아선 코스피...반도체 매수에 5000대 회복 [마감시황]",
@@ -106136,20 +109118,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-12-16T06:36:43Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zTUZZWWZQZ3RmdGdwMERTX2cyRTM0cGlReVh3b0dFbjh0RE5XVndiTnk0eklha3F6ZHNLazNKQ0VyYjZ2aG5sd3V6aUJMS3FKdUpXM2xEVlZvTXNaLUhFZNIBYEFVX3lxTE9zTUZZWWZQZ3RmdGdwMERTX2cyRTM0cGlReVh3b0dFbjh0RE5XVndiTnk0eklha3F6ZHNLazNKQ0VyYjZ2aG5sd3V6aUJMS3FKdUpXM2xEVlZvTXNaLUhFZA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/16/2026 18:38:50"
-    },
-    {
       "title": "\"투자금은 넘치지만…회수 단계 접어드는 2030년 전후가 VC 시장 분수령\"",
       "preview": "",
       "source": "한국경제",
@@ -106161,6 +109129,20 @@ window.NEWS_DATA = {
       ],
       "feed": "한국경제 · 경제",
       "feedId": "hk-econ",
+      "collectedAt": "12/16/2026 18:38:50"
+    },
+    {
+      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-16T06:36:43Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zTUZZWWZQZ3RmdGdwMERTX2cyRTM0cGlReVh3b0dFbjh0RE5XVndiTnk0eklha3F6ZHNLazNKQ0VyYjZ2aG5sd3V6aUJMS3FKdUpXM2xEVlZvTXNaLUhFZNIBYEFVX3lxTE9zTUZZWWZQZ3RmdGdwMERTX2cyRTM0cGlReVh3b0dFbjh0RE5XVndiTnk0eklha3F6ZHNLazNKQ0VyYjZ2aG5sd3V6aUJMS3FKdUpXM2xEVlZvTXNaLUhFZA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
@@ -106360,25 +109342,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "해군 2함대 장병들에게 격려금 전달하는 조정식 국회의장",
+      "title": "순직 해병 부조 어루만지는 조정식 국회의장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-16T06:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82akU5emFWa0wwQXhsQ2dZMXI1OUluNGRMa2h2dnFfUlNPT3M1MUZ1dGo0VWk2OVpZWTF6ZE9MRTNncHpraW4yWTlycGRTcHFEV0pVR3plWjdCQjBB?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/16/2026 18:38:50"
-    },
-    {
-      "title": "해군 2함대사령부 방문한 조정식 국회의장",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-16T06:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41TkNjbmlYak1mRzVlRHlacGFFQnREUmhYYTNkWkpRalFZODhPMmp3LTRXd01hdzRVSV9PTF8zYUZIVlJiNlROby10Y0FnTklfZUVkZVlpdzVHVTVV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVLWt5RzY2SXIwTHJBVVpUUWJjb25zVEpjWmVrZWpwZFFBSjNDRUFjMmJOczFnWGtUcWpoQkFDX1dtYlgzZFQ4RlUzY25lV1hnRWFEVy0wQzllOGZa?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -106402,11 +109370,25 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "순직 해병 부조 어루만지는 조정식 국회의장",
+      "title": "해군 2함대 사령부 방문하는 조정식 국회의장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-16T06:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVLWt5RzY2SXIwTHJBVVpUUWJjb25zVEpjWmVrZWpwZFFBSjNDRUFjMmJOczFnWGtUcWpoQkFDX1dtYlgzZFQ4RlUzY25lV1hnRWFEVy0wQzllOGZa?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbU40bjU5Tno5emZmdW1xcjNEcjNKelFpYUJBUU1HODI5WXlZU2ZXX1h5dXdvZFZyQVJJSnoyZEFjYTJmdzYtVjI0M3pmU0M4R1B6ZmF2TkhaSG1U?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/16/2026 18:38:50"
+    },
+    {
+      "title": "해군 2함대 장병들에게 격려금 전달하는 조정식 국회의장",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-16T06:22:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82akU5emFWa0wwQXhsQ2dZMXI1OUluNGRMa2h2dnFfUlNPT3M1MUZ1dGo0VWk2OVpZWTF6ZE9MRTNncHpraW4yWTlycGRTcHFEV0pVR3plWjdCQjBB?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -106430,11 +109412,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "서울함 승선한 조정식 국회의장",
+      "title": "해군 2함대사령부 방문한 조정식 국회의장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-16T06:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CcDBUdjE5cjZoN0p1a1c1OXBGbld2dGpvamlLYkpJemRKWmlTbE1UNF9yWjJlbUoyb2lkbkRWU2l4NjYwM0VoOWRxcUQ1bHZiYVFrdE1EZHBpeXho?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41TkNjbmlYak1mRzVlRHlacGFFQnREUmhYYTNkWkpRalFZODhPMmp3LTRXd01hdzRVSV9PTF8zYUZIVlJiNlROby10Y0FnTklfZUVkZVlpdzVHVTVV?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -106444,11 +109426,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 18:38:50"
     },
     {
-      "title": "해군 2함대 사령부 방문하는 조정식 국회의장",
+      "title": "서울함 승선한 조정식 국회의장",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-16T06:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbU40bjU5Tno5emZmdW1xcjNEcjNKelFpYUJBUU1HODI5WXlZU2ZXX1h5dXdvZFZyQVJJSnoyZEFjYTJmdzYtVjI0M3pmU0M4R1B6ZmF2TkhaSG1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CcDBUdjE5cjZoN0p1a1c1OXBGbld2dGpvamlLYkpJemRKWmlTbE1UNF9yWjJlbUoyb2lkbkRWU2l4NjYwM0VoOWRxcUQ1bHZiYVFrdE1EZHBpeXho?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -107704,20 +110686,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
-      "title": "국가시험 예비시험 남은 퍼즐 '간호사'까지 맞춰지나",
-      "preview": "",
-      "source": "약사공론",
-      "date": "2026-12-16T03:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTFJpTDZ1YUJfbko5YTZrTGg3WWVWQkhDVmE3LTdIOXVmMmhhRExTM2lBajFLTWxjM09PaHJKb1ljcVZzV0VGeWwxMUp6NktoZlc4QlBNazRQM2RuN3o5dTBjWE9SVHNZdl9oNA?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/16/2026 13:08:59"
-    },
-    {
       "title": "보로노이, 기술이전 외 경영권 매각까지 사업화 전략으로",
       "preview": "",
       "source": "메디파나뉴스",
@@ -107730,6 +110698,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
       "collectedAt": "12/16/2026 18:38:50"
+    },
+    {
+      "title": "국가시험 예비시험 남은 퍼즐 '간호사'까지 맞춰지나",
+      "preview": "",
+      "source": "약사공론",
+      "date": "2026-12-16T03:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTFJpTDZ1YUJfbko5YTZrTGg3WWVWQkhDVmE3LTdIOXVmMmhhRExTM2lBajFLTWxjM09PaHJKb1ljcVZzV0VGeWwxMUp6NktoZlc4QlBNazRQM2RuN3o5dTBjWE9SVHNZdl9oNA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/16/2026 13:08:59"
     },
     {
       "title": "골목에 버려진 트럭, 열어 봤다가 ‘깜짝’…시신 15구 줄줄이, 무슨 일 [월드픽]",
@@ -108474,18 +111456,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
-      "title": "라면 수입장벽 풀고 단감 통관 지원…K-푸드 거점공관 40곳으로",
+      "title": "K-푸드 수출거점 재외공관 통해 세계시장 공략 가속",
       "preview": "",
-      "source": "뉴시스",
+      "source": "식품음료신문",
       "date": "2026-12-16T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GdFljNHV1ckoyT1lUSi15bkhFM2xzY1B2ekhBd3MydW5EM3NwcW5JbXNDS01QZWx1b1VoVmlhQ1FpM0hkS3pvSVZDYjh2V1dKU0YwY3dsUUpMOURIMk9OTtIBeEFVX3lxTE9LYnlJVEpyN2wzVGZCRFBvM0tCdDRvRFF5el93RmgxS0s2eUlmcHdIQ21vSDVjU1duS0tGN253azdxZC1HbzhPNl9TcXJtRDgxYnBEZ2daeDdMSVdNLU5DYnJJRkMxaW9DN0Vta0d5TF9lVk1lMFdMTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90eDdwTVR2WnpOTWhSSElPSjk2aWlLUzNIY1FJajIwQ1YxWUw1bkdBMGVaX3U1MlBDcUswRnRHQ0Vhdzdudzg2M0VMbTNYSWdRcDFQbUZZLWpxVjlZZWcySGRFUmM5Wk5seEtSV0lOZw?oc=5",
       "tab": "kfood",
       "tabs": [
         "kfood"
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "12/16/2026 13:08:59"
+      "collectedAt": "12/16/2026 18:38:50"
     },
     {
       "title": "K푸드 수출 돕는 재외공관 40곳으로⋯송미령 장관, 유엔 조달시장도 겨냥",
@@ -108502,18 +111484,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/17/2026 04:18:29"
     },
     {
-      "title": "K-푸드 수출거점 재외공관 통해 세계시장 공략 가속",
+      "title": "라면 수입장벽 풀고 단감 통관 지원…K-푸드 거점공관 40곳으로",
       "preview": "",
-      "source": "식품음료신문",
+      "source": "뉴시스",
       "date": "2026-12-16T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90eDdwTVR2WnpOTWhSSElPSjk2aWlLUzNIY1FJajIwQ1YxWUw1bkdBMGVaX3U1MlBDcUswRnRHQ0Vhdzdudzg2M0VMbTNYSWdRcDFQbUZZLWpxVjlZZWcySGRFUmM5Wk5seEtSV0lOZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GdFljNHV1ckoyT1lUSi15bkhFM2xzY1B2ekhBd3MydW5EM3NwcW5JbXNDS01QZWx1b1VoVmlhQ1FpM0hkS3pvSVZDYjh2V1dKU0YwY3dsUUpMOURIMk9OTtIBeEFVX3lxTE9LYnlJVEpyN2wzVGZCRFBvM0tCdDRvRFF5el93RmgxS0s2eUlmcHdIQ21vSDVjU1duS0tGN253azdxZC1HbzhPNl9TcXJtRDgxYnBEZ2daeDdMSVdNLU5DYnJJRkMxaW9DN0Vta0d5TF9lVk1lMFdMTQ?oc=5",
       "tab": "kfood",
       "tabs": [
         "kfood"
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
-      "collectedAt": "12/16/2026 18:38:50"
+      "collectedAt": "12/16/2026 13:08:59"
     },
     {
       "title": "3000만 뷰 토스트의 역설…K-푸드 세계화, ‘손기술’ 의존 구조부터 바꿔야",
@@ -109244,20 +112226,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
-      "title": "농식품부, K-푸드 美 넘어 북미 전역 공략… 2030년 미주 수출 40억 달러 목표",
-      "preview": "",
-      "source": "식품외식경제",
-      "date": "2026-12-16T01:12:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQ1FNblVRSVU2dlhlLXlfMjZVQ0NSMWtfNmZ6NE9qWlI1S1I0ajBkSmtVQnZQX0tZaER0THRvVmhfbTJ1WWplN2tOSUxRRWF2U3JEUU1teHotRnpndXBUVlZOSmYwMDh1dm5hOA?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/16/2026 13:08:59"
-    },
-    {
       "title": "정부, 내년 AI 반도체에 4천256억 원 투자…차세대 연구개발 추진",
       "preview": "▲ 류제명 과학기술정보통신부 제2차관이 지난 14일 서울 강남구 코엑스에서 열린 '피지컬 AI 테크데이'에서 개회사를 …",
       "source": "SBS",
@@ -109269,6 +112237,20 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
+      "collectedAt": "12/16/2026 13:08:59"
+    },
+    {
+      "title": "농식품부, K-푸드 美 넘어 북미 전역 공략… 2030년 미주 수출 40억 달러 목표",
+      "preview": "",
+      "source": "식품외식경제",
+      "date": "2026-12-16T01:12:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQ1FNblVRSVU2dlhlLXlfMjZVQ0NSMWtfNmZ6NE9qWlI1S1I0ajBkSmtVQnZQX0tZaER0THRvVmhfbTJ1WWplN2tOSUxRRWF2U3JEUU1teHotRnpndXBUVlZOSmYwMDh1dm5hOA?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
@@ -110463,20 +113445,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
-      "title": "[속보] 코스피, 2.53% 내린 4,883.31 개장",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-16T00:10:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZcEtUUHdBM2NaejJkNWxPeDd1d0w0al9DOUItc0NrQ3QydVNhVVJhVXFVRU1hMlV0SGF6endEdUZmNURBTzB2ZGFmWmt5N2FEbmpYWGd0LVh5UnAwY19ZUkZtN3duMG8?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/16/2026 13:08:59"
-    },
-    {
       "title": "5천피 또 붕괴⋯코스피, 2.53% 떨어진 4,883.31에 출발",
       "preview": "",
       "source": "연합뉴스TV",
@@ -110502,6 +113470,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/16/2026 13:08:59"
+    },
+    {
+      "title": "[속보] 코스피, 2.53% 내린 4,883.31 개장",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-16T00:10:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZcEtUUHdBM2NaejJkNWxPeDd1d0w0al9DOUItc0NrQ3QydVNhVVJhVXFVRU1hMlV0SGF6endEdUZmNURBTzB2ZGFmWmt5N2FEbmpYWGd0LVh5UnAwY19ZUkZtN3duMG8?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/16/2026 13:08:59"
     },
     {
@@ -115323,11 +118305,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 00:49:20"
     },
     {
-      "title": "2030년까지 미주 K푸드 수출 40억 달러로 확대…현지 유통망 집중 육성",
+      "title": "포도 수출 성공 K-푸드로 잇는다 … 2030년까지 미주 수출 40억 달러 달성 추진",
       "preview": "",
-      "source": "아주경제",
+      "source": "뉴데일리 경제",
       "date": "2026-12-15T07:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtOG1HdzhCVExWeV9WaFpEZUlwVDJGclpmMEhQNE9Nd1Q4OXpGQkRzRnFWT0k2YjU3RkdRb2p2enpyelJ4N3VnNUxpbzVCa2tNZ3hSTHR2STRGQdIBWEFVX3lxTE5wY3VmXzdYRG1SV2lENXNYbTRHOEk5QXZCMkFIM044Yy1IOHJyQldYT0R6aHNaMndwR0VvNWR5anhPV2s2b1FSTzZLZEV5cUZQYThvc0pzTkk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uN2dsdEhIY1JhSWtQOWZxSjRQZXloNHZBMXBFTElTWm9aMVpEOG9NNWl2MjdZNzYzaFd5N1AtdV9XX216Q0JHc09mUXQ5V01RbzBPQnJ5dGgyM2dFNGVLUnExdXh5cXlTS25xYm52UWRCZ0ZrYi1TZU55VdIBgAFBVV95cUxQTzNwUjNOQTRrVTRnS1hTOFBscTl6c05XQVRnTU85ZnVyLWIzTkI1WTBqSmFIQzBkU1R0RlNjbk9Kbjk4ZVB1M0Q3MGVsR2Jmejc0NFdaaFNfcGdmdVNoNXdQVXB1OXNId3VzdGE0aTBvY1gzcHhWVE8tdkM0ZzlJWg?oc=5",
       "tab": "kfood",
       "tabs": [
         "kfood"
@@ -115337,11 +118319,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 00:49:20"
     },
     {
-      "title": "포도 수출 성공 K-푸드로 잇는다 … 2030년까지 미주 수출 40억 달러 달성 추진",
+      "title": "2030년까지 미주 K푸드 수출 40억 달러로 확대…현지 유통망 집중 육성",
       "preview": "",
-      "source": "뉴데일리 경제",
+      "source": "아주경제",
       "date": "2026-12-15T07:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uN2dsdEhIY1JhSWtQOWZxSjRQZXloNHZBMXBFTElTWm9aMVpEOG9NNWl2MjdZNzYzaFd5N1AtdV9XX216Q0JHc09mUXQ5V01RbzBPQnJ5dGgyM2dFNGVLUnExdXh5cXlTS25xYm52UWRCZ0ZrYi1TZU55VdIBgAFBVV95cUxQTzNwUjNOQTRrVTRnS1hTOFBscTl6c05XQVRnTU85ZnVyLWIzTkI1WTBqSmFIQzBkU1R0RlNjbk9Kbjk4ZVB1M0Q3MGVsR2Jmejc0NFdaaFNfcGdmdVNoNXdQVXB1OXNId3VzdGE0aTBvY1gzcHhWVE8tdkM0ZzlJWg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtOG1HdzhCVExWeV9WaFpEZUlwVDJGclpmMEhQNE9Nd1Q4OXpGQkRzRnFWT0k2YjU3RkdRb2p2enpyelJ4N3VnNUxpbzVCa2tNZ3hSTHR2STRGQdIBWEFVX3lxTE5wY3VmXzdYRG1SV2lENXNYbTRHOEk5QXZCMkFIM044Yy1IOHJyQldYT0R6aHNaMndwR0VvNWR5anhPV2s2b1FSTzZLZEV5cUZQYThvc0pzTkk?oc=5",
       "tab": "kfood",
       "tabs": [
         "kfood"
@@ -117424,20 +120406,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/15/2026 15:12:45"
     },
     {
-      "title": "세탁 바구니에 5천만 원…외제차 압수하자 '완납'",
-      "preview": "국세청이 일부러 재산을 숨기고 고의로 세금을 내지 않은 고액체납자 집중 단속에 나섰습니다. 체납자 집에서는 세탁 바구니에서 현금이 쏟아졌고, 외제차를 압수당한 후에 세금을 내기도 했습니다.",
-      "source": "SBS",
-      "date": "2026-12-15T03:18:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893640",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/15/2026 15:12:45"
-    },
-    {
       "title": "문형배, 조희대 탄핵소추에 “국회·법원 관용과 자제 부족…안타깝다”",
       "preview": "",
       "source": "KBS 뉴스",
@@ -117449,6 +120417,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/15/2026 15:12:45"
+    },
+    {
+      "title": "세탁 바구니에 5천만 원…외제차 압수하자 '완납'",
+      "preview": "국세청이 일부러 재산을 숨기고 고의로 세금을 내지 않은 고액체납자 집중 단속에 나섰습니다. 체납자 집에서는 세탁 바구니에서 현금이 쏟아졌고, 외제차를 압수당한 후에 세금을 내기도 했습니다.",
+      "source": "SBS",
+      "date": "2026-12-15T03:18:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893640",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/15/2026 15:12:45"
     },
     {
@@ -119162,6 +122144,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/16/2026 00:49:20"
     },
     {
+      "title": "명단 발표하는 서영교 국회 법사위원장",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-15T00:48:27Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42Nko5eXpEQ3hsSVFfVjdWTzRUcU1XLTg4WXZZOEZoZGRyZFpCZk5HZ2ZLT3kxRnk3NjdtdFZxYS1fSElzTUU4Y3dCNXpGbDIxNDk0bU9OOGhzeE0tZnFWOFJLcTZmaXozUFJYZ1FpeC1WRGd3QmNTTNIBeEFVX3lxTE42Nko5eXpEQ3hsSVFfVjdWTzRUcU1XLTg4WXZZOEZoZGRyZFpCZk5HZ2ZLT3kxRnk3NjdtdFZxYS1fSElzTUU4Y3dCNXpGbDIxNDk0bU9OOGhzeE0tZnFWOFJLcTZmaXozUFJYZ1FpeC1WRGd3QmNTTA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/15/2026 15:12:45"
+    },
+    {
       "title": "서영교 국회 법사위원장, 조희대 대법원장 탄핵소추단 명단 발표",
       "preview": "",
       "source": "뉴시스",
@@ -119181,20 +122177,6 @@ window.NEWS_DATA = {
       "source": "뉴시스",
       "date": "2026-12-15T00:48:27Z",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCSldSVVpzWWcxQ05GZVZJNEtpWE9JVWJYVmJ0WFllMEljak1EOUl0MXlZQ1pJbVVSVGNDbzZ5aG95dWFzNHAzbWtEUkJiNmc3amx4Rk5HSlVFdVEzY1VpejBsdnBsdFlXb296eUR4My1Da283elZzd9IBeEFVX3lxTFBCSldSVVpzWWcxQ05GZVZJNEtpWE9JVWJYVmJ0WFllMEljak1EOUl0MXlZQ1pJbVVSVGNDbzZ5aG95dWFzNHAzbWtEUkJiNmc3amx4Rk5HSlVFdVEzY1VpejBsdnBsdFlXb296eUR4My1Da283elZzdw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/15/2026 15:12:45"
-    },
-    {
-      "title": "명단 발표하는 서영교 국회 법사위원장",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-12-15T00:48:27Z",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42Nko5eXpEQ3hsSVFfVjdWTzRUcU1XLTg4WXZZOEZoZGRyZFpCZk5HZ2ZLT3kxRnk3NjdtdFZxYS1fSElzTUU4Y3dCNXpGbDIxNDk0bU9OOGhzeE0tZnFWOFJLcTZmaXozUFJYZ1FpeC1WRGd3QmNTTNIBeEFVX3lxTE42Nko5eXpEQ3hsSVFfVjdWTzRUcU1XLTg4WXZZOEZoZGRyZFpCZk5HZ2ZLT3kxRnk3NjdtdFZxYS1fSElzTUU4Y3dCNXpGbDIxNDk0bU9OOGhzeE0tZnFWOFJLcTZmaXozUFJYZ1FpeC1WRGd3QmNTTA?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -120606,11 +123588,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/15/2026 15:12:45"
     },
     {
-      "title": "[JTBC M&A] 대부업자서 언론사주로…6000억도 탈락한 최윤 재도전",
+      "title": "[대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
       "preview": "",
       "source": "딜사이트",
       "date": "2026-12-14T21:14:50Z",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aUEN4N1NJS0owdllRR0RtXzVqUnFWTjBwV2M1Vk8yRUJsQ0pTQmdnOHFaaFZsZXBBdjR3ekRlMW5EajZWSFM3ek1DaVlSLUk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxOXRGNGpIMUc0N01pVm92WFVmd19nNEs0Uk1tdEtwTE1rZjhjNXZDdWJHSW00NkFMVm9YVmctOXZrdlA4RC1GOGpzQWdfUms?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -120620,11 +123602,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/15/2026 15:12:45"
     },
     {
-      "title": "[대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
+      "title": "[JTBC M&A] 대부업자서 언론사주로…6000억도 탈락한 최윤 재도전",
       "preview": "",
       "source": "딜사이트",
       "date": "2026-12-14T21:14:50Z",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxOXRGNGpIMUc0N01pVm92WFVmd19nNEs0Uk1tdEtwTE1rZjhjNXZDdWJHSW00NkFMVm9YVmctOXZrdlA4RC1GOGpzQWdfUms?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aUEN4N1NJS0owdllRR0RtXzVqUnFWTjBwV2M1Vk8yRUJsQ0pTQmdnOHFaaFZsZXBBdjR3ekRlMW5EajZWSFM3ek1DaVlSLUk?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -124318,20 +127300,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/14/2026 18:44:04"
     },
     {
-      "title": "시진핑, 유럽연합에 “다변화가 탈중국화 되어선 안돼”",
-      "preview": "",
-      "source": "한겨레",
-      "date": "2026-12-14T06:36:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXhPdVVvUUpRd3ZrQ3NXUVg1U0JOSU5BNkh5ZDVUMk5KZlZhaVdRMVd5VGlGVUNHaUsxX3RMTEJWcDdFTERzblRWVzg4OXRieHdMTWotOXlIVW9LN3U5LW5hVHFSZjBBdmU4WWtOdzVURlo0dXZwM1NWajhkWTlpczF3?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/14/2026 18:44:04"
-    },
-    {
       "title": "코스피, 1.32% 오른 5,131.24 마감…코스닥 3%대 급등",
       "preview": "",
       "source": "연합뉴스TV",
@@ -124343,6 +127311,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/14/2026 18:44:04"
+    },
+    {
+      "title": "시진핑, 유럽연합에 “다변화가 탈중국화 되어선 안돼”",
+      "preview": "",
+      "source": "한겨레",
+      "date": "2026-12-14T06:36:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXhPdVVvUUpRd3ZrQ3NXUVg1U0JOSU5BNkh5ZDVUMk5KZlZhaVdRMVd5VGlGVUNHaUsxX3RMTEJWcDdFTERzblRWVzg4OXRieHdMTWotOXlIVW9LN3U5LW5hVHFSZjBBdmU4WWtOdzVURlo0dXZwM1NWajhkWTlpczF3?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/14/2026 18:44:04"
     },
     {
@@ -124654,20 +127636,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/14/2026 18:44:04"
     },
     {
-      "title": "여야, 통일부 장관 후보자 청문회서도 조희대 탄핵으로 충돌",
-      "preview": "",
-      "source": "국제신문",
-      "date": "2026-12-14T06:04:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0d6d2tXRndUY3kxSG43bHBQUkZOWFFrZ0t6Wm9BenYwa2toeTB3UnJaYk1WRTBnWDRoYzNoanJGV1QybGhzNUtrR3ctUVNwUHA0d29UM2kwVXplUjJtNXloMVlNWG1xWlRyaWFfbDZOY3BzbEwwREt4MWMyN1JCaXdNVEZIWE1CcEp3?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/14/2026 18:44:04"
-    },
-    {
       "title": "경제6단체, 정년연장 입법 중단 촉구…\"청년 일자리 빼앗을 것\"",
       "preview": "▲ 국민의힘, 정년연장 법안 반대 공동기자회견경제계는 더불어민주당의 법정 정년연장 입법 추진에 우려를 표하며 \"청년 일자리를 …",
       "source": "SBS",
@@ -124679,6 +127647,20 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
+      "collectedAt": "12/14/2026 18:44:04"
+    },
+    {
+      "title": "여야, 통일부 장관 후보자 청문회서도 조희대 탄핵으로 충돌",
+      "preview": "",
+      "source": "국제신문",
+      "date": "2026-12-14T06:04:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0d6d2tXRndUY3kxSG43bHBQUkZOWFFrZ0t6Wm9BenYwa2toeTB3UnJaYk1WRTBnWDRoYzNoanJGV1QybGhzNUtrR3ctUVNwUHA0d29UM2kwVXplUjJtNXloMVlNWG1xWlRyaWFfbDZOY3BzbEwwREt4MWMyN1JCaXdNVEZIWE1CcEp3?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/14/2026 18:44:04"
     },
     {
@@ -125970,20 +128952,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/14/2026 18:44:04"
     },
     {
-      "title": "“서방 핵탄두 4배 위력”…푸틴, 최강 핵미사일 ‘사르마트’ 배치로 유럽에 엄포 [핫이슈]",
-      "preview": "",
-      "source": "나우뉴스",
-      "date": "2026-12-14T01:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbV80QmdvaXpEbEs4eHZOSzI1b0JzNkdaWGtENnR5VUVQcEJxSHBtcGZkWTdYMll4X0lmMzdqMzVTdXVKSk9hTFJBTG1rNmRnSXdqZi10Y3pjdVFHSkFqaURCbGRtX1R4bmc1MnJpLU0?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/15/2026 15:12:45"
-    },
-    {
       "title": "국회 문체위, 강유정 후보자 청문보고서 여당 주도 채택",
       "preview": "",
       "source": "한겨레",
@@ -125996,6 +128964,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/14/2026 18:44:04"
+    },
+    {
+      "title": "“서방 핵탄두 4배 위력”…푸틴, 최강 핵미사일 ‘사르마트’ 배치로 유럽에 엄포 [핫이슈]",
+      "preview": "",
+      "source": "나우뉴스",
+      "date": "2026-12-14T01:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbV80QmdvaXpEbEs4eHZOSzI1b0JzNkdaWGtENnR5VUVQcEJxSHBtcGZkWTdYMll4X0lmMzdqMzVTdXVKSk9hTFJBTG1rNmRnSXdqZi10Y3pjdVFHSkFqaURCbGRtX1R4bmc1MnJpLU0?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/15/2026 15:12:45"
     },
     {
       "title": "\"양치기 장관 발표 믿겠나\"…고성·삿대질 끝 '한준호 보고서' 채택",
@@ -127440,11 +130422,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/13/2026 18:19:32"
     },
     {
-      "title": "[한·미 증시 커플링] 반도체에 울고 웃은 코스피…美 반도체지수와 67% 동행",
+      "title": "[한·미 증시 커플링] 코스피 방향 67% 맞혔는데…美 증시 따라 투자하니 1000만원이 반토막",
       "preview": "",
       "source": "아주경제",
       "date": "2026-12-13T09:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qbUREWTNzUDEyQURWVkJkdWxqWENBOXg5VDdIX1dyMEpHYTlqNXU3cWhxaW1mcVZpbV9EX2pzdE1GeUg0VTcxUXI2SW1EUzRJelQzdUpKYlYxd9IBWEFVX3lxTE15RWxTakpMR3Vmejc2c1VlMHZLMjliSHViejRkaVo3aFNvS1drLTVHemk1SWJoLXZ2MHM1VEJtaXp4NTBXTmhsWnZ5UjJtQl9EeEFDbWhXUXI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbUZsc1JvMklpU0I0U1hkODZSTVNVeWpWbjM4SjBhTDVDN0pYNG1BZU9XNVFobUpUWWFXUmNVajNmN3hLcm04YjZyMU9TaVl3eGhYQXJNSkdVUdIBWEFVX3lxTFBhRFZvUXR3T2hIX2YyQkhTWWp1TU5jbnM4LW4xYUlNSGg0UjJWcm9tcFd2T1NmdzhpaXVpRDhKRlhVU2ZrU2ZjZ0RGQTBYY3dFYms3MmZIQU4?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -127468,11 +130450,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/15/2026 15:12:45"
     },
     {
-      "title": "[한·미 증시 커플링] 코스피 방향 67% 맞혔는데…美 증시 따라 투자하니 1000만원이 반토막",
+      "title": "[한·미 증시 커플링] 반도체에 울고 웃은 코스피…美 반도체지수와 67% 동행",
       "preview": "",
       "source": "아주경제",
       "date": "2026-12-13T09:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbUZsc1JvMklpU0I0U1hkODZSTVNVeWpWbjM4SjBhTDVDN0pYNG1BZU9XNVFobUpUWWFXUmNVajNmN3hLcm04YjZyMU9TaVl3eGhYQXJNSkdVUdIBWEFVX3lxTFBhRFZvUXR3T2hIX2YyQkhTWWp1TU5jbnM4LW4xYUlNSGg0UjJWcm9tcFd2T1NmdzhpaXVpRDhKRlhVU2ZrU2ZjZ0RGQTBYY3dFYms3MmZIQU4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qbUREWTNzUDEyQURWVkJkdWxqWENBOXg5VDdIX1dyMEpHYTlqNXU3cWhxaW1mcVZpbV9EX2pzdE1GeUg0VTcxUXI2SW1EUzRJelQzdUpKYlYxd9IBWEFVX3lxTE15RWxTakpMR3Vmejc2c1VlMHZLMjliSHViejRkaVo3aFNvS1drLTVHemk1SWJoLXZ2MHM1VEJtaXp4NTBXTmhsWnZ5UjJtQl9EeEFDbWhXUXI?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -129988,20 +132970,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/13/2026 18:19:32"
     },
     {
-      "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-12-13T02:17:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocld0cDdGTW1OWFlkY0E4cndyUzJfb3l5UjUzVXl5Q0pLS1gzaS1PZDJBdWhiVG1iSDRGYThBMjdGSFpZcEFyNHNIa09CbGFKQmxuUGVDV0ZRaXPSAWBBVV95cUxNdnFjOGMxXzVQSG9jaV9XYXoya0FqcnNhYzhtXzhZaDUyRUdsdWs3UXoybEFmdDc0NGJzbWh3dzU3QnhaSDhLSWs4Z2VHVUtFbXFWamR2bGlRdEkwQVVRRVE?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/13/2026 18:19:32"
-    },
-    {
       "title": "[주간증시전망] 5000선 초반까지 밀린 코스피…미중 정상회담·마이크론 실적 주목",
       "preview": "",
       "source": "브릿지경제",
@@ -130013,6 +132981,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/13/2026 18:19:32"
+    },
+    {
+      "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-13T02:17:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocld0cDdGTW1OWFlkY0E4cndyUzJfb3l5UjUzVXl5Q0pLS1gzaS1PZDJBdWhiVG1iSDRGYThBMjdGSFpZcEFyNHNIa09CbGFKQmxuUGVDV0ZRaXPSAWBBVV95cUxNdnFjOGMxXzVQSG9jaV9XYXoya0FqcnNhYzhtXzhZaDUyRUdsdWs3UXoybEFmdDc0NGJzbWh3dzU3QnhaSDhLSWs4Z2VHVUtFbXFWamR2bGlRdEkwQVVRRVE?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/13/2026 18:19:32"
     },
     {
@@ -130114,20 +133096,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/13/2026 18:19:32"
     },
     {
-      "title": "뉴욕 디저트에 한국산 샤인머스캣⋯송미령 장관, 북미 K푸드 판로 넓힌다",
-      "preview": "",
-      "source": "이투데이",
-      "date": "2026-12-13T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CamI3V3JQLVB4a05QZExjVGE3MW5HSnM0TmtOM3o2bW5zQVpxSW0xblplSGJvUThRQmxUTjVFbURpRGtrNXkyY0NONWxYa051LTBTMA?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/13/2026 18:19:32"
-    },
-    {
       "title": "송미령 장관, 미국·페루행…K-푸드 수출 확대·농업협력 강화",
       "preview": "",
       "source": "미디어펜",
@@ -130140,6 +133108,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
       "collectedAt": "12/15/2026 15:12:45"
+    },
+    {
+      "title": "뉴욕 디저트에 한국산 샤인머스캣⋯송미령 장관, 북미 K푸드 판로 넓힌다",
+      "preview": "",
+      "source": "이투데이",
+      "date": "2026-12-13T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CamI3V3JQLVB4a05QZExjVGE3MW5HSnM0TmtOM3o2bW5zQVpxSW0xblplSGJvUThRQmxUTjVFbURpRGtrNXkyY0NONWxYa051LTBTMA?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/13/2026 18:19:32"
     },
     {
       "title": "[여의도풍향계] 초유의 대법원장 탄핵안 통과...여야 득실과 셈법",
@@ -130856,20 +133838,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/13/2026 09:55:54"
     },
     {
-      "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
-      "preview": "",
-      "source": "이데일리",
-      "date": "2026-12-12T23:54:59Z",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlNGbGFqU3diRngxbjJYY2F6Z3AtODRTYkhXbE5TMTFNamtRckgzVHllVmZBeU1la3lnVmtXd3FwdzlYVHc1Y3NKemNfdHNDbkJlZDhVR000NmpEbjNYRU8wdmZ1SXU4VUNsamYxSUJaLXN1M2I5SEZ5X05oWElsMA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/13/2026 18:19:32"
-    },
-    {
       "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각",
       "preview": "",
       "source": "마켓인",
@@ -130882,6 +133850,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/13/2026 09:55:54"
+    },
+    {
+      "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
+      "preview": "",
+      "source": "이데일리",
+      "date": "2026-12-12T23:54:59Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlNGbGFqU3diRngxbjJYY2F6Z3AtODRTYkhXbE5TMTFNamtRckgzVHllVmZBeU1la3lnVmtXd3FwdzlYVHc1Y3NKemNfdHNDbkJlZDhVR000NmpEbjNYRU8wdmZ1SXU4VUNsamYxSUJaLXN1M2I5SEZ5X05oWElsMA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/13/2026 18:19:32"
     },
     {
       "title": "해명에도 사퇴 압박·반대 여론…韓 운명은",
@@ -133096,18 +136078,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/12/2026 20:33:44"
     },
     {
-      "title": "‘초광역특구법’ 농업 생산기반 위협 우려",
+      "title": "[돋보기] 유진그룹 M&A 이력…다올투자증권 인수 논란",
       "preview": "",
-      "source": "농민신문",
+      "source": "자본시장뉴스",
       "date": "2026-12-12T07:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zVkRURmI4R3Z2RzZ5c3ZzeDZnZFlUM3F1ZWN5QmlXM2h4a3VUcTRRUExnSXZscFp2czJlMGhSV0tTSDJ4MHFqVTRueHRQZVlNdllnNzkxYnFJQQ?oc=5",
-      "tab": "kpol",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZGYybDB3QVltT2h1VEhFeV9pREdOOVRrUi1FSmIxMms2eGpUWUp0WndaWEdydmNlSmx5b0xjOHhJY1h0YVBUUDRUZEktdGNOYnZNdG5VejlFUWZ6RHdYM2tjUnZXU1U?oc=5",
+      "tab": "ma",
       "tabs": [
-        "kpol"
+        "ma"
       ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/12/2026 20:33:44"
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/15/2026 15:12:45"
     },
     {
       "title": "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망",
@@ -133124,18 +136106,18 @@ window.NEWS_DATA = {
       "collectedAt": "12/12/2026 20:33:44"
     },
     {
-      "title": "[돋보기] 유진그룹 M&A 이력…다올투자증권 인수 논란",
+      "title": "‘초광역특구법’ 농업 생산기반 위협 우려",
       "preview": "",
-      "source": "자본시장뉴스",
+      "source": "농민신문",
       "date": "2026-12-12T07:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZGYybDB3QVltT2h1VEhFeV9pREdOOVRrUi1FSmIxMms2eGpUWUp0WndaWEdydmNlSmx5b0xjOHhJY1h0YVBUUDRUZEktdGNOYnZNdG5VejlFUWZ6RHdYM2tjUnZXU1U?oc=5",
-      "tab": "ma",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zVkRURmI4R3Z2RzZ5c3ZzeDZnZFlUM3F1ZWN5QmlXM2h4a3VUcTRRUExnSXZscFp2czJlMGhSV0tTSDJ4MHFqVTRueHRQZVlNdllnNzkxYnFJQQ?oc=5",
+      "tab": "kpol",
       "tabs": [
-        "ma"
+        "kpol"
       ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/15/2026 15:12:45"
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/12/2026 20:33:44"
     },
     {
       "title": "中, 미중 정상회담 앞두고 미국산 수수 구매 재개",
@@ -134748,20 +137730,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/12/2026 11:12:03"
     },
     {
-      "title": "'잘나가는 브랜드 잡아라'…K-뷰티, 입점 갈등에 M&A 재시동 [뷰티풀위크]",
-      "preview": "",
-      "source": "조세일보",
-      "date": "2026-12-11T23:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUko2YWFXbUFISW1uMlYxYW5TSkNnTUV4OHNycUxRQTIyaXpSMmQyWGlkY1VuTDhzMXEzZTFzdjBzQWdWcXROdktWeDVCblZLZXlfRFBiaGlVVk5mU1Fz?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/16/2026 18:38:50"
-    },
-    {
       "title": "[주간증시전망] 5000선 위협받는 코스피…오라클·마이크론 실적에 촉각",
       "preview": "",
       "source": "아주경제",
@@ -134774,6 +137742,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/12/2026 11:12:03"
+    },
+    {
+      "title": "'잘나가는 브랜드 잡아라'…K-뷰티, 입점 갈등에 M&A 재시동 [뷰티풀위크]",
+      "preview": "",
+      "source": "조세일보",
+      "date": "2026-12-11T23:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUko2YWFXbUFISW1uMlYxYW5TSkNnTUV4OHNycUxRQTIyaXpSMmQyWGlkY1VuTDhzMXEzZTFzdjBzQWdWcXROdktWeDVCblZLZXlfRFBiaGlVVk5mU1Fz?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/16/2026 18:38:50"
     },
     {
       "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
@@ -139064,11 +142046,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/11/2026 20:13:01"
     },
     {
-      "title": "[속보] 또 '검은 금요일'…코스피, 5.4% 급락한 5,064 마감",
-      "preview": "",
-      "source": "news.sbs.co.kr",
+      "title": "코스피 '검은 금요일'…AI 자금 조달 우려에 5.36% 급락",
+      "preview": "▲ 11일 서울 중구 하나은행 딜링룸 현황판에 코스피 등이 표시되고 있다.코스피가 AI 인프라 자금 조달에 대한 우려가 다시 부각되면…",
+      "source": "SBS 뉴스",
       "date": "2026-12-11T06:35:59Z",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRE1hMGkwTEc2UXJrV0RjTGpxaTRvbzJNX3FPclVyOVZCS0lMWDFsdER5M3lYbllTTGJiVkxCd3RDNjMyYTBPalhYREZSRFRVU1lCcFdTbE90TFAzOEFKaFdoU1hZVkN2b0dlU09LZVY3VzdPZ1FITG40UGgzdWJnYVR2ZVBXVm5m?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5XzJuaWs4MXZ0cVlCM0VNTGo0ZFRQZFQ3cFFUMWFQQV9aSW1BZUFSYnBPNVRwQlNMMmpiVXBqMEYycU5FMEFHblJjX2JOck5XbXZub3JtMXBIYWZSUHJRZ1pKYnMwbkVyV2c?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -139078,11 +142060,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/11/2026 20:13:01"
     },
     {
-      "title": "코스피 '검은 금요일'…AI 자금 조달 우려에 5.36% 급락",
-      "preview": "▲ 11일 서울 중구 하나은행 딜링룸 현황판에 코스피 등이 표시되고 있다.코스피가 AI 인프라 자금 조달에 대한 우려가 다시 부각되면…",
-      "source": "SBS 뉴스",
+      "title": "[속보] 또 '검은 금요일'…코스피, 5.4% 급락한 5,064 마감",
+      "preview": "",
+      "source": "news.sbs.co.kr",
       "date": "2026-12-11T06:35:59Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5XzJuaWs4MXZ0cVlCM0VNTGo0ZFRQZFQ3cFFUMWFQQV9aSW1BZUFSYnBPNVRwQlNMMmpiVXBqMEYycU5FMEFHblJjX2JOck5XbXZub3JtMXBIYWZSUHJRZ1pKYnMwbkVyV2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRE1hMGkwTEc2UXJrV0RjTGpxaTRvbzJNX3FPclVyOVZCS0lMWDFsdER5M3lYbllTTGJiVkxCd3RDNjMyYTBPalhYREZSRFRVU1lCcFdTbE90TFAzOEFKaFdoU1hZVkN2b0dlU09LZVY3VzdPZ1FITG40UGgzdWJnYVR2ZVBXVm5m?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -142201,20 +145183,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/11/2026 11:21:57"
     },
     {
-      "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
-      "preview": "",
-      "source": "KBS 뉴스",
-      "date": "2026-12-11T00:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/11/2026 11:21:57"
-    },
-    {
       "title": "‘르매리’, K-ESG경영혁신대상 국회 성평등가족위원장 표창",
       "preview": "",
       "source": "시사저널",
@@ -142226,6 +145194,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/11/2026 11:21:57"
+    },
+    {
+      "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
+      "preview": "",
+      "source": "KBS 뉴스",
+      "date": "2026-12-11T00:40:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/11/2026 11:21:57"
     },
     {
@@ -145828,20 +148810,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
-      "title": "민주당 결국 대법원장 탄핵…여권 결집 노린 '정치적 선택'",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-10T09:23:30Z",
-      "link": "https://www.hankyung.com/article/2026121028481",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/11/2026 11:21:57"
-    },
-    {
       "title": "민주당 결국 사법부 수장 탄핵…여권 결집 노린 '정치적 선택'",
       "preview": "",
       "source": "한국경제",
@@ -145854,6 +148822,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/10/2026 19:01:59"
+    },
+    {
+      "title": "민주당 결국 대법원장 탄핵…여권 결집 노린 '정치적 선택'",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-10T09:23:30Z",
+      "link": "https://www.hankyung.com/article/2026121028481",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "한국경제 · 정치",
+      "feedId": "hk-poli",
+      "collectedAt": "12/11/2026 11:21:57"
     },
     {
       "title": "네타냐후 실각 초읽기",
@@ -147723,6 +150705,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
+      "title": "'매파 연준'에도 반도체 훈풍…코스피 5300선 회복",
+      "preview": "",
+      "source": "뉴스토마토",
+      "date": "2026-12-10T07:10:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZkM3RHRLZEpFYnRpa0c5WVpiNi1CMjRxei1IUUVCTnpacUlWdlA0OUJKVGh2N0t3R1FpLUNHay14VEZrNEVYclFmeDBQV2dZWUhKRDlpSFFKck9SQXp0SA?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/10/2026 19:01:59"
+    },
+    {
       "title": "[머니버스] 매파 연준의 숨은 반전? \"미국 내년 금리, 점도표 다를 가능성\" / 비트코인 5만 달러 복귀…\"양자암호 뚫을 방법은 아직\"",
       "preview": "'SBS <뉴스브리핑>' ■ <뉴스브리핑> ■ 진행 : 박진호 논설위원■ 신중호 LS증권 리서치센…",
       "source": "SBS",
@@ -147749,20 +150745,6 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
       "collectedAt": "12/11/2026 11:21:57"
-    },
-    {
-      "title": "'매파 연준'에도 반도체 훈풍…코스피 5300선 회복",
-      "preview": "",
-      "source": "뉴스토마토",
-      "date": "2026-12-10T07:10:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZkM3RHRLZEpFYnRpa0c5WVpiNi1CMjRxei1IUUVCTnpacUlWdlA0OUJKVGh2N0t3R1FpLUNHay14VEZrNEVYclFmeDBQV2dZWUhKRDlpSFFKck9SQXp0SA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/10/2026 19:01:59"
     },
     {
       "title": "日, 기준금리 1.5%로 올린다…31년 만에 최고",
@@ -148396,20 +151378,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
-      "title": "최악의 팀킬?…“러 Su-30SM 전투기, 크림반도서 아군 오인 사격 격추” [핫이슈]",
-      "preview": "",
-      "source": "나우뉴스",
-      "date": "2026-12-10T06:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqQVBvQ29BSWFvdDBKakg1ejVTUlRUZE1yb1c3WmFScjBoV3QtTnlQMEJmMFJ3Sm5JdHhmUjYwNV8zOVFlM0JqSDdYZEo3RG9xVEpsX1d5bWZWWTYwUjE4LXJDT2tPZEZtcVFheFRmNFY?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/11/2026 20:13:01"
-    },
-    {
       "title": "코웨이 고객 7만 8천 명 정보 유출…\"경로 즉각 차단·피해 예방\"",
       "preview": "▲ 서울 서소문로 코웨이 본사코웨이는 외부 공격자가 자사 모바일 주문 시스템의 인증 취약점을 악용해 고객 약 7만 8천 명의 개인정보…",
       "source": "SBS",
@@ -148422,6 +151390,20 @@ window.NEWS_DATA = {
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
       "collectedAt": "12/10/2026 19:01:59"
+    },
+    {
+      "title": "최악의 팀킬?…“러 Su-30SM 전투기, 크림반도서 아군 오인 사격 격추” [핫이슈]",
+      "preview": "",
+      "source": "나우뉴스",
+      "date": "2026-12-10T06:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqQVBvQ29BSWFvdDBKakg1ejVTUlRUZE1yb1c3WmFScjBoV3QtTnlQMEJmMFJ3Sm5JdHhmUjYwNV8zOVFlM0JqSDdYZEo3RG9xVEpsX1d5bWZWWTYwUjE4LXJDT2tPZEZtcVFheFRmNFY?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/11/2026 20:13:01"
     },
     {
       "title": "[속보] 李대통령, G20서 성장·규제완화 메시지…트럼프 주최 만찬 참석",
@@ -150566,11 +153548,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
-      "title": "산업은행 해킹 공격 국내외 17개국 IP 동원…당국 합동조사 종료",
-      "preview": "▲ 한국산업은행한국산업은행이 지난 3일 당한 해킹 공격에 국내외 17개국의 인터넷 프로토콜, IP가 사용된 것으로 파악됐습니다.국회 …",
+      "title": "중국 올해 자동차 수출 첫 1천만 대 돌파…지난해보다 49% 급증",
+      "preview": "▲ 지난 6월 28일 부산 해운대구 벡스코에서 열린 2026 부산국제모빌리티쇼에서 관람객들이 전시된 BYD차들을 살펴보고 있다.중국의…",
       "source": "SBS",
       "date": "2026-12-10T00:06:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886115",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886114",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -150580,11 +153562,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
-      "title": "중국 올해 자동차 수출 첫 1천만 대 돌파…지난해보다 49% 급증",
-      "preview": "▲ 지난 6월 28일 부산 해운대구 벡스코에서 열린 2026 부산국제모빌리티쇼에서 관람객들이 전시된 BYD차들을 살펴보고 있다.중국의…",
+      "title": "산업은행 해킹 공격 국내외 17개국 IP 동원…당국 합동조사 종료",
+      "preview": "▲ 한국산업은행한국산업은행이 지난 3일 당한 해킹 공격에 국내외 17개국의 인터넷 프로토콜, IP가 사용된 것으로 파악됐습니다.국회 …",
       "source": "SBS",
       "date": "2026-12-10T00:06:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886114",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886115",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -151112,20 +154094,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 19:01:59"
     },
     {
-      "title": "삼전, 미국 '모덱서스' 인수…'19조' 창사 이후 최대 규모",
-      "preview": "삼성전자가 미국의 데이터센터 냉각 전문 기업을 19조 원에 사기로 했습니다. 창사 이후 가장 큰 규모의 인수입니다.AI 산업에 필수적이라고는 하…",
-      "source": "SBS",
-      "date": "2026-12-09T23:05:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885959",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/10/2026 08:54:44"
-    },
-    {
       "title": "범여권, 이르면 오늘 대법원장 탄핵안 표결...국힘, 밤샘 농성",
       "preview": "",
       "source": "YTN",
@@ -151137,6 +154105,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/10/2026 08:54:44"
+    },
+    {
+      "title": "삼전, 미국 '모덱서스' 인수…'19조' 창사 이후 최대 규모",
+      "preview": "삼성전자가 미국의 데이터센터 냉각 전문 기업을 19조 원에 사기로 했습니다. 창사 이후 가장 큰 규모의 인수입니다.AI 산업에 필수적이라고는 하…",
+      "source": "SBS",
+      "date": "2026-12-09T23:05:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885959",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
@@ -152106,34 +155088,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "'李 2기 내각' 인사청문회 '슈퍼위크'…여야, 한준호 두고 격돌",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-12-09T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIcHFyOVVWaHBxQS1SalRjdUFOSU9rQUxGOVRVMU9hcHIwSmVaQ0E5X1lWNWcwbTdpeThkOHFiS2s5em9UY2JTOTBKd25kRjFHdXlZLVBzNmFFQQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/10/2026 08:54:44"
-    },
-    {
-      "title": "반도체로 채운 삼성 215조 곳간…DX가 M&A로 쓴다",
-      "preview": "",
-      "source": "IT조선",
-      "date": "2026-12-09T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWU1PVi14bXRmaFpiN0hRRUhsY0hGcENucXYzQko5RkFnU0lpNURwMW5uYktFTDJka2V6Q1NLNmRHX19OUUdzeVhZTm5vcGcwNXhwNVIyYVgwemw3elZqX0FfdFg2c0YtN250cFFXNDE1eHBT0gF0QVVfeXFMTUJZTU9WLXhtdGZoWmI3SFFFSGxjSEZwQ25xdjNCSjlGQWdTSWk1RHAxbm5iS0VMMmRrZXpDU0s2ZEdfX05RR3N5WFlObm9wZzA1eHA1UjJhWDB6bDd6VmpfQV90WDZzRi03bnRwUVc0MTV4cFM?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/10/2026 08:54:44"
-    },
-    {
       "title": "다올·유진 M&A 불똥 튄 수협은행…상상인증권 대주주 지분인수 '눈치'",
       "preview": "",
       "source": "뉴스1",
@@ -152167,6 +155121,34 @@ window.NEWS_DATA = {
       "source": "딜사이트",
       "date": "2026-12-09T21:00:00Z",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0TXROajhZQUZPaWFkNlo5MC1GZ2wtdVpWbWFpRk1Wbm5sQ253SHJpcnI5bFlyTjNRYlJJT2s2eGlpT2RlcGZ1dlBCUW91WWs?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/10/2026 08:54:44"
+    },
+    {
+      "title": "'李 2기 내각' 인사청문회 '슈퍼위크'…여야, 한준호 두고 격돌",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-09T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIcHFyOVVWaHBxQS1SalRjdUFOSU9rQUxGOVRVMU9hcHIwSmVaQ0E5X1lWNWcwbTdpeThkOHFiS2s5em9UY2JTOTBKd25kRjFHdXlZLVBzNmFFQQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/10/2026 08:54:44"
+    },
+    {
+      "title": "반도체로 채운 삼성 215조 곳간…DX가 M&A로 쓴다",
+      "preview": "",
+      "source": "IT조선",
+      "date": "2026-12-09T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWU1PVi14bXRmaFpiN0hRRUhsY0hGcENucXYzQko5RkFnU0lpNURwMW5uYktFTDJka2V6Q1NLNmRHX19OUUdzeVhZTm5vcGcwNXhwNVIyYVgwemw3elZqX0FfdFg2c0YtN250cFFXNDE1eHBT0gF0QVVfeXFMTUJZTU9WLXhtdGZoWmI3SFFFSGxjSEZwQ25xdjNCSjlGQWdTSWk1RHAxbm5iS0VMMmRrZXpDU0s2ZEdfX05RR3N5WFlObm9wZzA1eHA1UjJhWDB6bDd6VmpfQV90WDZzRi03bnRwUVc0MTV4cFM?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -152330,31 +155312,31 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "[오늘의 국회일정] (10일, 목)",
+      "title": "9세 아들 밧줄에 묶고 달린 아빠…마라톤 ‘엽기장면’ 또 터졌다",
       "preview": "",
-      "source": "뉴스1",
+      "source": "중앙일보",
       "date": "2026-12-09T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZTR1RE5vYlFieEU3VTRwWTU5bTFqR3N6UFpBWWFyVXJaOGtpLVZfZk1VSkp1ZFNZR01ueEFHOGNlbEg3TGx5bkZBV204b3FJdEhhTWVzLVNGUQ?oc=5",
-      "tab": "kpol",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWlJIOWphVUNCdXdVd1U5NXBleVVwYXVlOWdVWkhsa1cyRDhDZzItUmsyZUFxRTNWMnhiQXZuc29meTJuVnlXTEFKUXBTV1JPYmp5X2dR?oc=5",
+      "tab": "world",
       "tabs": [
-        "kpol"
+        "world"
       ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/10/2026 08:54:44"
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/11/2026 20:13:01"
     },
     {
-      "title": "방한객 2000만 시대…K-푸드 격전지 된 공항",
+      "title": "[단독] 美 항모·전략 폭격기·핵잠… 올해 한반도 한번도 안 와",
       "preview": "",
-      "source": "뉴시스",
+      "source": "조선일보",
       "date": "2026-12-09T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSmJILVJTM0VzVnVIYjI4VFFXXzlQdzEtNDVRVkJTam1weWplTlNyakYwWEZZRDlYTVdUR0tlSnFmZDFnR1BKT3hjMk5ocGg4ckdmSUJpSnZrbk9lMGN4N9IBeEFVX3lxTE43TVJKelV5a3E5RXAxZk9aQkNGazVLZ25EODdIQTMzWElTalcyQkVSaEJ2eUZXdFJocHQyeElSQlMwbEMtNFhFVmtVNFU5bnpjN0lSREc2Qy1sS3VtQzNZUUI4MnEtQUZFbXJ4RFBjQi1MWm8zSk9kNQ?oc=5",
-      "tab": "kfood",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0JJbC1OUVF3NHI5bm01UmV0Nk9EQlRYeUdQMWJDczY1MzJ4QVlSam9XbUw3OUNKMWR5X2Uya2tMbld2M3doS3NsTGVZMjlYcUdENmdnWmVuYnZCUEQyWWh2T1hPVU8xQUlCQlNoNXBUd3BSd0NDOXM3ZjZLRFpudFRWeTVobUZiWFUxai1nWkVhUQ?oc=5",
+      "tab": "world",
       "tabs": [
-        "kfood"
+        "world"
       ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
@@ -152400,31 +155382,31 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "9세 아들 밧줄에 묶고 달린 아빠…마라톤 ‘엽기장면’ 또 터졌다",
+      "title": "방한객 2000만 시대…K-푸드 격전지 된 공항",
       "preview": "",
-      "source": "중앙일보",
+      "source": "뉴시스",
       "date": "2026-12-09T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWlJIOWphVUNCdXdVd1U5NXBleVVwYXVlOWdVWkhsa1cyRDhDZzItUmsyZUFxRTNWMnhiQXZuc29meTJuVnlXTEFKUXBTV1JPYmp5X2dR?oc=5",
-      "tab": "world",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSmJILVJTM0VzVnVIYjI4VFFXXzlQdzEtNDVRVkJTam1weWplTlNyakYwWEZZRDlYTVdUR0tlSnFmZDFnR1BKT3hjMk5ocGg4ckdmSUJpSnZrbk9lMGN4N9IBeEFVX3lxTE43TVJKelV5a3E5RXAxZk9aQkNGazVLZ25EODdIQTMzWElTalcyQkVSaEJ2eUZXdFJocHQyeElSQlMwbEMtNFhFVmtVNFU5bnpjN0lSREc2Qy1sS3VtQzNZUUI4MnEtQUZFbXJ4RFBjQi1MWm8zSk9kNQ?oc=5",
+      "tab": "kfood",
       "tabs": [
-        "world"
+        "kfood"
       ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/11/2026 20:13:01"
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "[단독] 美 항모·전략 폭격기·핵잠… 올해 한반도 한번도 안 와",
+      "title": "[오늘의 국회일정] (10일, 목)",
       "preview": "",
-      "source": "조선일보",
+      "source": "뉴스1",
       "date": "2026-12-09T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0JJbC1OUVF3NHI5bm01UmV0Nk9EQlRYeUdQMWJDczY1MzJ4QVlSam9XbUw3OUNKMWR5X2Uya2tMbld2M3doS3NsTGVZMjlYcUdENmdnWmVuYnZCUEQyWWh2T1hPVU8xQUlCQlNoNXBUd3BSd0NDOXM3ZjZLRFpudFRWeTVobUZiWFUxai1nWkVhUQ?oc=5",
-      "tab": "world",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZTR1RE5vYlFieEU3VTRwWTU5bTFqR3N6UFpBWWFyVXJaOGtpLVZfZk1VSkp1ZFNZR01ueEFHOGNlbEg3TGx5bkZBV204b3FJdEhhTWVzLVNGUQ?oc=5",
+      "tab": "kpol",
       "tabs": [
-        "world"
+        "kpol"
       ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
@@ -156406,20 +159388,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 15:14:31"
     },
     {
-      "title": "올리브영, 무신사 '입점 방해' 주장에 \"자의적 해석…여론몰이 유감\"",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-09T04:47:25Z",
-      "link": "https://www.hankyung.com/article/202612099136g",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/09/2026 15:14:31"
-    },
-    {
       "title": "120만 건설기술인 공제사업 운영 \"국회 첫 문턱 넘었다\"",
       "preview": "",
       "source": "건설이코노미뉴스",
@@ -156431,6 +159399,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/09/2026 15:14:31"
+    },
+    {
+      "title": "올리브영, 무신사 '입점 방해' 주장에 \"자의적 해석…여론몰이 유감\"",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-09T04:47:25Z",
+      "link": "https://www.hankyung.com/article/202612099136g",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
       "collectedAt": "12/09/2026 15:14:31"
     },
     {
@@ -157990,20 +160972,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 15:14:31"
     },
     {
-      "title": "이형일 \"유가연동보조금 석 달 연장…3대 민생프로젝트에 역점\"",
-      "preview": "▲ 이형일 부총리 겸 재정경제부 장관이 9일 서울 종로구 정부서울청사에서 열린 대외경제장관회의 및 비상경제장관회의에서 발언하고 있다.…",
-      "source": "SBS",
-      "date": "2026-12-09T01:47:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884482",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/09/2026 15:14:31"
-    },
-    {
       "title": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
       "preview": "",
       "source": "네이버페이 머니스토리",
@@ -158015,6 +160983,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/09/2026 15:14:31"
+    },
+    {
+      "title": "이형일 \"유가연동보조금 석 달 연장…3대 민생프로젝트에 역점\"",
+      "preview": "▲ 이형일 부총리 겸 재정경제부 장관이 9일 서울 종로구 정부서울청사에서 열린 대외경제장관회의 및 비상경제장관회의에서 발언하고 있다.…",
+      "source": "SBS",
+      "date": "2026-12-09T01:47:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884482",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/09/2026 15:14:31"
     },
     {
@@ -160805,45 +163787,17 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
-      "title": "대전환위, 다올·유진 M&A 소액주주 지분까지 '100% 인수' 제안 가닥",
+      "title": "대미투자 10조원 더 보내도 환율 영향 제한적…\"외환보유액서 충당\"",
       "preview": "",
       "source": "뉴스1",
       "date": "2026-12-08T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fYllVbS1ZOXAzMGFhNXVraXJUamtyQTVMbGpaZkNWYkNKbTlPU0VHTzZIWHBzOUZIX0tsb3JBeU8xaWZYR1JHY2w5bnRLbWxPSTFqLXpnQ245a2NtTFQw?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/09/2026 15:14:31"
-    },
-    {
-      "title": "오락가락 코스피…굵직한 이벤트 앞두고 관망심리 강화",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-12-08T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44SG5kZ1JrbFFtb0pieWZoek41ZXpqSDJiamxST0dTOHFsUXFDNjkxc2dUMVRjVHhzenE2MkFIdWo2N25wdS1vTk5CUUVGSVF3cVFWZ296ZVM0aXNQQ214M9IBeEFVX3lxTFB4bHFRb1M1cnU3TGQydVFNM2E0eUNzNEVxeTM4Ym9jcHBVaTM1dzRZRzZxZm14MWxzTWNUbnRBYnN3YkNWSG5kd3BmSS1tdGpkZWp2bmo0UXZKT1NRZ0NsdEFzUXY0d05ucmFMS1dtV2RPSnY5dEdWVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMF9rcEV3dVJwYW93cDFrVmNMUFI4TWphcmxacmVaWnNyYVpjU0NqbTBYUFpwdWJTUU5HQzBueWdvTU05RmtnY25ZYmJvNGdwaF8tdA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
-      "title": "국회 따로, 자대위 따로…'정책 엇박자'에 갈 길 잃은 자본시장 [자본시장 정책 엇박자]",
-      "preview": "",
-      "source": "이투데이",
-      "date": "2026-12-08T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Xc0kwWE9FM3VMR0FYSUptY2tpZERZaFctRHNtUjd4dmhDYVJPa3FVQ2JweldXc0J6UERsUHQ0ak5Zam91bm5GaW8zYmM1LVprUXhUeQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
@@ -160861,11 +163815,25 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "대미투자 10조원 더 보내도 환율 영향 제한적…\"외환보유액서 충당\"",
+      "title": "국회 따로, 자대위 따로…'정책 엇박자'에 갈 길 잃은 자본시장 [자본시장 정책 엇박자]",
       "preview": "",
-      "source": "뉴스1",
+      "source": "이투데이",
       "date": "2026-12-08T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMF9rcEV3dVJwYW93cDFrVmNMUFI4TWphcmxacmVaWnNyYVpjU0NqbTBYUFpwdWJTUU5HQzBueWdvTU05RmtnY25ZYmJvNGdwaF8tdA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Xc0kwWE9FM3VMR0FYSUptY2tpZERZaFctRHNtUjd4dmhDYVJPa3FVQ2JweldXc0J6UERsUHQ0ak5Zam91bm5GaW8zYmM1LVprUXhUeQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
+      "title": "오락가락 코스피…굵직한 이벤트 앞두고 관망심리 강화",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-08T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44SG5kZ1JrbFFtb0pieWZoek41ZXpqSDJiamxST0dTOHFsUXFDNjkxc2dUMVRjVHhzenE2MkFIdWo2N25wdS1vTk5CUUVGSVF3cVFWZ296ZVM0aXNQQ214M9IBeEFVX3lxTFB4bHFRb1M1cnU3TGQydVFNM2E0eUNzNEVxeTM4Ym9jcHBVaTM1dzRZRzZxZm14MWxzTWNUbnRBYnN3YkNWSG5kd3BmSS1tdGpkZWp2bmo0UXZKT1NRZ0NsdEFzUXY0d05ucmFMS1dtV2RPSnY5dEdWVQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -160873,6 +163841,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
+      "title": "대전환위, 다올·유진 M&A 소액주주 지분까지 '100% 인수' 제안 가닥",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-08T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fYllVbS1ZOXAzMGFhNXVraXJUamtyQTVMbGpaZkNWYkNKbTlPU0VHTzZIWHBzOUZIX0tsb3JBeU8xaWZYR1JHY2w5bnRLbWxPSTFqLXpnQ245a2NtTFQw?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/09/2026 15:14:31"
     },
     {
       "title": "심의위 설치 부대의견 담긴 특별사법경찰법 '본회의'만 남았다",
@@ -160987,6 +163969,48 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
+      "title": "[오늘의 정치일정] 12월 9일 (수)",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-08T20:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SUDdFZWU3R0QtVHAyOEVUQmFwU0F1dXFYQmtpamZMclhRS09JSmg5a2FsUW9hQms2R3VLRkhCMmVDczVvUVdMeFdmMVU2OWlaODNocThoVzlCcFBP?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
+      "title": "[오늘의 국회일정] (9일, 수)",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-08T20:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZ2dxTUZFc2dxOUVYajBONk94Z3l0ZjExOGVod1l5RDVBLWwzcGlIYmZCQVh6cTgzLVMwbGZGMUo3SXBhZzA0YkNLeG1tSU1Val9qNzNoMlpfdw?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
+      "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12월 9일",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-08T20:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ORUJZR0JhZDdhSWxZOWFycDFIYzdnUnZoRWVoSzZTU1ZfLWV4b1RydVZNdGJWUnUxa0pWakVfM1d4YnVqT2o2ZV9LQ2pKNl9ieXcwMGsybFJ4VlYy?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
       "title": "한준호 청문회 연기 요구한 野…여야 합의로 증인·참고인 '0명'",
       "preview": "",
       "source": "뉴스1",
@@ -161020,48 +164044,6 @@ window.NEWS_DATA = {
       "source": "연합뉴스",
       "date": "2026-12-08T20:00:00Z",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRGxaWkJQWXdpWThERXROeWVhOHVETlJJcDBEQjhHMEl1QkJnSDJndGtvaEF5NWQ0Wlp0dDQ5ZWxYVlVxdVJZUzBmYk5UWk1MeDRfcklpLUgxaUXSAWBBVV95cUxNWEVIb1FnOUZxOHV2R0VIZ0tXWmNPYWtLa3hENGVYVDdWTDJUaUVVeUh3Y2oyRTlWRGs4RlpWdGFabEZvSlNkeHEzd0xpOEI0bldjX0pDZWh1Y0JLb2ZvYlA?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
-      "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12월 9일",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-08T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ORUJZR0JhZDdhSWxZOWFycDFIYzdnUnZoRWVoSzZTU1ZfLWV4b1RydVZNdGJWUnUxa0pWakVfM1d4YnVqT2o2ZV9LQ2pKNl9ieXcwMGsybFJ4VlYy?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
-      "title": "[오늘의 국회일정] (9일, 수)",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-12-08T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZ2dxTUZFc2dxOUVYajBONk94Z3l0ZjExOGVod1l5RDVBLWwzcGlIYmZCQVh6cTgzLVMwbGZGMUo3SXBhZzA0YkNLeG1tSU1Val9qNzNoMlpfdw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
-      "title": "[오늘의 정치일정] 12월 9일 (수)",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-08T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SUDdFZWU3R0QtVHAyOEVUQmFwU0F1dXFYQmtpamZMclhRS09JSmg5a2FsUW9hQms2R3VLRkhCMmVDczVvUVdMeFdmMVU2OWlaODNocThoVzlCcFBP?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -161547,11 +164529,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
-      "title": "소나무재선충병 피해 반복 지역 ‘방제벨트’ 도입 제안",
+      "title": "경기 회복에도 청년 이탈…‘소멸 대응 특별법’ 추진",
       "preview": "",
       "source": "경상일보",
       "date": "2026-12-08T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWldKYTlOR2EyanRYc1FTOFJ1QmdxOVowbzlRejcwOWJCNHZualdxSTdvbldLZktrUnN4QmM4QmVMNEZ5U25vRDVVZldvWnhGa2p2akU0XzFRUkhOa2wxUmprLVdYWjFSSElPWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVzFkRm5peG9CanREYVBoQW9IUnYyX2RCLXhZaXNPQ3pYUWVybXdVcVZaLWpOMjBDeWs0YUdEN0U5dG9iSGxMVnZkTkhFcHZUZ1lCTXRUOTZiNWYzZHVIZ3lkR2xQY05MNlVHcA?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -161561,11 +164543,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
-      "title": "경기 회복에도 청년 이탈…‘소멸 대응 특별법’ 추진",
+      "title": "소나무재선충병 피해 반복 지역 ‘방제벨트’ 도입 제안",
       "preview": "",
       "source": "경상일보",
       "date": "2026-12-08T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVzFkRm5peG9CanREYVBoQW9IUnYyX2RCLXhZaXNPQ3pYUWVybXdVcVZaLWpOMjBDeWs0YUdEN0U5dG9iSGxMVnZkTkhFcHZUZ1lCTXRUOTZiNWYzZHVIZ3lkR2xQY05MNlVHcA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWldKYTlOR2EyanRYc1FTOFJ1QmdxOVowbzlRejcwOWJCNHZualdxSTdvbldLZktrUnN4QmM4QmVMNEZ5U25vRDVVZldvWnhGa2p2akU0XzFRUkhOa2wxUmprLVdYWjFSSElPWA?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -162304,20 +165286,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
-      "title": "코스피 5,300선 반등 마감…수급 공방은 계속",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-08T11:08:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVMDJQN2w5aXdRMU9TUTRfVUdvc1VUYnJiR09YMlhtczFQcXNlMWM1c0E2TlhqdnF3S2IzTE50X2FvMDE1N25tZ0JNZEVSaEJ1UTMtZmhHeDlaVm9tNDBaakZFMWQ0a2M?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
       "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 정보 유출",
       "preview": "이런 가운데 우리나라 AI 산업의 기반인 광주 데이터센터가 해킹당한 사실이 뒤늦게 확인됐습니다. 여기를 관리하는 NHN클라우드는 공격받은 걸 일…",
       "source": "SBS",
@@ -162329,6 +165297,20 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
+      "collectedAt": "12/09/2026 06:10:55"
+    },
+    {
+      "title": "코스피 5,300선 반등 마감…수급 공방은 계속",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-08T11:08:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVMDJQN2w5aXdRMU9TUTRfVUdvc1VUYnJiR09YMlhtczFQcXNlMWM1c0E2TlhqdnF3S2IzTE50X2FvMDE1N25tZ0JNZEVSaEJ1UTMtZmhHeDlaVm9tNDBaakZFMWQ0a2M?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
@@ -164672,11 +167654,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
-      "title": "기업 달러 쌓고 개인은 엔화 저가매수…환율 하락에 외화예금 급증",
+      "title": "삼성페이 쓰는 사람 이렇게 많았나…사상 첫 '100조' 돌파",
       "preview": "",
-      "source": "머니투데이",
+      "source": "한국경제",
       "date": "2026-12-08T07:10:55Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSW9pdGNjaEN5Snc4Und2WFMwUDBnRU9UWTZVZlc4cHFFWVJkYVpVUUpoMXFCVER0NnNCUXpZcEJDOU5IeG85T2J5U3BYRFhObmJtazNzaU90V0lyaVVJQmg4U1MzYzZJRzNz0gFwQVVfeXFMUEdPVEVjTFVRLU40SU02UkxfeWJETzRaVnpuNG56RjBWc3N4azRHajRZTkIzSXpPdlJVZzA1ZWhXLWpWVjYtNlEtNzlKaFJ2M3g5UnEzYlk3YzhkVHBJMVFZY1dOcWJpR0lRYlhua1diaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNURWeUIyYnNEbjZYN3VkWlVMWkNCeHVfaXBGZ3YwczAwd3VXX2pfMWw2R0RFeGdLN0RpdXk3NWNEc294R3BMeGFxaEtYdTB2N3FEandkRnk5Zw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -164686,11 +167668,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "삼성페이 쓰는 사람 이렇게 많았나…사상 첫 '100조' 돌파",
+      "title": "기업 달러 쌓고 개인은 엔화 저가매수…환율 하락에 외화예금 급증",
       "preview": "",
-      "source": "한국경제",
+      "source": "머니투데이",
       "date": "2026-12-08T07:10:55Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNURWeUIyYnNEbjZYN3VkWlVMWkNCeHVfaXBGZ3YwczAwd3VXX2pfMWw2R0RFeGdLN0RpdXk3NWNEc294R3BMeGFxaEtYdTB2N3FEandkRnk5Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSW9pdGNjaEN5Snc4Und2WFMwUDBnRU9UWTZVZlc4cHFFWVJkYVpVUUpoMXFCVER0NnNCUXpZcEJDOU5IeG85T2J5U3BYRFhObmJtazNzaU90V0lyaVVJQmg4U1MzYzZJRzNz0gFwQVVfeXFMUEdPVEVjTFVRLU40SU02UkxfeWJETzRaVnpuNG56RjBWc3N4azRHajRZTkIzSXpPdlJVZzA1ZWhXLWpWVjYtNlEtNzlKaFJ2M3g5UnEzYlk3YzhkVHBJMVFZY1dOcWJpR0lRYlhua1diaw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -165316,17 +168298,17 @@ window.NEWS_DATA = {
       "collectedAt": "12/10/2026 08:54:44"
     },
     {
-      "title": "코스피 2% 상승 마감...3거래일 만에 반등",
+      "title": "41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의",
       "preview": "",
-      "source": "YTN",
+      "source": "JTBC",
       "date": "2026-12-08T06:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Z3lIOTNhNWwyVmF3S1kxMS13ak5WVWNXS0s1ajllWWFYbWJ0RUt5SFNMdm5iaGVkUDJhWnZ5cWkxV2xWeU9ndm9saDA3NGZSbFZFT051S1ZWYlhrcHg1U1MwN0lILWR0Q09OTGVGcUY2Nm1VUHc?oc=5",
-      "tab": "kecon",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kbW1Ma0FHNEVYUmxnUWExWXdWMC1XV2twMUFnTXY0ZkdLV2tRX0k3Z2dKcEg0LVVzSk9CYnNmTENGNkpPUklJd0ZHRFNicmpob3E1VQ?oc=5",
+      "tab": "kpol",
       "tabs": [
-        "kecon"
+        "kpol"
       ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
@@ -165344,17 +168326,17 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의",
+      "title": "코스피 2% 상승 마감...3거래일 만에 반등",
       "preview": "",
-      "source": "JTBC",
+      "source": "YTN",
       "date": "2026-12-08T06:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kbW1Ma0FHNEVYUmxnUWExWXdWMC1XV2twMUFnTXY0ZkdLV2tRX0k3Z2dKcEg0LVVzSk9CYnNmTENGNkpPUklJd0ZHRFNicmpob3E1VQ?oc=5",
-      "tab": "kpol",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Z3lIOTNhNWwyVmF3S1kxMS13ak5WVWNXS0s1ajllWWFYbWJ0RUt5SFNMdm5iaGVkUDJhWnZ5cWkxV2xWeU9ndm9saDA3NGZSbFZFT051S1ZWYlhrcHg1U1MwN0lILWR0Q09OTGVGcUY2Nm1VUHc?oc=5",
+      "tab": "kecon",
       "tabs": [
-        "kpol"
+        "kecon"
       ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/09/2026 06:10:55"
     },
     {
@@ -165484,11 +168466,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "인사말하는 남인순 국회부의장",
+      "title": "기념촬영하는 남인순 국회부의장",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-08T06:37:07Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JRGdPY0xrWEJpUjhoSW1Bekx6ZmdPMlpRbGhwTXZybF9EYzk0bElRUm5MNTA3eV9RRU1kTVVRd244WElzZTlrZWEzdHBvdmZmamVUTEpkbkdDck51eUtwaQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWnIyR01uR2F3WURwWU1zc00yd0RObVlzLUVGYkdSRjZTYWJfSWZtSWc1Wm9qc204R1M0LVZEaHBfWWgzTkg2aERQUVVpR1l1MkFBQ1diOU1qZzFyQzN3NFhjUEJEdw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -165498,11 +168480,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "기념촬영하는 남인순 국회부의장",
+      "title": "인사말하는 남인순 국회부의장",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-08T06:37:07Z",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWnIyR01uR2F3WURwWU1zc00yd0RObVlzLUVGYkdSRjZTYWJfSWZtSWc1Wm9qc204R1M0LVZEaHBfWWgzTkg2aERQUVVpR1l1MkFBQ1diOU1qZzFyQzN3NFhjUEJEdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JRGdPY0xrWEJpUjhoSW1Bekx6ZmdPMlpRbGhwTXZybF9EYzk0bElRUm5MNTA3eV9RRU1kTVVRd244WElzZTlrZWEzdHBvdmZmamVUTEpkbkdDck51eUtwaQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -166283,20 +169265,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/09/2026 15:14:31"
     },
     {
-      "title": "가자지구 폭풍에 피란민 텐트 10만동 침수…네타냐후가 재건 막아 고통 가중",
-      "preview": "",
-      "source": "한겨레",
-      "date": "2026-12-08T05:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMldqUlZoX21UeVpUMC1rRzBNS09aT1JNWUxsRFlYN0ZmZlJMd1FCVU15SThUSW5pSUlSWEhidTlwZDB6Y2JSdGtxYzRnQkRnSURIUVVQWDR5UXFuZlhWcnN3emhNLU9pNzhWNmVXbXZYOHc?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/09/2026 06:10:55"
-    },
-    {
       "title": "젤렌스키 “트럼프, 내 친구 아니다”…‘푸틴 내 친구’ 발언 겨냥",
       "preview": "",
       "source": "경향신문",
@@ -166309,6 +169277,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
       "collectedAt": "12/08/2026 16:19:23"
+    },
+    {
+      "title": "가자지구 폭풍에 피란민 텐트 10만동 침수…네타냐후가 재건 막아 고통 가중",
+      "preview": "",
+      "source": "한겨레",
+      "date": "2026-12-08T05:40:00Z",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMldqUlZoX21UeVpUMC1rRzBNS09aT1JNWUxsRFlYN0ZmZlJMd1FCVU15SThUSW5pSUlSWEhidTlwZDB6Y2JSdGtxYzRnQkRnSURIUVVQWDR5UXFuZlhWcnN3emhNLU9pNzhWNmVXbXZYOHc?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/09/2026 06:10:55"
     },
     {
       "title": "대통령까지 나섰는데…최민희 재심에 與 갈등 재점화 우려",
@@ -166339,20 +169321,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "“밴스와 협력할 수 있다” 이란, 미 보수층 내 대화파에 손짓",
-      "preview": "",
-      "source": "경향신문",
-      "date": "2026-12-08T05:36:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bWlkaTBfSGFVNFlEZG9Pb0RKZnZVTGVEbS1ma0lJRHpDQVBxcEJDdk10ZThJSDk1VENlQjZfYkotbDYzUUFpZjQycmczZTFHVGthaUg0YUJqdw?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/08/2026 16:19:23"
-    },
-    {
       "title": "이재관 의원, 천안을 지역 내년도 국비 1623억 확보...국회서 92억 8천만 원 추가 반영",
       "preview": "",
       "source": "뉴스파고",
@@ -166364,6 +169332,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/08/2026 16:19:23"
+    },
+    {
+      "title": "“밴스와 협력할 수 있다” 이란, 미 보수층 내 대화파에 손짓",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-08T05:36:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bWlkaTBfSGFVNFlEZG9Pb0RKZnZVTGVEbS1ma0lJRHpDQVBxcEJDdk10ZThJSDk1VENlQjZfYkotbDYzUUFpZjQycmczZTFHVGthaUg0YUJqdw?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
@@ -167893,20 +170875,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "국회 법사위 출석한 손인혁-이용철-기우종",
-      "preview": "",
-      "source": "뉴스핌",
-      "date": "2026-12-08T02:02:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tVW9WYUNkZDNfSzhHSVVnVjlBTEZlQl80RWVxWjNPaXZseG00UXdEb2lVV1lMbnRhdmpDaUtzazFhbkZnYzgxNVk2RGlJVUdRMTlSbU9kblhBLUJI?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/08/2026 16:19:23"
-    },
-    {
       "title": "국회 법사위서 인사말 하는 이용철 장관",
       "preview": "",
       "source": "뉴스핌",
@@ -167926,6 +170894,20 @@ window.NEWS_DATA = {
       "source": "뉴스핌",
       "date": "2026-12-08T02:02:00Z",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d05wcGFSZUJ4dkREMGFMSk5hWWJPX29HVkFtVzEzVHhHaTRXTjZOOEZYSHhFR1FPRzdmSTlBU2lnV1lrbVVhVkxrRDgxOFd3RGFBdUpNZTJBdXpz?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/08/2026 16:19:23"
+    },
+    {
+      "title": "국회 법사위 출석한 손인혁-이용철-기우종",
+      "preview": "",
+      "source": "뉴스핌",
+      "date": "2026-12-08T02:02:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tVW9WYUNkZDNfSzhHSVVnVjlBTEZlQl80RWVxWjNPaXZseG00UXdEb2lVV1lMbnRhdmpDaUtzazFhbkZnYzgxNVk2RGlJVUdRMTlSbU9kblhBLUJI?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -168817,20 +171799,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "[속보] 코스피, 2.11% 내린 5,113.64 개장",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-08T00:09:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTDhueHI2N1gyV3NFYnhHZlNxay14YzJGNEhLbTNGLXJQWnhnRE16YmVwWE5sSlpkNzR6SDFEYVJJcUEyNkhqOUdhWTloU0RmMmkxSC04bVgwQms2OEg0dUY2bDRjczQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/08/2026 16:19:23"
-    },
-    {
       "title": "일본도 한겨울에 장마철 '폭우'...도쿄 21도·고치 25도 '이상고온'",
       "preview": "",
       "source": "뉴스핌",
@@ -168843,6 +171811,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
       "collectedAt": "12/09/2026 15:14:31"
+    },
+    {
+      "title": "[속보] 코스피, 2.11% 내린 5,113.64 개장",
+      "preview": "",
+      "source": "연합뉴스TV",
+      "date": "2026-12-08T00:09:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTDhueHI2N1gyV3NFYnhHZlNxay14YzJGNEhLbTNGLXJQWnhnRE16YmVwWE5sSlpkNzR6SDFEYVJJcUEyNkhqOUdhWTloU0RmMmkxSC04bVgwQms2OEg0dUY2bDRjczQ?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/08/2026 16:19:23"
     },
     {
       "title": "[친절한 경제] 하루 차이로 보험금 반 토막?…금감원 '보험 약관' 손 본다",
@@ -170148,20 +173130,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
-      "title": "[유효상 칼럼] 왜 K푸드 열풍이 라면에 그쳐서는 안 될까",
-      "preview": "",
-      "source": "머니투데이",
-      "date": "2026-12-07T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpBYVlOY0daVHBsMjl0OUI0V3A5QVRDS1lzcFZWZUNDbzg4ZEx0blVHQXpkNW1BMHM3c3pydnk3aVNYemNYWmp4SkNKQ0ctaHR6MkMtYWc5aE9QZ3pCYkxvZDl5UDJXNDhj0gFwQVVfeXFMTWlxSzkxb3ppQVpPeGwzX3VNUzhjMm1hY0N3NjA1NXNmcGk4MFQ5TDJXMnpYaGNGWmhyZnc0ZzZUMlB5QzBFWExVUk5mam9SeVNrMDQ3MEpjUnJxejJ5NmFZWWpEVHVWODQtOFAxM1RlaQ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/08/2026 07:32:13"
-    },
-    {
       "title": "'월가 늑대' 모건스탠리, 코스피 2000p 뚝…왜[더시그널]",
       "preview": "",
       "source": "한스경제",
@@ -170187,6 +173155,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/08/2026 07:32:13"
+    },
+    {
+      "title": "[유효상 칼럼] 왜 K푸드 열풍이 라면에 그쳐서는 안 될까",
+      "preview": "",
+      "source": "머니투데이",
+      "date": "2026-12-07T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpBYVlOY0daVHBsMjl0OUI0V3A5QVRDS1lzcFZWZUNDbzg4ZEx0blVHQXpkNW1BMHM3c3pydnk3aVNYemNYWmp4SkNKQ0ctaHR6MkMtYWc5aE9QZ3pCYkxvZDl5UDJXNDhj0gFwQVVfeXFMTWlxSzkxb3ppQVpPeGwzX3VNUzhjMm1hY0N3NjA1NXNmcGk4MFQ5TDJXMnpYaGNGWmhyZnc0ZzZUMlB5QzBFWExVUk5mam9SeVNrMDQ3MEpjUnJxejJ5NmFZWWpEVHVWODQtOFAxM1RlaQ?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
@@ -170330,11 +173312,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
-      "title": "취역 앞둔 中 ‘드론 항모’",
+      "title": "10년간 美상원 이끈 척 슈머 “2028년 정계은퇴” 세대교체 신호탄",
       "preview": "",
       "source": "동아일보",
       "date": "2026-12-07T19:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05QzZVTkNDYy10alExMXFfQWJRSTBpV2JmRjZNdmtzb3NhTmtDOTVKeldNN3BPeUI0cWp2VGNmSHI4MXp3SGpaN0hwRkxKSDkyTGNzYkdyVHNmZ241djNHbzg4RC1ENmJnV1Vqa3JoMmtHX03SAWZBVV95cUxPQ0IxRFlCZGNKSUxyOWtaX0NHSDlhNTBTQ3N6OXAxOHMxMVZTX1g2NkdTZm92ZVlBVlVPVzJ5aW1IcmNqczRZc0U4c2JTcEo5RWwway0yV0JnM2RXWmZPc3ZhSHNDU2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ySFRnVEpjQndQM3NTX2doM0hXQ0Y1c29La1BmVHdvSGpMSW0wTE5IVjlDNXlXSFdzODYyUUVkMzNjLXJJdDV1OS1rUEVaQUExZDZaSXBlbHZzNDBrbmhhNlVsa2dKc0xPb1MxY1BMb2pvYVXSAWZBVV95cUxNQnJFblJURmlOc2RxaTNCVlAzVGdITnJnXzMyWnNNU0pSbkVBd2RaZFdveW53b0hQQzdud0hWNlNuOUt3S085ZGtiWGhwa29ndURraldWaFF4b3otT3JGY1I0cTFzZ3c?oc=5",
       "tab": "world",
       "tabs": [
         "world"
@@ -170344,11 +173326,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
-      "title": "10년간 美상원 이끈 척 슈머 “2028년 정계은퇴” 세대교체 신호탄",
+      "title": "취역 앞둔 中 ‘드론 항모’",
       "preview": "",
       "source": "동아일보",
       "date": "2026-12-07T19:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ySFRnVEpjQndQM3NTX2doM0hXQ0Y1c29La1BmVHdvSGpMSW0wTE5IVjlDNXlXSFdzODYyUUVkMzNjLXJJdDV1OS1rUEVaQUExZDZaSXBlbHZzNDBrbmhhNlVsa2dKc0xPb1MxY1BMb2pvYVXSAWZBVV95cUxNQnJFblJURmlOc2RxaTNCVlAzVGdITnJnXzMyWnNNU0pSbkVBd2RaZFdveW53b0hQQzdud0hWNlNuOUt3S085ZGtiWGhwa29ndURraldWaFF4b3otT3JGY1I0cTFzZ3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05QzZVTkNDYy10alExMXFfQWJRSTBpV2JmRjZNdmtzb3NhTmtDOTVKeldNN3BPeUI0cWp2VGNmSHI4MXp3SGpaN0hwRkxKSDkyTGNzYkdyVHNmZ241djNHbzg4RC1ENmJnV1Vqa3JoMmtHX03SAWZBVV95cUxPQ0IxRFlCZGNKSUxyOWtaX0NHSDlhNTBTQ3N6OXAxOHMxMVZTX1g2NkdTZm92ZVlBVlVPVzJ5aW1IcmNqczRZc0U4c2JTcEo5RWwway0yV0JnM2RXWmZPc3ZhSHNDU2c?oc=5",
       "tab": "world",
       "tabs": [
         "world"
@@ -173103,11 +176085,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 16:19:23"
     },
     {
-      "title": "의협 \"건보공단 특사경 법안 폐기를\"…국회 앞 1인시위 20일째",
+      "title": "김택우 회장 국회 정문 앞 1인 시위",
       "preview": "",
       "source": "의협신문",
       "date": "2026-12-07T07:53:00Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwNlctb0FmRmZJSzRLXzhTVGdSRlpOMTJ2aWV2bGxmbU1hZkhiMEozXzhRV3dNaVI3VVNqSFBIeklUc0pTa3JPSHREdmhKU3dhcjA1dHI1blJSa1loa3kyQ3V0Vm5acVdqMFF3blVaRW1FZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wWHVhM3lhZEx1THBnZlhzMDRUTDRrY3dLY3JqeFpiZnFHakZoT2JpSmxRWDRHRjdUQVFNRWhhLS1TeEUtbGdTenZITVA1d1AwWEh6Ulo4YWlLWUYyOUJJS2tZb29RSjU0ZDl2RXdHZzRKUQ?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -173117,11 +176099,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
-      "title": "김택우 회장 국회 정문 앞 1인 시위",
+      "title": "의협 \"건보공단 특사경 법안 폐기를\"…국회 앞 1인시위 20일째",
       "preview": "",
       "source": "의협신문",
       "date": "2026-12-07T07:53:00Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wWHVhM3lhZEx1THBnZlhzMDRUTDRrY3dLY3JqeFpiZnFHakZoT2JpSmxRWDRHRjdUQVFNRWhhLS1TeEUtbGdTenZITVA1d1AwWEh6Ulo4YWlLWUYyOUJJS2tZb29RSjU0ZDl2RXdHZzRKUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwNlctb0FmRmZJSzRLXzhTVGdSRlpOMTJ2aWV2bGxmbU1hZkhiMEozXzhRV3dNaVI3VVNqSFBIeklUc0pTa3JPSHREdmhKU3dhcjA1dHI1blJSa1loa3kyQ3V0Vm5acVdqMFF3blVaRW1FZw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -174265,20 +177247,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
-      "title": "코스피·코스닥, 장 내내 오르내려...변동성 장세",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-12-07T05:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUUxMWXdUSDFibTZLT1ZYNnhXUzVCdVJGSlp0M0k3UjhZbV9uUGhsYWFVUm45bnVpU051Rm1kSGVSQkh6bVRZWnJPQWZnRjlXU1lQM2d5SHhnVmhiWjZPNzZIQmtKdHRvMjBDNnh5QzZOMzJqRFE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/08/2026 07:32:13"
-    },
-    {
       "title": "신라대 외식조리전공, ‘글로벌 K-푸드 메뉴개발 요리경진대회’ 개최",
       "preview": "",
       "source": "국제신문",
@@ -174290,6 +177258,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
+      "collectedAt": "12/08/2026 07:32:13"
+    },
+    {
+      "title": "코스피·코스닥, 장 내내 오르내려...변동성 장세",
+      "preview": "",
+      "source": "YTN",
+      "date": "2026-12-07T05:40:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUUxMWXdUSDFibTZLT1ZYNnhXUzVCdVJGSlp0M0k3UjhZbV9uUGhsYWFVUm45bnVpU051Rm1kSGVSQkh6bVRZWnJPQWZnRjlXU1lQM2d5SHhnVmhiWjZPNzZIQmtKdHRvMjBDNnh5QzZOMzJqRFE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/08/2026 07:32:13"
     },
     {
@@ -175623,11 +178605,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
-      "title": "강원도 예산안 단독 의결 후폭풍…국힘 “여야 협상 결렬 없었다”",
+      "title": "한병도, 국힘 장외 집회 비난…“있어야 할 곳은 길바닥 아니라 국회”",
       "preview": "",
       "source": "강원도민일보",
       "date": "2026-12-07T01:37:46Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTURhYjZIM1E0V0dtbFF0R2hLR1BxZVo3V3YydVo4X0c2a0lWSXJEVFFtTER1VEJydUw4N3RDbnNXNEhpeGlGcHNIWWt3WmY2ZHlXWFB0WGdnbVA5NUFmLVdoQ3dPRWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kTll2V0xmNkZCWXk0UFdoaVc2OGx1MTdUY3NmR2xtbkIxLXZTOERJUUZZejBLWkVJWDZzV3lvV2xTNkw4ZXpIb0lzclNRVW9qd2Y0bFJpT3d1UEc4Z1dzbE03d09XVGs?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -175637,11 +178619,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
-      "title": "한병도, 국힘 장외 집회 비난…“있어야 할 곳은 길바닥 아니라 국회”",
+      "title": "강원도 예산안 단독 의결 후폭풍…국힘 “여야 협상 결렬 없었다”",
       "preview": "",
       "source": "강원도민일보",
       "date": "2026-12-07T01:37:46Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kTll2V0xmNkZCWXk0UFdoaVc2OGx1MTdUY3NmR2xtbkIxLXZTOERJUUZZejBLWkVJWDZzV3lvV2xTNkw4ZXpIb0lzclNRVW9qd2Y0bFJpT3d1UEc4Z1dzbE03d09XVGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTURhYjZIM1E0V0dtbFF0R2hLR1BxZVo3V3YydVo4X0c2a0lWSXJEVFFtTER1VEJydUw4N3RDbnNXNEhpeGlGcHNIWWt3WmY2ZHlXWFB0WGdnbVA5NUFmLVdoQ3dPRWM?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -176785,20 +179767,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
-      "title": "'으악! 피부 왜 이래?'…K뷰티가 꺼내 든 '짝퉁 퇴치 카드'",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-07T00:44:00Z",
-      "link": "https://www.hankyung.com/article/202612073296i",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/07/2026 11:55:32"
-    },
-    {
       "title": "미국 증시 악재에도 코스피·코스닥 상승 출발",
       "preview": "",
       "source": "YTN",
@@ -176810,6 +179778,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/07/2026 11:55:32"
+    },
+    {
+      "title": "'으악! 피부 왜 이래?'…K뷰티가 꺼내 든 '짝퉁 퇴치 카드'",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-07T00:44:00Z",
+      "link": "https://www.hankyung.com/article/202612073296i",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
@@ -177163,11 +180145,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
-      "title": "원·달러 환율, 5.2원 내린 1317.5원",
+      "title": "[개장시황] 美 AI 수익성 우려에도…코스피·코스닥 상승 출발",
       "preview": "",
-      "source": "Chosunbiz",
+      "source": "뉴스핌",
       "date": "2026-12-07T00:23:00Z",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZGlfaUZuRkRzcUJZQ2V4RWZ4YlRLV1R1eWNDZkJxM0pUQlNER1haZUljanFGQjNUYjcyR2l4eTNoS3R4amNaRXJwd1MxY3dBZ005N1QxTDdtWEQ4?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -177177,11 +180159,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 11:55:32"
     },
     {
-      "title": "[개장시황] 美 AI 수익성 우려에도…코스피·코스닥 상승 출발",
+      "title": "원·달러 환율, 5.2원 내린 1317.5원",
       "preview": "",
-      "source": "뉴스핌",
+      "source": "Chosunbiz",
       "date": "2026-12-07T00:23:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZGlfaUZuRkRzcUJZQ2V4RWZ4YlRLV1R1eWNDZkJxM0pUQlNER1haZUljanFGQjNUYjcyR2l4eTNoS3R4amNaRXJwd1MxY3dBZ005N1QxTDdtWEQ4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -179137,6 +182119,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 02:40:59"
     },
     {
+      "title": "정청래, 김민석에 직격…민주당 내홍 확산",
+      "preview": "",
+      "source": "경상일보",
+      "date": "2026-12-06T15:00:02Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51LWZxUW1NN01GM1N5Q1hNOUxGZGE2ZUxiSWxmbmI5czZ6WFU1UjZ0bm5vNFFZTjEzMzV1aTdhTjlyY3g3dVkzMy1BaDU4YWtpTDMzc1M3VkZrLWdmbGNuQlBHMm8tUXYxal8xbA?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/07/2026 02:40:59"
+    },
+    {
       "title": "장동혁-한동훈 ‘당원 게시판 셧다운’ 공방 격화",
       "preview": "",
       "source": "경상일보",
@@ -179165,11 +182161,39 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 02:40:59"
     },
     {
-      "title": "정청래, 김민석에 직격…민주당 내홍 확산",
+      "title": "[2026 KFT 국회정책포럼] 이영경 금융연구원 선임연구위원, 사전 구조조정 제안…‘법원 개입 최소화ʼ",
       "preview": "",
-      "source": "경상일보",
-      "date": "2026-12-06T15:00:02Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51LWZxUW1NN01GM1N5Q1hNOUxGZGE2ZUxiSWxmbmI5czZ6WFU1UjZ0bm5vNFFZTjEzMzV1aTdhTjlyY3g3dVkzMy1BaDU4YWtpTDMzc1M3VkZrLWdmbGNuQlBHMm8tUXYxal8xbA?oc=5",
+      "source": "한국금융신문",
+      "date": "2026-12-06T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wUDJENFk2ZEtlb2RwVzNwTU8zR3loREdrbno1TTlKOTRXWFRUa1NXbjhJNXd2NHFpaGlCc0x6RFdfd0RhLTVzb2tHbEVCZ3FyVHE5Yk9BbVlGVzhmSVhOUVRRTVJuVFhpU0p0VnY1REVNelJpcG45b2hkZGo?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/07/2026 02:40:59"
+    },
+    {
+      "title": "미스터리쇼핑제도 대면판매방식 점검 탈피",
+      "preview": "",
+      "source": "보험신보",
+      "date": "2026-12-06T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2X0xYMWJkZTlEWE85dFR2ZjZVQy15WndhbkRRTTE5REFsQzJpb2Q3NkVBWkZ0N3BBWWxjVXVyUTBDRHFOaEJudFpFSzFYRmZCMkJrNjliVVRSa1JRUXduX25CWXN6SHg1VHk4?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/07/2026 02:40:59"
+    },
+    {
+      "title": "2026 KFT 국회정책포럼…기업구조조정 ‘새 패러다임ʼ 모색",
+      "preview": "",
+      "source": "한국금융신문",
+      "date": "2026-12-06T15:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CSThDaVQyWEhuVzR1bE9qcklGc2hDWmVXNGRxRU92ZmNGTzBtMHRBQV85RnhpZnpoZWs5bjZfalREeUdDRmhsamtVb3lrNlNmMVk1MndFaTNfYVluUVcyREZEdWI2OEFqeWg4aWR5R3BzTlhqVVN3bmpxaGM?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -179204,48 +182228,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
-      "collectedAt": "12/07/2026 02:40:59"
-    },
-    {
-      "title": "미스터리쇼핑제도 대면판매방식 점검 탈피",
-      "preview": "",
-      "source": "보험신보",
-      "date": "2026-12-06T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2X0xYMWJkZTlEWE85dFR2ZjZVQy15WndhbkRRTTE5REFsQzJpb2Q3NkVBWkZ0N3BBWWxjVXVyUTBDRHFOaEJudFpFSzFYRmZCMkJrNjliVVRSa1JRUXduX25CWXN6SHg1VHk4?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/07/2026 02:40:59"
-    },
-    {
-      "title": "2026 KFT 국회정책포럼…기업구조조정 ‘새 패러다임ʼ 모색",
-      "preview": "",
-      "source": "한국금융신문",
-      "date": "2026-12-06T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CSThDaVQyWEhuVzR1bE9qcklGc2hDWmVXNGRxRU92ZmNGTzBtMHRBQV85RnhpZnpoZWs5bjZfalREeUdDRmhsamtVb3lrNlNmMVk1MndFaTNfYVluUVcyREZEdWI2OEFqeWg4aWR5R3BzTlhqVVN3bmpxaGM?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/07/2026 02:40:59"
-    },
-    {
-      "title": "[2026 KFT 국회정책포럼] 이영경 금융연구원 선임연구위원, 사전 구조조정 제안…‘법원 개입 최소화ʼ",
-      "preview": "",
-      "source": "한국금융신문",
-      "date": "2026-12-06T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wUDJENFk2ZEtlb2RwVzNwTU8zR3loREdrbno1TTlKOTRXWFRUa1NXbjhJNXd2NHFpaGlCc0x6RFdfd0RhLTVzb2tHbEVCZ3FyVHE5Yk9BbVlGVzhmSVhOUVRRTVJuVFhpU0p0VnY1REVNelJpcG45b2hkZGo?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
       "collectedAt": "12/07/2026 02:40:59"
     },
     {
@@ -182863,20 +185845,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 02:40:59"
     },
     {
-      "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-06T02:09:06Z",
-      "link": "https://www.hankyung.com/article/2026120619057",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/06/2026 11:50:06"
-    },
-    {
       "title": "코스피·코스닥 반등에도 공매도 잔고 1.7조원 증가…경계감 여전",
       "preview": "",
       "source": "이데일리",
@@ -182888,6 +185856,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/06/2026 11:50:06"
+    },
+    {
+      "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견",
+      "preview": "",
+      "source": "한국경제",
+      "date": "2026-12-06T02:09:06Z",
+      "link": "https://www.hankyung.com/article/2026120619057",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "한국경제 · 정치",
+      "feedId": "hk-poli",
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
@@ -183591,20 +186573,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "전남광주통합시, ‘남도 K-푸드산업진흥원’ 설립 시동… 전문가 토론회 개최",
-      "preview": "",
-      "source": "브레이크뉴스",
-      "date": "2026-12-06T01:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52LXVtT08tMFhQWFp5SzQzUzRUS01vRWt3OUNtSnJubFN2ZkdveWYyb3JWbklKczBPcU9CaEJlY0JQLUFVZ1BZ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/08/2026 07:32:13"
-    },
-    {
       "title": "외국인 투자 빗장 풀린다…글로벌 뭉칫돈 들어올까[갈림길 선 코스피③]",
       "preview": "",
       "source": "뉴시스",
@@ -183617,6 +186585,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
       "collectedAt": "12/06/2026 11:50:06"
+    },
+    {
+      "title": "전남광주통합시, ‘남도 K-푸드산업진흥원’ 설립 시동… 전문가 토론회 개최",
+      "preview": "",
+      "source": "브레이크뉴스",
+      "date": "2026-12-06T01:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52LXVtT08tMFhQWFp5SzQzUzRUS01vRWt3OUNtSnJubFN2ZkdveWYyb3JWbklKczBPcU9CaEJlY0JQLUFVZ1BZ?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/08/2026 07:32:13"
     },
     {
       "title": "[주간증시전망] AI 수익성 우려에 흔들린 코스피⋯FOMC·증안펀드 시험대",
@@ -184011,20 +186993,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "외국인이 끌고 오픈AI가 꺾었다…FOMC가 분수령 [주간증시]",
-      "preview": "",
-      "source": "에너지경제신문",
-      "date": "2026-12-06T00:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY0ZtN202eGFFcWlkUndEbkNBaDQ0OU41SVJwdFJIZnR5MWg5NHhidjV1QVpIVkFqUjhxaU54b2g2ZElpTmFtWkpObTFJQThUeGIwdklnUWFIUElRTGxydGZrMA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/06/2026 11:50:06"
-    },
-    {
       "title": "정청래, 국회서 기자회견…김민석 지도부 향한 공세 이어갈까",
       "preview": "",
       "source": "파이낸셜뉴스",
@@ -184036,6 +187004,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/06/2026 11:50:06"
+    },
+    {
+      "title": "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-06T00:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yM2NpN1ktUUdZZ2JoZFlNXzdrYWdKSVh1SWQ2SDM1bzRGWTlyU0tsVnpzXzJ0U3FWYjBtT2JLY20zTmM0QUVKaERkNFJSRHZFeVFqT0dkdjkxRC00cS1VQUZB?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
@@ -184053,11 +187035,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
+      "title": "외국인이 끌고 오픈AI가 꺾었다…FOMC가 분수령 [주간증시]",
       "preview": "",
-      "source": "뉴스1",
+      "source": "에너지경제신문",
       "date": "2026-12-06T00:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yM2NpN1ktUUdZZ2JoZFlNXzdrYWdKSVh1SWQ2SDM1bzRGWTlyU0tsVnpzXzJ0U3FWYjBtT2JLY20zTmM0QUVKaERkNFJSRHZFeVFqT0dkdjkxRC00cS1VQUZB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY0ZtN202eGFFcWlkUndEbkNBaDQ0OU41SVJwdFJIZnR5MWg5NHhidjV1QVpIVkFqUjhxaU54b2g2ZElpTmFtWkpObTFJQThUeGIwdklnUWFIUElRTGxydGZrMA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -184515,20 +187497,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "한국에 푹 빠졌다…\"가격 10배 폭등\" 러시아 MZ 홀린 '핫템' [권용훈의 트렌드워치]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-05T22:00:03Z",
-      "link": "https://www.hankyung.com/article/202612048939i",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/06/2026 11:50:06"
-    },
-    {
       "title": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망]",
       "preview": "",
       "source": "이데일리",
@@ -184543,11 +187511,25 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까",
+      "title": "한국에 푹 빠졌다…\"가격 10배 폭등\" 러시아 MZ 홀린 '핫템' [권용훈의 트렌드워치]",
       "preview": "",
-      "source": "뉴시스",
+      "source": "한국경제",
+      "date": "2026-12-05T22:00:03Z",
+      "link": "https://www.hankyung.com/article/202612048939i",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "한국경제 · 경제",
+      "feedId": "hk-econ",
+      "collectedAt": "12/06/2026 11:50:06"
+    },
+    {
+      "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+      "preview": "",
+      "source": "연합뉴스",
       "date": "2026-12-05T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWhWQVFUMDdRMm1wV2xvdzhxWHJzNHBQVko4OUNrb1JYeEhHYl9TSFZ1ZTF5RXA4b0hVOFlTTS1MN2pKY2xBU0haYzJnZTNNZU9YRmlvV2pFdGFxaWtHb9IBeEFVX3lxTE4tNnF2QkttNzdRT1JWR3VTbkY0RUlVLVlIV0tvMW5LV01fRFV2Slhyem1id0JJaDlid0JsS0phMkpPQ3cwYzJSMDhFUzk1azgwcnBBYWV1WlFHYkpDenFwNmdEVFk2Z2phVzZyQ0cySmM3ZHZKeEloNQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -184585,11 +187567,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 11:50:06"
     },
     {
-      "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+      "title": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까",
       "preview": "",
-      "source": "연합뉴스",
+      "source": "뉴시스",
       "date": "2026-12-05T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWhWQVFUMDdRMm1wV2xvdzhxWHJzNHBQVko4OUNrb1JYeEhHYl9TSFZ1ZTF5RXA4b0hVOFlTTS1MN2pKY2xBU0haYzJnZTNNZU9YRmlvV2pFdGFxaWtHb9IBeEFVX3lxTE4tNnF2QkttNzdRT1JWR3VTbkY0RUlVLVlIV0tvMW5LV01fRFV2Slhyem1id0JJaDlid0JsS0phMkpPQ3cwYzJSMDhFUzk1azgwcnBBYWV1WlFHYkpDenFwNmdEVFk2Z2phVzZyQ0cySmM3ZHZKeEloNQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -184865,6 +187847,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/07/2026 02:40:59"
     },
     {
+      "title": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
+      "preview": "",
+      "source": "뉴스1",
+      "date": "2026-12-05T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUTgtVG9zOGVqSUtPaHhYb19xbk1jNU9nRXptQ0FtQ0RRaXVsYVFMWjR2a3dYWm1HQmw5eGpxb1dReC0taDM5RHhPTDNjdGk2dFVmUUJMRWZ5cV9KLUd3?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/06/2026 11:50:06"
+    },
+    {
       "title": "(주간증시전망)코스피 반등 재도전…연준에 달린 연말 랠리",
       "preview": "",
       "source": "뉴스토마토",
@@ -184884,20 +187880,6 @@ window.NEWS_DATA = {
       "source": "www.ebn.co.kr",
       "date": "2026-12-05T21:00:00Z",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tOGxtX0VjX1ltQjNPVWpZcDRaTDNlZDZSQVpxSGJJQUtkQmpJM2s5aTZHalNjVkZxZDM2VGhpMndweHhxZHBVeHJJQlpkUW0td2JZaGc0R28tYllDekw4a3hXM012RFhQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/06/2026 11:50:06"
-    },
-    {
-      "title": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-12-05T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUTgtVG9zOGVqSUtPaHhYb19xbk1jNU9nRXptQ0FtQ0RRaXVsYVFMWjR2a3dYWm1HQmw5eGpxb1dReC0taDM5RHhPTDNjdGk2dFVmUUJMRWZ5cV9KLUd3?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -186433,20 +189415,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/06/2026 02:46:45"
     },
     {
-      "title": "조희대 탄핵 놓고 여야 공방 격화 … 與 \"대법원장 비호\", 野 \"기각 시 당 해산해야\"",
-      "preview": "",
-      "source": "뉴데일리",
-      "date": "2026-12-05T07:39:00Z",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80SS1sLWJXNEJXLXlPci1MUWt2R2JvMUE4VnVBb0NzUDlYdGI1bUtsWFJGNWlyZ2dtaklqNmQxNnpCeHpJYmE4OHBQcmVwQ0JsQ0I0V0RyZG1JSnlDRjNubm5NemxjdDkweWh0cXdyWVV1aVo2cmdqUE9ta9IBgAFBVV95cUxQc0NMNXJZU1llOVFuVEJiUjdwMzczR0pQbGYwMGdJdGI1dlZaWTFRTE85aDRiOWZtQWZORFo1SE1US2FMUVhQU0JZMHdadXhSTHEzUkthZ3hQd01lckwwdVBXb2dYLVBsTkNTR05Sb3g5VEhlbWt4WXEzYzNFTW8xYQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/06/2026 02:46:45"
-    },
-    {
       "title": "파키스탄 광산 습격한 무장단체… 외국인 포함 30여명 인질극",
       "preview": "",
       "source": "Chosunbiz",
@@ -186458,6 +189426,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/06/2026 02:46:45"
+    },
+    {
+      "title": "조희대 탄핵 놓고 여야 공방 격화 … 與 \"대법원장 비호\", 野 \"기각 시 당 해산해야\"",
+      "preview": "",
+      "source": "뉴데일리",
+      "date": "2026-12-05T07:39:00Z",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80SS1sLWJXNEJXLXlPci1MUWt2R2JvMUE4VnVBb0NzUDlYdGI1bUtsWFJGNWlyZ2dtaklqNmQxNnpCeHpJYmE4OHBQcmVwQ0JsQ0I0V0RyZG1JSnlDRjNubm5NemxjdDkweWh0cXdyWVV1aVo2cmdqUE9ta9IBgAFBVV95cUxQc0NMNXJZU1llOVFuVEJiUjdwMzczR0pQbGYwMGdJdGI1dlZaWTFRTE85aDRiOWZtQWZORFo1SE1US2FMUVhQU0JZMHdadXhSTHEzUkthZ3hQd01lckwwdVBXb2dYLVBsTkNTR05Sb3g5VEhlbWt4WXEzYzNFTW8xYQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/06/2026 02:46:45"
     },
     {
@@ -188310,6 +191292,34 @@ window.NEWS_DATA = {
       "collectedAt": "12/05/2026 12:11:01"
     },
     {
+      "title": "리설주에 꽈배기 ‘툭’ 제과점 찾고 요거트 맛본 김정은, 왜?[반도 앨리스]",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-04T23:01:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMGVHM19CeGZ3WGEwRFJvMmktemtiemYwMl9SOElOcE9la1Vfa2NQdldPcGxNS21XSlBUSkROZExsTTBUV3BaRjNwT0MxbmxBR2RBZjhGaVV3UdIBX0FVX3lxTE9HcDlvOVNvZkpQLVpUOXF3Rkc4T0hYUFBWMk5kVXlYSTBjdWJGRnJSS2h4S2RVdzJEdVlreXZtVmZUWnpILWVwSDdPMmJPVks4MHhqVUFCZzZGaGppOGlN?oc=5",
+      "tab": "world",
+      "tabs": [
+        "world"
+      ],
+      "feed": "구글뉴스 · 세계 헤드라인",
+      "feedId": "g-world",
+      "collectedAt": "12/05/2026 12:11:01"
+    },
+    {
+      "title": "지방소멸 막을 지역 일자리…여야, 지역 주도 고용정책 보완 움직임",
+      "preview": "",
+      "source": "브릿지경제",
+      "date": "2026-12-04T23:01:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXM2xKLTVpOVpXNEI3UEpranpmRzRqWmxvNjBMRWR2OGhtVWM5c2YtcnhUdEJiOWtFZjg4VlhtRHZYU09ianJoRTRSVUJPa3JtcmdFaXZmakxTUQ?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
+      "collectedAt": "12/05/2026 12:11:01"
+    },
+    {
       "title": "개인정보 유출 연일 발생…여야, ‘유출 은폐 방지’·법정손해배상 상한액 상향‘ 등 법안 발의",
       "preview": "",
       "source": "브릿지경제",
@@ -188335,34 +191345,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
-      "collectedAt": "12/05/2026 12:11:01"
-    },
-    {
-      "title": "지방소멸 막을 지역 일자리…여야, 지역 주도 고용정책 보완 움직임",
-      "preview": "",
-      "source": "브릿지경제",
-      "date": "2026-12-04T23:01:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXM2xKLTVpOVpXNEI3UEpranpmRzRqWmxvNjBMRWR2OGhtVWM5c2YtcnhUdEJiOWtFZjg4VlhtRHZYU09ianJoRTRSVUJPa3JtcmdFaXZmakxTUQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/05/2026 12:11:01"
-    },
-    {
-      "title": "리설주에 꽈배기 ‘툭’ 제과점 찾고 요거트 맛본 김정은, 왜?[반도 앨리스]",
-      "preview": "",
-      "source": "경향신문",
-      "date": "2026-12-04T23:01:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMGVHM19CeGZ3WGEwRFJvMmktemtiemYwMl9SOElOcE9la1Vfa2NQdldPcGxNS21XSlBUSkROZExsTTBUV3BaRjNwT0MxbmxBR2RBZjhGaVV3UdIBX0FVX3lxTE9HcDlvOVNvZkpQLVpUOXF3Rkc4T0hYUFBWMk5kVXlYSTBjdWJGRnJSS2h4S2RVdzJEdVlreXZtVmZUWnpILWVwSDdPMmJPVks4MHhqVUFCZzZGaGppOGlN?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
       "collectedAt": "12/05/2026 12:11:01"
     },
     {
@@ -189472,11 +192454,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/05/2026 02:44:41"
     },
     {
-      "title": "\"외국인 매도 끝나가는 것 같다\"…코스피 반등에 주목한 전문가",
+      "title": "\"5년·10년 뒤 내 자산 어디에 둘 건가\"…환율 예측 대신 '달러 자산' 확보하라",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-04T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HS2U2SHJOTmxhSWxyNkE2UVlKeDlPaHVhLTlXVWJJQWw5Zk1hTHFfMmpqYmVwNTJ5UnJHQlhsZjVBdlBDeW1lbDFqM2JiZEhMNWpaWndCN3JrQkFIWXI3adIBeEFVX3lxTE5mSFhVNWpvQUFzT2t5UHVlYmRhYmxhM0toaUR1Wm02bzc0TENJUk52T056SFk3R2VLXzVyZW5lWkNjeEQxcU5nZ2hxcWJNZjB3TlNnN183MVdGanl6TUtabjg2ZzdycmFHSWRtdzg4SzBucVBFQmk4VA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3am9rNDdybWcyUVZWMDJyWTJqSkFFUElGQWRMeEFMQXVUZmxvNGJCUlFZNzg4RG0xQm5pYl8waUlhcUZ3aHdLUHFlamZXbDdwMXRtSFRvdjNydDJISXlaTNIBeEFVX3lxTE1rRzZhX1lNb2RSbXFkN0dfbUN4eXVvTzZsM3RDZ01jMGFidUVIVFJzQUZjaEhaZWtoOXlCSWYxMjFvLU5neVZKMFZ2aGpKWXI0bVpoU2Z5SEwyNDUzNDZhUjZleFdpYUJ0T09yRm11TlNEY2xQRy1DOQ?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -189486,11 +192468,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/05/2026 02:44:41"
     },
     {
-      "title": "\"5년·10년 뒤 내 자산 어디에 둘 건가\"…환율 예측 대신 '달러 자산' 확보하라",
+      "title": "\"외국인 매도 끝나가는 것 같다\"…코스피 반등에 주목한 전문가",
       "preview": "",
       "source": "뉴시스",
       "date": "2026-12-04T15:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3am9rNDdybWcyUVZWMDJyWTJqSkFFUElGQWRMeEFMQXVUZmxvNGJCUlFZNzg4RG0xQm5pYl8waUlhcUZ3aHdLUHFlamZXbDdwMXRtSFRvdjNydDJISXlaTNIBeEFVX3lxTE1rRzZhX1lNb2RSbXFkN0dfbUN4eXVvTzZsM3RDZ01jMGFidUVIVFJzQUZjaEhaZWtoOXlCSWYxMjFvLU5neVZKMFZ2aGpKWXI0bVpoU2Z5SEwyNDUzNDZhUjZleFdpYUJ0T09yRm11TlNEY2xQRy1DOQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HS2U2SHJOTmxhSWxyNkE2UVlKeDlPaHVhLTlXVWJJQWw5Zk1hTHFfMmpqYmVwNTJ5UnJHQlhsZjVBdlBDeW1lbDFqM2JiZEhMNWpaWndCN3JrQkFIWXI3adIBeEFVX3lxTE5mSFhVNWpvQUFzT2t5UHVlYmRhYmxhM0toaUR1Wm02bzc0TENJUk52T056SFk3R2VLXzVyZW5lWkNjeEQxcU5nZ2hxcWJNZjB3TlNnN183MVdGanl6TUtabjg2ZzdycmFHSWRtdzg4SzBucVBFQmk4VA?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -189934,6 +192916,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/05/2026 02:44:41"
     },
     {
+      "title": "\"김밥 시켜줘\"…챗GPT도 뛰어든 'AI 비서'",
+      "preview": "말 한마디면 인공지능이 대신 음식을 주문하고, 또 옷까지 골라주는 AI 비서 경쟁이 달아오르고 있습니다.국내외 빅테크들이 앞다퉈 이 시장에 뛰어…",
+      "source": "SBS",
+      "date": "2026-12-04T12:32:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878459",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "12/05/2026 02:44:41"
+    },
+    {
       "title": "AI가 해독?…'암호 무력화' 공포에 비트코인 폭락",
       "preview": "주식시장이 롤러코스터 장세라면, 가상화폐 시장은 어제 오늘 아예 번지점프 중입니다. 비트코인의 핵심과도 같은 암호 기술을 인공지능이 무력화할 수 있다는 우려가 나왔기 때문입니다.보도에 민경호 기자입니다.",
       "source": "SBS",
@@ -189953,20 +192949,6 @@ window.NEWS_DATA = {
       "source": "SBS",
       "date": "2026-12-04T12:32:00Z",
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878441",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/05/2026 02:44:41"
-    },
-    {
-      "title": "\"김밥 시켜줘\"…챗GPT도 뛰어든 'AI 비서'",
-      "preview": "말 한마디면 인공지능이 대신 음식을 주문하고, 또 옷까지 골라주는 AI 비서 경쟁이 달아오르고 있습니다.국내외 빅테크들이 앞다퉈 이 시장에 뛰어…",
-      "source": "SBS",
-      "date": "2026-12-04T12:32:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878459",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -192062,20 +195044,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/04/2026 19:50:51"
     },
     {
-      "title": "오픈AI 쇼크에 코스피 5%대 급락…삼전닉스도 6%대 떨어져",
-      "preview": "",
-      "source": "동아일보",
-      "date": "2026-12-04T07:40:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JTVlyay1nekdTcVBuOGoyOTFJdDQ3MlktLTY0NnMyM0NPckE2dTdtMXRQU3hXeDFodm05eUVHTXQwYjN2UTljOVJaZ29CTlpxM282ay04bFFKT3ljLWo4QU0tV0g0QjgxTXBWQ0NiV1dnUXRKRmfSAWZBVV95cUxNeWN0Y2hLZ2YxX1E4aVRjUmZQTHJVXzR0ME1hV2d2Y190SHpOTmZlQW1rVDF0SEo1S0J0eWdEVnhvNzk1S3BPanUtS0NzZGZnQWpmYWRQMFh6WTRjMG9MbkhmTTM2VEE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/04/2026 19:50:51"
-    },
-    {
       "title": "정부는 깎았는데 국회가 예산 '증액'…지역구 종교시설 챙기기",
       "preview": "",
       "source": "뉴스핌",
@@ -192087,6 +195055,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/04/2026 19:50:51"
+    },
+    {
+      "title": "오픈AI 쇼크에 코스피 5%대 급락…삼전닉스도 6%대 떨어져",
+      "preview": "",
+      "source": "동아일보",
+      "date": "2026-12-04T07:40:00Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JTVlyay1nekdTcVBuOGoyOTFJdDQ3MlktLTY0NnMyM0NPckE2dTdtMXRQU3hXeDFodm05eUVHTXQwYjN2UTljOVJaZ29CTlpxM282ay04bFFKT3ljLWo4QU0tV0g0QjgxTXBWQ0NiV1dnUXRKRmfSAWZBVV95cUxNeWN0Y2hLZ2YxX1E4aVRjUmZQTHJVXzR0ME1hV2d2Y190SHpOTmZlQW1rVDF0SEo1S0J0eWdEVnhvNzk1S3BPanUtS0NzZGZnQWpmYWRQMFh6WTRjMG9MbkhmTTM2VEE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/04/2026 19:50:51"
     },
     {
@@ -192958,20 +195940,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/04/2026 19:50:51"
     },
     {
-      "title": "[속보] 코스피, 5.01% 내린 5,241.55로 장 종료",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-12-04T06:39:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNC1fNndvSGRHU2FOaWFOSGpCaGcxWVE4Wl93R1pTQkRTcGJzdzR1dGNOc0QyZEtLWUhnaTY4cGZ4TENRY3lNYlFKYmlkMXlTNlFPYmNVZk82Q0JQQUd0ZmNZQUh6dDZOQk44YU9ydw?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/04/2026 19:50:51"
-    },
-    {
       "title": "계엄 2년, 국회 앞에 다시 켜진 '빛'",
       "preview": "",
       "source": "OhmyNews",
@@ -192991,6 +195959,20 @@ window.NEWS_DATA = {
       "source": "YTN",
       "date": "2026-12-04T06:39:00Z",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iQXBGUmhqaVdiZ3hpRHVvN295dWFjaUczTVl4MmZHdkp2ZEdfd1MtTEkzZi15LVJWTzdrX3V3QWI3eENVSlJOZEVmclZubkVlamdiZUlqWWd0SzZhVlg5YWpRRVpJOV9vVkE1QmZEVVoyVnFzQUE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/04/2026 19:50:51"
+    },
+    {
+      "title": "[속보] 코스피, 5.01% 내린 5,241.55로 장 종료",
+      "preview": "",
+      "source": "YTN",
+      "date": "2026-12-04T06:39:00Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNC1fNndvSGRHU2FOaWFOSGpCaGcxWVE4Wl93R1pTQkRTcGJzdzR1dGNOc0QyZEtLWUhnaTY4cGZ4TENRY3lNYlFKYmlkMXlTNlFPYmNVZk82Q0JQQUd0ZmNZQUh6dDZOQk44YU9ydw?oc=5",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -196347,20 +199329,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/04/2026 19:50:51"
     },
     {
-      "title": "지투지바이오, 490억 M&A 승부수…2000억대 유동성이 뒷받침",
-      "preview": "",
-      "source": "메디코파마",
-      "date": "2026-12-03T22:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPd3dLUHdUTEdEa3kxamhielBUaGNkdWRsNmtqV3diTVRMNHI2LXE5SnFod3dXOE16bzQwVUVVcjlfUlByN01zak9lWnFXemZQUWdwRGdzTEtLVDdCVnU0S2E3VC0yemJoMDFNV0pyT0FCQQ?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/04/2026 19:50:51"
-    },
-    {
       "title": "[단독] “훔친 코인의 40% 떼어주고 돈세탁”…北의 ‘검은 외화벌이’ [2026 간첩보고서⑤]",
       "preview": "",
       "source": "시사저널",
@@ -196372,6 +199340,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/04/2026 19:50:51"
+    },
+    {
+      "title": "지투지바이오, 490억 M&A 승부수…2000억대 유동성이 뒷받침",
+      "preview": "",
+      "source": "메디코파마",
+      "date": "2026-12-03T22:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPd3dLUHdUTEdEa3kxamhielBUaGNkdWRsNmtqV3diTVRMNHI2LXE5SnFod3dXOE16bzQwVUVVcjlfUlByN01zak9lWnFXemZQUWdwRGdzTEtLVDdCVnU0S2E3VC0yemJoMDFNV0pyT0FCQQ?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/04/2026 19:50:51"
     },
     {
@@ -197859,20 +200841,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/04/2026 06:14:01"
     },
     {
-      "title": "여야, 재외동포청 이전 저지 나서",
-      "preview": "",
-      "source": "인천일보",
-      "date": "2026-12-03T11:03:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrbkhwVGVacW5Kc0RiVWF5dDBfZWFTRHhnc1VXdWljMDd6WHVGZ3R1RWxrYkx3bkJnODJYckdYaE1tZUdFb0s0eDhPTVpOZjhjTkJudm84WE90c19KdXJpbFZhWFVhblZvQmR6M2NNclc?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/04/2026 06:14:01"
-    },
-    {
       "title": "코스피 등락에… 예금→펀드→예금 요동치는 ‘머니무브’",
       "preview": "",
       "source": "세계일보",
@@ -197884,6 +200852,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/04/2026 06:14:01"
+    },
+    {
+      "title": "여야, 재외동포청 이전 저지 나서",
+      "preview": "",
+      "source": "인천일보",
+      "date": "2026-12-03T11:03:00Z",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrbkhwVGVacW5Kc0RiVWF5dDBfZWFTRHhnc1VXdWljMDd6WHVGZ3R1RWxrYkx3bkJnODJYckdYaE1tZUdFb0s0eDhPTVpOZjhjTkJudm84WE90c19KdXJpbFZhWFVhblZvQmR6M2NNclc?oc=5",
+      "tab": "kpol",
+      "tabs": [
+        "kpol"
+      ],
+      "feed": "구글뉴스 · 한국 정치",
+      "feedId": "g-kpol",
       "collectedAt": "12/04/2026 06:14:01"
     },
     {
@@ -200815,20 +203797,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/04/2026 06:14:01"
     },
     {
-      "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-12-03T07:20:19Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdDg1bFpUUGFvM01HaTBLNW05X2F3Z3p0N3dEOERKYzJnRTlhLWxsdm1hbjd4STA2NlVDendDY0EwTnpwX3Q3SEY1LVl5eHN4bVF4LXZQOF8tQ0nSAWBBVV95cUxOckxHeXZ1NTJKLUU2WkM4dUJTQWdsRS1zT3BibUN4OS1FdC0waDQ1ZWdXTE5NM3JNRzlYY3I2eTZSU0EtTzVZOFBFbTNTNEVZcU1BUjJweTl0SGNydkRWN1Q?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/03/2026 20:00:14"
-    },
-    {
       "title": "[속보] 中 외교부 \"김정은 국빈 방문 종료\"",
       "preview": "",
       "source": "MBC 뉴스",
@@ -200841,6 +203809,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/03/2026 20:00:14"
+    },
+    {
+      "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
+      "preview": "",
+      "source": "연합뉴스",
+      "date": "2026-12-03T07:20:19Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdDg1bFpUUGFvM01HaTBLNW05X2F3Z3p0N3dEOERKYzJnRTlhLWxsdm1hbjd4STA2NlVDendDY0EwTnpwX3Q3SEY1LVl5eHN4bVF4LXZQOF8tQ0nSAWBBVV95cUxOckxHeXZ1NTJKLUU2WkM4dUJTQWdsRS1zT3BibUN4OS1FdC0waDQ1ZWdXTE5NM3JNRzlYY3I2eTZSU0EtTzVZOFBFbTNTNEVZcU1BUjJweTl0SGNydkRWN1Q?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
@@ -201012,11 +203994,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "국회 국민주권의 날 기념전시",
+      "title": "국회에서 열린 '12·3 국민주권의 날' 기념전시",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-03T07:13:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mWTdFY3JEU05STmRlMTh6UGJYek85b0cyZ0dyalhEdFpuOVNZTnlweWtwdGpndW1VUGhIbUNTTHBaTHVxM2JKcHNDdkpNaURJc1F1eDdOR3E4cC02?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XQXhnRXpOVTJBMVlUYUx4RjRUTVYxNnpQTnNVcW5Rd2pDTG40bml0LWNBVWdZTUdJMzdhY196RkJObzNOTUd2Um91UzdUeWYtSy1nYXZsSTVJakFw?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -201026,11 +204008,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "국회에서 열린 '12·3 국민주권의 날' 기념전시",
+      "title": "국회 국민주권의 날 기념전시",
       "preview": "",
       "source": "뉴스핌",
       "date": "2026-12-03T07:13:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XQXhnRXpOVTJBMVlUYUx4RjRUTVYxNnpQTnNVcW5Rd2pDTG40bml0LWNBVWdZTUdJMzdhY196RkJObzNOTUd2Um91UzdUeWYtSy1nYXZsSTVJakFw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mWTdFY3JEU05STmRlMTh6UGJYek85b0cyZ0dyalhEdFpuOVNZTnlweWtwdGpndW1VUGhIbUNTTHBaTHVxM2JKcHNDdkpNaURJc1F1eDdOR3E4cC02?oc=5",
       "tab": "kpol",
       "tabs": [
         "kpol"
@@ -202062,20 +205044,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "코스피, 상승폭 확대하며 장중 5천5백 돌파",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-12-03T05:42:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtaW1YZGFQMW9kNUJzSGE4RWRDM1pZNXdjZzR2LTA0VzFwTGhOM0NCbE1mcDNfejh6WW9iY29VNjN4bU15NjZZRzVzclBsSHRFeEV0Rm1Vd2VNcThCUkE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/03/2026 20:00:14"
-    },
-    {
       "title": "한글·태극기 있다고 한국산 아니다…해외 소비자가 나선 ‘진짜 K-푸드’ 지키기",
       "preview": "",
       "source": "푸드아이콘",
@@ -202088,6 +205056,20 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
       "collectedAt": "12/04/2026 06:14:01"
+    },
+    {
+      "title": "코스피, 상승폭 확대하며 장중 5천5백 돌파",
+      "preview": "",
+      "source": "YTN",
+      "date": "2026-12-03T05:42:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtaW1YZGFQMW9kNUJzSGE4RWRDM1pZNXdjZzR2LTA0VzFwTGhOM0NCbE1mcDNfejh6WW9iY29VNjN4bU15NjZZRzVzclBsSHRFeEV0Rm1Vd2VNcThCUkE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/03/2026 20:00:14"
     },
     {
       "title": "미리 계산기 두드려 보니 '돈방석'…하루 만에 18% 터졌다 [종목+]",
@@ -203392,20 +206374,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "코스피 장중 5천4백 회복...6거래일째 상승세 이어가",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-12-03T01:22:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ham1vMW5FVGQ3TVdmRm0yaHV6QVgzeDdTSXhxTUJ1UHg5dEQ0UlVDdDJWZGcxalByRi0zVVBLYXhxODBXRGlKS1hTVzhLREZEOUlZeUVpQUNNQ3lxQlE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/03/2026 20:00:14"
-    },
-    {
       "title": "\"12시 서울→부산 표 끊어줘\"…'모두의 AI'에서 대화로 예매한다",
       "preview": "이번 달 15일 시작하는 모두의 AI에서 대화형으로 KTX 승차권을 예매할 수 있게 됩니다.과학기술정보통신부와 코레일은 SK텔레콤과 카카오, K…",
       "source": "SBS",
@@ -203417,6 +206385,20 @@ window.NEWS_DATA = {
       ],
       "feed": "SBS · 경제 (미리보기 있음)",
       "feedId": "sbs-econ",
+      "collectedAt": "12/03/2026 20:00:14"
+    },
+    {
+      "title": "코스피 장중 5천4백 회복...6거래일째 상승세 이어가",
+      "preview": "",
+      "source": "YTN",
+      "date": "2026-12-03T01:22:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ham1vMW5FVGQ3TVdmRm0yaHV6QVgzeDdTSXhxTUJ1UHg5dEQ0UlVDdDJWZGcxalByRi0zVVBLYXhxODBXRGlKS1hTVzhLREZEOUlZeUVpQUNNQ3lxQlE?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
@@ -203616,20 +206598,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "[단독] 오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]",
-      "preview": "",
-      "source": "서울경제",
-      "date": "2026-12-03T00:34:40Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNVEybGpfbl9QbjhULXV2MVRVdEl4bFFxMldhTUp3TS1MbGlsMkdxaEtrdjlhZVhPSDVLTGxTVDRmZmJRZVJpbXJ4eTkwMG5xMHfSAVNBVV95cUxQbTFaWGtVV1RzX09Lb2ctaGNVS1FiRl9qSkp3aTlrVkViVm5sSGM4X2o5QjBleEVJSFplNkh4dUd0eWtfS3RGaVVjcktXWmZXN2ZTRQ?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/03/2026 20:00:14"
-    },
-    {
       "title": "해썹인증원, 케이 푸드 스마트제조 얼라이언스 운영기관 선정",
       "preview": "",
       "source": "국제뉴스",
@@ -203641,6 +206609,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
+      "collectedAt": "12/03/2026 20:00:14"
+    },
+    {
+      "title": "[단독] 오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]",
+      "preview": "",
+      "source": "서울경제",
+      "date": "2026-12-03T00:34:40Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNVEybGpfbl9QbjhULXV2MVRVdEl4bFFxMldhTUp3TS1MbGlsMkdxaEtrdjlhZVhPSDVLTGxTVDRmZmJRZVJpbXJ4eTkwMG5xMHfSAVNBVV95cUxQbTFaWGtVV1RzX09Lb2ctaGNVS1FiRl9qSkp3aTlrVkViVm5sSGM4X2o5QjBleEVJSFplNkh4dUd0eWtfS3RGaVVjcktXWmZXN2ZTRQ?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
@@ -206671,20 +209653,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 02:04:44"
     },
     {
-      "title": "미공개 M&A 정보로 200억원대 ‘꿀꺽’…상장사 임원 등에 부당이익 2배 과징금",
-      "preview": "",
-      "source": "경향신문",
-      "date": "2026-12-02T11:34:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43UU1laE9iSFk4WkEtZ0VRTFZlMkZ6QnJkNUI3clhTZG5TdHBqMWgwSnF0UEVIbE1CQ2UzajhjT0F4WldUVm9ISTgzalBtYmxMampBQWVNSFkzUdIBX0FVX3lxTE9lRFVvcHNCMVJBYWp0OEhrZzljQXd5YVRvUC1aZFZPQ2c4UHRjYWxLZVd4blZZM202R1JldWJNR3hDZklzejBuVWRUdDg0d0FESk1rRlczX3NkTEJIMGlR?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
       "title": "중국 ‘권력 심장부’ 첫 방문한 김정은…트럼프와 동급 예우",
       "preview": "",
       "source": "한겨레",
@@ -206696,6 +209664,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 세계 헤드라인",
       "feedId": "g-world",
+      "collectedAt": "12/03/2026 02:04:44"
+    },
+    {
+      "title": "미공개 M&A 정보로 200억원대 ‘꿀꺽’…상장사 임원 등에 부당이익 2배 과징금",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-02T11:34:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43UU1laE9iSFk4WkEtZ0VRTFZlMkZ6QnJkNUI3clhTZG5TdHBqMWgwSnF0UEVIbE1CQ2UzajhjT0F4WldUVm9ISTgzalBtYmxMampBQWVNSFkzUdIBX0FVX3lxTE9lRFVvcHNCMVJBYWp0OEhrZzljQXd5YVRvUC1aZFZPQ2c4UHRjYWxLZVd4blZZM202R1JldWJNR3hDZklzejBuVWRUdDg0d0FESk1rRlczX3NkTEJIMGlR?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
       "collectedAt": "12/03/2026 02:04:44"
     },
     {
@@ -206769,11 +209751,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 02:04:44"
     },
     {
-      "title": "[이슈빡] 집값 오르면 세금 폭탄…떨어지면 정부가 산다?",
+      "title": "[이슈저격] 세운4구역 개발 논란 & '재초환'은 정당한가",
       "preview": "'SBS <뉴스헌터스>'를 정확히 밝혀주시기 바랍니다. ■ <뉴스헌터스> ■ 진행 : 김종원, 윤태진 앵커&…",
       "source": "SBS",
       "date": "2026-12-02T11:16:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874835",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874837",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -206783,11 +209765,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 02:04:44"
     },
     {
-      "title": "[이슈저격] 세운4구역 개발 논란 & '재초환'은 정당한가",
+      "title": "[이슈빡] 집값 오르면 세금 폭탄…떨어지면 정부가 산다?",
       "preview": "'SBS <뉴스헌터스>'를 정확히 밝혀주시기 바랍니다. ■ <뉴스헌터스> ■ 진행 : 김종원, 윤태진 앵커&…",
       "source": "SBS",
       "date": "2026-12-02T11:16:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874837",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874835",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -207049,11 +210031,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 20:00:14"
     },
     {
-      "title": "[초점] ‘AI 급등주’ 성호전자 임원, M&A 정보 유출해 200억원대 부당이득…내부통제 구멍 By 알파경제 alphabiz",
+      "title": "미공개 M&A 정보로 200억대 부당이득…상장사·사모펀드 임원 등 11명 적발 By 인포스탁데일리",
       "preview": "",
       "source": "Investing.com 한국어",
       "date": "2026-12-02T10:07:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LREVSOElWeEZST1Q4YWNSNGVGbmloQ3dlN3h3c3lBWUxFTUJaUmNtMkstLURmeFk2eUEyallKanRVUW1YS282X2E0c25kZ3ZFcTNJSXhEM19DSjZidndDdUFlUE9SaDdlVTRHWjVvWDI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbFQ2bE5Ka1dOMDEwdVRxbFFZd2UxaVVxc3p1TW5tc2RSdmxyT2N0em5IeFhpUlNjZjYtS05kOVZrcWdYUmtXN2UtQ1NQR0Q0QmFCMUJ3VEI0blN2QXUtUUpsYkJJVTRhWlhqS1g3c2g?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -207063,11 +210045,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/03/2026 02:04:44"
     },
     {
-      "title": "미공개 M&A 정보로 200억대 부당이득…상장사·사모펀드 임원 등 11명 적발 By 인포스탁데일리",
+      "title": "[초점] ‘AI 급등주’ 성호전자 임원, M&A 정보 유출해 200억원대 부당이득…내부통제 구멍 By 알파경제 alphabiz",
       "preview": "",
       "source": "Investing.com 한국어",
       "date": "2026-12-02T10:07:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbFQ2bE5Ka1dOMDEwdVRxbFFZd2UxaVVxc3p1TW5tc2RSdmxyT2N0em5IeFhpUlNjZjYtS05kOVZrcWdYUmtXN2UtQ1NQR0Q0QmFCMUJ3VEI0blN2QXUtUUpsYkJJVTRhWlhqS1g3c2g?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LREVSOElWeEZST1Q4YWNSNGVGbmloQ3dlN3h3c3lBWUxFTUJaUmNtMkstLURmeFk2eUEyallKanRVUW1YS282X2E0c25kZ3ZFcTNJSXhEM19DSjZidndDdUFlUE9SaDdlVTRHWjVvWDI?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212080,20 +215062,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
-      "preview": "▲ 서울 성북구 일대 아파트정부가 '집값 띄우기' 등 부동산 시장 교란 행위를 근절하기 위해 전국 미등기 아파트 거래 …",
-      "source": "SBS",
-      "date": "2026-12-02T02:44:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873866",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
       "title": "국회 과방위, ‘KBS 보유자산활용법’ 여야 합의 처리",
       "preview": "",
       "source": "KBS 뉴스",
@@ -212105,6 +215073,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 정치",
       "feedId": "g-kpol",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "'집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+      "preview": "▲ 서울 성북구 일대 아파트정부가 '집값 띄우기' 등 부동산 시장 교란 행위를 근절하기 위해 전국 미등기 아파트 거래 …",
+      "source": "SBS",
+      "date": "2026-12-02T02:44:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873866",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
@@ -212822,11 +215804,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "M&A 미공개정보로 200억대 부당이득…합동대응단, 11명 수사",
+      "title": "미공개 M&A 정보로 200억 '꿀꺽'…상장사·PEF 임원 등 11명 적발",
       "preview": "",
-      "source": "조세일보",
+      "source": "아시아경제",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nN042MHFXMzB0M2hlSU82dHNWSHlxVk15LWl1V2F4WXZ5ZWFSVHl1UFFlTFpsVjFjeVRYaU1OMTJCQjBmeUNHaFBwX2tka3pNWndMZ3dCOVJ3THM5TWU2aEdIVEptcVFpTnBxVjV2dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9veHFKcFctTmdWNEpSeFhYUUYtN2xnRW9Xd2Q1T2ZhT19oQ3FocEVIYlJxYjRhdk9fYjdDV0wzbURxZjZFU2xRT1JDSGNRUVZWZVNiZHN4REVzc3Awc2hBRQ?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212836,11 +215818,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "M&A 정보 빼돌려 200억 꿀꺽…상장사·PEF 운용사 임원들 딱 걸렸다",
+      "title": "미공개 M&A 정보로 200억대 부당이득···상장사·PEF 임원 등 11명 적발",
       "preview": "",
-      "source": "머니투데이",
+      "source": "서울파이낸스",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Sdm9tOG55NVI4bjFCcURUZmRjcF9xcGFWUlk5eW13S1pCcTQyaEN0b1JsV0FOelpqTDk4TDRMcTU3cjRCRktLTUJGSzUxWXN4OGYyRG1MaUJxTU91QWQ2SG9rNE5sSng30gFuQVVfeXFMTWlVeVhSNGpPS1lNOFphS3J0MTlUbkRITVZzTUlxNnJwNkhucEI5c1N5dlFxZEpTcmZ2SjVLZ3U1ekQ0OEFjWERwVUxZMGY5V0NOLTZjZWd6blBScFM5X3VBczE0MUJxQTVrcFFVR3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPc0tYTjFaV2xaNktwaGMteERRTmFuNG1CMlJrY1ZQOEowbnUxUkUzZlo0ODJERFc2TjdtM1k0OHdIalJMT092OEQ5dnljV1VhRXM5a21vTm1lYjk3M0ZsSnR0YXRLSVFtbEE?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212850,67 +215832,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "미공개 M&A 정보로 주식 사고팔아…200억 부당이득 11명 적발",
+      "title": "미공개 M&A 정보로 200억대 부당이득…상장사·PEF 임원 적발",
       "preview": "",
-      "source": "BBS불교방송",
+      "source": "뉴스1",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91bWpKQklpUHVhcVZNQ1JNSENYcE1yVHFFc0o1U0VCSmRaWnFSX0Rwci1talBobldXTjVLMzNTT3lXbkY3Tjh6VW02c2RYNUFqamh0c2YwWDhLS3Vva0YyZEVoYWFuUEw5V3lB?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "'미공개 M&A 정보'로 수백억 꿀꺽…가족·지인까지 챙긴 상장사·사모펀드 임원 적발",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcTdJRS1SdnluX2VKWlJ3MDdzUjZVTUhwNUNvLWNzbFRMNFNJTU1hSVRPWnE1cERYUWk0aUdvRy1PMmRIV1dKZzFJSlhLNHZfdkxVcVRoVTBmV0ZPUHpaVNIBeEFVX3lxTFBkTy0zUFE5VnUzM2tocE5xOHdRU3VTQ0hYS0J4X0hXdXN2M3phMmxtVS1YU0JKV29pWnIwcUJtWGFaSXpnbW9ZZEQwRmJJcVl2cmpnRlEtVzJCNWkxSWFQaVM0THRfZ2hjdzVvY2ktbHFaTW9ndnBxUw?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "미공개 M&A 정보로 200억원대 부당이득…상장사·PEF 임원 등 11명 적발",
-      "preview": "",
-      "source": "전자신문",
-      "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16TzdUOHZBR0swYTZCMjJxcnJpdU1pMTdGd2JCcDJXLUpweElwa0I4RG5YUnAzcGFELWl2R0tCUFZVVlNoc0puZkhRUXB1UQ?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "미공개 M&A 정보로 200억대 부당이득…임원 등 11명 적발",
-      "preview": "",
-      "source": "ESG경제",
-      "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhOTQ5cnRybXVUYXg4UlROMDY5NEtFMEpva19VVFpJWEVsNno0RWlPTHBkZk13Rjk3Q2FRRnhRU09tU0U2SENYOXdPRlYxN292bFVNN1RxZnV0UVVOV0xoTG9lcEFPQmdtSElWeA?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "미공개 M&A 정보로 200억 부당이득…합동대응단, 계좌 지급정지",
-      "preview": "",
-      "source": "뉴스웍스",
-      "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YaXg3cFFPTEVhU29VaUc2Z1h4TXNQUUQ5UmdzeGd6TEtoNnlia0pBaGtqb0R3aXNVYUR0S3l5bWxZRVVuYzhfR0dfbzB1MER5d19PbFVPQjJGRG12S2xjSklmWHd5R0hDdHNVNl9yd9IBc0FVX3lxTE5kTWM5RU1UTG1OQW9GbnBybjMxYmE2TkxBNDlDVGdVSW1oYXo1UHJyd0VqSFFKeHFkRWNwZTVxeGxhSTJPcE1RRFdOVUJRLUdJUTM2TmNFak9Ma0VEa0w4QWlWZDNhODN2ck80MUJMYWR4dDA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UWGQtNzFrWDFlNVF4eU9SM284ZlBpdng5UkhMdGFPaXd2SktXTXpDbldJM3hVUXMwTTdOWEFFd044eTk1dGs4S000WklXcVZxeWJ5OUVzcmhHQlB3ZUpn?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212935,11 +215861,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "미공개 M&A 정보로 200억대 부당이득…상장사·PEF 임원 적발",
+      "title": "미공개 M&A 정보로 200억 부당이득…합동대응단, 계좌 지급정지",
       "preview": "",
-      "source": "뉴스1",
+      "source": "뉴스웍스",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UWGQtNzFrWDFlNVF4eU9SM284ZlBpdng5UkhMdGFPaXd2SktXTXpDbldJM3hVUXMwTTdOWEFFd044eTk1dGs4S000WklXcVZxeWJ5OUVzcmhHQlB3ZUpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YaXg3cFFPTEVhU29VaUc2Z1h4TXNQUUQ5UmdzeGd6TEtoNnlia0pBaGtqb0R3aXNVYUR0S3l5bWxZRVVuYzhfR0dfbzB1MER5d19PbFVPQjJGRG12S2xjSklmWHd5R0hDdHNVNl9yd9IBc0FVX3lxTE5kTWM5RU1UTG1OQW9GbnBybjMxYmE2TkxBNDlDVGdVSW1oYXo1UHJyd0VqSFFKeHFkRWNwZTVxeGxhSTJPcE1RRFdOVUJRLUdJUTM2TmNFak9Ma0VEa0w4QWlWZDNhODN2ck80MUJMYWR4dDA?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212949,11 +215875,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "미공개 M&A 정보로 200억대 부당이득···상장사·PEF 임원 등 11명 적발",
+      "title": "M&A 정보 빼돌려 200억 꿀꺽…상장사·PEF 운용사 임원들 딱 걸렸다",
       "preview": "",
-      "source": "서울파이낸스",
+      "source": "머니투데이",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPc0tYTjFaV2xaNktwaGMteERRTmFuNG1CMlJrY1ZQOEowbnUxUkUzZlo0ODJERFc2TjdtM1k0OHdIalJMT092OEQ5dnljV1VhRXM5a21vTm1lYjk3M0ZsSnR0YXRLSVFtbEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Sdm9tOG55NVI4bjFCcURUZmRjcF9xcGFWUlk5eW13S1pCcTQyaEN0b1JsV0FOelpqTDk4TDRMcTU3cjRCRktLTUJGSzUxWXN4OGYyRG1MaUJxTU91QWQ2SG9rNE5sSng30gFuQVVfeXFMTWlVeVhSNGpPS1lNOFphS3J0MTlUbkRITVZzTUlxNnJwNkhucEI5c1N5dlFxZEpTcmZ2SjVLZ3U1ekQ0OEFjWERwVUxZMGY5V0NOLTZjZWd6blBScFM5X3VBczE0MUJxQTVrcFFVR3c?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -212963,11 +215889,67 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "미공개 M&A 정보로 200억 '꿀꺽'…상장사·PEF 임원 등 11명 적발",
+      "title": "미공개 M&A 정보로 200억원대 부당이득…상장사·PEF 임원 등 11명 적발",
       "preview": "",
-      "source": "아시아경제",
+      "source": "전자신문",
       "date": "2026-12-02T02:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9veHFKcFctTmdWNEpSeFhYUUYtN2xnRW9Xd2Q1T2ZhT19oQ3FocEVIYlJxYjRhdk9fYjdDV0wzbURxZjZFU2xRT1JDSGNRUVZWZVNiZHN4REVzc3Awc2hBRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16TzdUOHZBR0swYTZCMjJxcnJpdU1pMTdGd2JCcDJXLUpweElwa0I4RG5YUnAzcGFELWl2R0tCUFZVVlNoc0puZkhRUXB1UQ?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "'미공개 M&A 정보'로 수백억 꿀꺽…가족·지인까지 챙긴 상장사·사모펀드 임원 적발",
+      "preview": "",
+      "source": "뉴시스",
+      "date": "2026-12-02T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcTdJRS1SdnluX2VKWlJ3MDdzUjZVTUhwNUNvLWNzbFRMNFNJTU1hSVRPWnE1cERYUWk0aUdvRy1PMmRIV1dKZzFJSlhLNHZfdkxVcVRoVTBmV0ZPUHpaVNIBeEFVX3lxTFBkTy0zUFE5VnUzM2tocE5xOHdRU3VTQ0hYS0J4X0hXdXN2M3phMmxtVS1YU0JKV29pWnIwcUJtWGFaSXpnbW9ZZEQwRmJJcVl2cmpnRlEtVzJCNWkxSWFQaVM0THRfZ2hjdzVvY2ktbHFaTW9ndnBxUw?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "미공개 M&A 정보로 주식 사고팔아…200억 부당이득 11명 적발",
+      "preview": "",
+      "source": "BBS불교방송",
+      "date": "2026-12-02T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91bWpKQklpUHVhcVZNQ1JNSENYcE1yVHFFc0o1U0VCSmRaWnFSX0Rwci1talBobldXTjVLMzNTT3lXbkY3Tjh6VW02c2RYNUFqamh0c2YwWDhLS3Vva0YyZEVoYWFuUEw5V3lB?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "M&A 미공개정보로 200억대 부당이득…합동대응단, 11명 수사",
+      "preview": "",
+      "source": "조세일보",
+      "date": "2026-12-02T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nN042MHFXMzB0M2hlSU82dHNWSHlxVk15LWl1V2F4WXZ5ZWFSVHl1UFFlTFpsVjFjeVRYaU1OMTJCQjBmeUNHaFBwX2tka3pNWndMZ3dCOVJ3THM5TWU2aEdIVEptcVFpTnBxVjV2dw?oc=5",
+      "tab": "ma",
+      "tabs": [
+        "ma"
+      ],
+      "feed": "구글뉴스 · M&A",
+      "feedId": "g-ma",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "미공개 M&A 정보로 200억대 부당이득…임원 등 11명 적발",
+      "preview": "",
+      "source": "ESG경제",
+      "date": "2026-12-02T02:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhOTQ5cnRybXVUYXg4UlROMDY5NEtFMEpva19VVFpJWEVsNno0RWlPTHBkZk13Rjk3Q2FRRnhRU09tU0U2SENYOXdPRlYxN292bFVNN1RxZnV0UVVOV0xoTG9lcEFPQmdtSElWeA?oc=5",
       "tab": "ma",
       "tabs": [
         "ma"
@@ -214520,20 +217502,6 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "[단독] \"변기 바꿔줘\" 괴롭힘 인정 후…더 망가진 DL직원",
-      "preview": "DL그룹 이해욱 회장의 갑질 논란이 불거진 뒤, 추가 제보가 잇따르고 있습니다. 상사 집에 들여놓을 가구를 직원 사비로 사게 하고, 암기 시험을…",
-      "source": "SBS",
-      "date": "2026-12-02T00:12:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872739",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
       "title": "코스피, 2.7% 급등하며 5,400선 돌파…외국인 순매수",
       "preview": "",
       "source": "연합인포맥스",
@@ -214545,6 +217513,20 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · 한국 경제",
       "feedId": "g-kecon",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "[단독] \"변기 바꿔줘\" 괴롭힘 인정 후…더 망가진 DL직원",
+      "preview": "DL그룹 이해욱 회장의 갑질 논란이 불거진 뒤, 추가 제보가 잇따르고 있습니다. 상사 집에 들여놓을 가구를 직원 사비로 사게 하고, 암기 시험을…",
+      "source": "SBS",
+      "date": "2026-12-02T00:12:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872739",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
@@ -215108,6 +218090,20 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
+      "title": "\"수출했으면 더 벌었다\" 불만…법적 대응 고심",
+      "preview": "정부의 보전 규모에 정유업계는 당혹스럽다는 반응입니다. 정부의 압박이 이어지는 상황에서, 법적 대응 가능성까지 조심스럽게 거론되고 있습니다.홍영…",
+      "source": "SBS",
+      "date": "2026-12-01T23:13:00Z",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872750",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "SBS · 경제 (미리보기 있음)",
+      "feedId": "sbs-econ",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
       "title": "최고가격제 첫 정산…정유사 주장 4분의 1만 인정",
       "preview": "중동전쟁 이후 정부가 기름값에 상한선을 긋고, 정유사가 손해 본 부분은 나중에 메워주기로 했었죠. 그 첫 석 달 치를 얼마를 줄지 정부 발표가 …",
       "source": "SBS",
@@ -215127,20 +218123,6 @@ window.NEWS_DATA = {
       "source": "SBS",
       "date": "2026-12-01T23:13:00Z",
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872752",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "\"수출했으면 더 벌었다\" 불만…법적 대응 고심",
-      "preview": "정부의 보전 규모에 정유업계는 당혹스럽다는 반응입니다. 정부의 압박이 이어지는 상황에서, 법적 대응 가능성까지 조심스럽게 거론되고 있습니다.홍영…",
-      "source": "SBS",
-      "date": "2026-12-01T23:13:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872750",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -215668,6 +218650,34 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
+      "title": "근로자 임금 20배 올렸더니 쌀값 5.5배, 환율 7배…북한에 무슨 일이?",
+      "preview": "",
+      "source": "경향신문",
+      "date": "2026-12-01T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYTBRYURRT3F3UTdWaWZUVFo3U3hkV1VlODZSbWlmMXh4clBsY2ZjbE9aQkhvdUZmUFFRTmptWDVaY19kTnd1V0xScWR0ZGoyMTYzdml6MkF3Z9IBX0FVX3lxTE5rdFdLb2ppNXFWWWZXOTN6MlNYQ2VXdVk2U0ZsNW1RQ09NSFJ6LXRKclc4d2FJbENXRFVaUDVTYTl0clBFN2ZlRjVaVGs4dWJBcXF1R185d0tFVFdoQzRz?oc=5",
+      "tab": "kecon",
+      "tabs": [
+        "kecon"
+      ],
+      "feed": "구글뉴스 · 한국 경제",
+      "feedId": "g-kecon",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
+      "title": "K-푸드 열풍 타고 K-전시회 해외 공략 … 코트라, ‘서울푸드 인 방콕’ 역대 최대 규모 개",
+      "preview": "",
+      "source": "워크투데이",
+      "date": "2026-12-01T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEc2xzaV9nSHpWdXE3Q21JMV9LdGdrb0xxZnhucWpJbFljeXBGM0o4UXpRZGtlWTJMUXZhMURlanZwbVdMYzFHQ3oyRENsSVRqT1QzdEQxLXdzQUl6aWRLeVBGNHVJbEY1TjVORw?oc=5",
+      "tab": "kfood",
+      "tabs": [
+        "kfood"
+      ],
+      "feed": "구글뉴스 · K-푸드",
+      "feedId": "g-kfood",
+      "collectedAt": "12/02/2026 15:35:36"
+    },
+    {
       "title": "K-푸드 기업 142곳 태국 집결…아세안 바이어 400곳과 수출 상담",
       "preview": "",
       "source": "데일리안",
@@ -215693,34 +218703,6 @@ window.NEWS_DATA = {
       ],
       "feed": "구글뉴스 · M&A",
       "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "K-푸드 열풍 타고 K-전시회 해외 공략 … 코트라, ‘서울푸드 인 방콕’ 역대 최대 규모 개",
-      "preview": "",
-      "source": "워크투데이",
-      "date": "2026-12-01T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEc2xzaV9nSHpWdXE3Q21JMV9LdGdrb0xxZnhucWpJbFljeXBGM0o4UXpRZGtlWTJMUXZhMURlanZwbVdMYzFHQ3oyRENsSVRqT1QzdEQxLXdzQUl6aWRLeVBGNHVJbEY1TjVORw?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "근로자 임금 20배 올렸더니 쌀값 5.5배, 환율 7배…북한에 무슨 일이?",
-      "preview": "",
-      "source": "경향신문",
-      "date": "2026-12-01T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYTBRYURRT3F3UTdWaWZUVFo3U3hkV1VlODZSbWlmMXh4clBsY2ZjbE9aQkhvdUZmUFFRTmptWDVaY19kTnd1V0xScWR0ZGoyMTYzdml6MkF3Z9IBX0FVX3lxTE5rdFdLb2ppNXFWWWZXOTN6MlNYQ2VXdVk2U0ZsNW1RQ09NSFJ6LXRKclc4d2FJbENXRFVaUDVTYTl0clBFN2ZlRjVaVGs4dWJBcXF1R185d0tFVFdoQzRz?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
@@ -218511,11 +221493,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/02/2026 15:35:36"
     },
     {
-      "title": "5G 무제한에 덜 쓰면 포인트로…KT, 디지털 통신 브랜드 냅냅 출시",
-      "preview": "▲ 박현진 KT 부사장이 1일 서울 용산구 카페 흙에서 열린 KT 신규 서비스 'napnap' 출시 기자간담회에서 인사…",
+      "title": "'모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
+      "preview": "▲ 배경훈 부총리 겸 과학기술정보통신부 장관이 11월 25일 서울 중구 로얄호텔에서 열린 '제3차 과학기술 인공지능 미래전략회…",
       "source": "SBS",
       "date": "2026-12-01T04:56:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872005",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871995",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -218525,11 +221507,11 @@ window.NEWS_DATA = {
       "collectedAt": "12/01/2026 19:15:44"
     },
     {
-      "title": "'모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
-      "preview": "▲ 배경훈 부총리 겸 과학기술정보통신부 장관이 11월 25일 서울 중구 로얄호텔에서 열린 '제3차 과학기술 인공지능 미래전략회…",
+      "title": "5G 무제한에 덜 쓰면 포인트로…KT, 디지털 통신 브랜드 냅냅 출시",
+      "preview": "▲ 박현진 KT 부사장이 1일 서울 용산구 카페 흙에서 열린 KT 신규 서비스 'napnap' 출시 기자간담회에서 인사…",
       "source": "SBS",
       "date": "2026-12-01T04:56:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871995",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872005",
       "tab": "kecon",
       "tabs": [
         "kecon"
@@ -218677,1406 +221659,6 @@ window.NEWS_DATA = {
       "feed": "구글뉴스 · K-푸드",
       "feedId": "g-kfood",
       "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "김민석 \"반도체 초과세수에 국민적 기여 존재…충분히 토론\"",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:53:56Z",
-      "link": "https://www.hankyung.com/article/202612011297i",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "\"엄마 만나고 싶어서\"…日 여대생 선로로 민 20대 중국인",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:50:53Z",
-      "link": "https://www.hankyung.com/article/202612011290i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\"",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:47:29Z",
-      "link": "https://www.hankyung.com/article/2026120112887",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "엑스코, 국내 넘어 글로벌 무대로…방콕서 K-푸드 수출길 연다",
-      "preview": "",
-      "source": "아이뉴스24",
-      "date": "2026-12-01T01:47:21Z",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xdkp6S09oQ2ZLcl9RSzNBaWwtUjRVY0lQa3lndFdVS1NfVTFGek1kMUhCUWFDT2x0dEZmbllKZUFtTVdTRFlHNnpGVQ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "강릉시, 초당 K-푸드로드 '모처럼, 초당' 성료",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-12-01T01:44:30Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LVTZDZkYzTk94d0pqYjVlY1F4cnN2VG9hSEpERzg0MWpkWXNSRWV1bFpnZmwxalBaMkVWUU9FYXE1cTh0bTFSZXdKbF9BMFIxWjdIWXZXSmR1dFE?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "인수합병 후폭풍 맞은 소노트리니티그룹, `닷새간 추모 자제령`에 조직문화 진통",
-      "preview": "",
-      "source": "미디어이슈",
-      "date": "2026-12-01T01:37:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14Y2dLRlY5TEQ4aTBiNkUzU2VBc2tJZVdnRDRjaGRDUGNFbmJLeEotbHJMcUFRMS0zUVowbjQ3d0x3alZfcE1Jdg?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "씨케이솔루션, 52%대 과반 지배력 묶어두고 유통 주식 한계 시험대 오른다",
-      "preview": "",
-      "source": "한국M&A경제신문",
-      "date": "2026-12-01T01:37:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aR3FJd2YwdFpDbjNPTVJnUG96T195Q29zM01FTmt1SVctYmF3cEY2dDl5NlBWUW5wOGNRelhKSnlDM1NSRHl2UVZnTEp5cFBfNWotdHZ6N2ZLckE2NFhFLXl0TmlvMllzWlE?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "국내 기업 82.1% \"내년 수출 올해보다 증가\"",
-      "preview": "국내 기업 10곳 중 8곳은 내년 수출이 올해보다 늘어날 것으로 내다봤습니다.한국경제인협회가 10대 수출 주력 업종의 매출 상위 천대 기업을 조…",
-      "source": "SBS",
-      "date": "2026-12-01T01:35:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871370",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "코스피, 2% 가까이 오르다가 탄력 둔화…보합권서 등락",
-      "preview": "▲ 1일 서울 중구 하나은행 딜링룸 현황판에 코스피와 코스닥 지수가 표시되고 있다.코스피가 장 초반 2% 가까이 올랐다가 상승 폭이 …",
-      "source": "SBS",
-      "date": "2026-12-01T01:34:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871415",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "'K자형 성장' 양극화 심화…대기업 실적 크게 늘었지만",
-      "preview": "최근 2년 사이 대기업 실적이 크게 늘었지만, 과실이 반도체와 조선, 방산 등 일부 업종에 쏠리는 K자형 성장이 심화한 것으로 나타났습니다.리더…",
-      "source": "SBS",
-      "date": "2026-12-01T01:27:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871369",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "DL 이해욱 '오너 갑질' 노동부 조사 착수…'오너 리스크' 현실화되나",
-      "preview": "금요일 한밤중에 직원 수백 명을 회사로 불러낸 이해욱 DL그룹 회장에 대해서 노동당국이 조사에 나섰습니다. 지주사 주가도 8% 폭락하는 등 이른바 '오너 리스크'가 현실화되고 있습니다.엄민재 기자입니다.",
-      "source": "SBS",
-      "date": "2026-12-01T01:22:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871368",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "경북 식재료에 세계 입맛 홀린다...대경대, K-푸드 세계화 도전",
-      "preview": "",
-      "source": "한국일보",
-      "date": "2026-12-01T01:20:00Z",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalRCVU43blBlemRFSWlCWjZRTDFTNXJaNnp5X29tbFZ5S0p6R2owQ1pObEt3QlV0dWNIZFlTV09pWm1OSFBJRFBkdWV5SjdsVnVXdzFTcmhsMVRPTl9xeU5VM1hNbGg3UThBRENCblBHWmPSAXNBVV95cUxQZ2pUQlVON25QZXpkRUlpQlo2UUwxUzVyWjZ6eV9vbWxWeUtKekdqMENaTmxLd0JVdHVjSGRZU1dPaVptTkhQSURQZHVleUo3bFZ1V3cxU3JobDFUT05fcXlOVTNYTWxoN1E4QURDQm5QR1pj?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "[속보] 李대통령 \"흉악범 영구격리 '가석방 없는 무기형' 신속 추진\"",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:13:28Z",
-      "link": "https://www.hankyung.com/article/2026120111317",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "[K-Food 세계화] 인도 뉴델리 ‘K-푸드 유니버스’ 8만3천 인파…채식·현지 식문화 맞춤 전략 관건",
-      "preview": "",
-      "source": "비즈중앙",
-      "date": "2026-12-01T01:10:07Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZEpPbFNXZUVrVW9vZVc0WVRGLUZjcXpzcXQ0NmhZX1JmeEh1NFlhX1hkWnlTcExlTTl3cjJXV2RNUmNwVm1aSzFTNTFzUHA4Yko0TkdSQWE5bmpONzhSYmdCOTNxV1RHR0swVzNkOW4?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "'세계 1위 항암제' 뛰어넘었다…'92% 폭등' 주가 치솟은 회사",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:07:47Z",
-      "link": "https://www.hankyung.com/article/202612011074i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "스페이스X에 AI 데이터센터 전력 공급하나…블룸에너지 18% 급등",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T01:05:56Z",
-      "link": "https://www.hankyung.com/article/202612011073i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "LA 부터 멕시코까지 '연쇄 강진'...심상찮은 '불의 고리' 움직임 [자막뉴스]",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-12-01T01:04:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tTkZCbmFyMGJaRVBudGxqRzM4TnpCM1B2RWpCaWNVWThvclhLRTRZeEFPTnVTTzBycjlxdE9TQVZWRUJlTlNLOFRMXzhQSk9RWWxfcHFtNEZsN3NNZXc?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-      "preview": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
-      "source": "BBC",
-      "date": "2026-12-01T00:57:54Z",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "강릉 초당 K-푸드로드 ‘모처럼, 초당’ 성료",
-      "preview": "",
-      "source": "코리아투데이뉴스",
-      "date": "2026-12-01T00:57:50Z",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rWVhFdTc0WWliWWFqS0ZJRDdydHhKeGhESG9zX2VrbHpnaHJlcVJ3NUlNY1U2T09mX1F2N2VSaVVja3ZOUkRn?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "농식품부, 제2의 라면 발굴 나선다…내년 K-푸드 수출 지원 3배 확대",
-      "preview": "",
-      "source": "파이낸셜신문",
-      "date": "2026-12-01T00:53:06Z",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rOUx0RF84a2hpN2doLTR4dkNpaWtMeEtzRVQ3bExDWGlzNHNBS3pOT3VYU3JoU3B0bXpGc0xMVmxyamFuVE1BZ2xVb1JDNjlRdkxhMW81ZzZpQjJoS3FRbzF1QXpfdXVrYVpn?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "'이젠 주식도 금도 무섭다'…개미 '7경 뭉칫돈' 싸들고 간 곳 [차이나 워치]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-12-01T00:49:01Z",
-      "link": "https://www.hankyung.com/article/202611297387i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "11월 수출 1천216억 달러 사상 최대…올해 1조 518억 달러",
-      "preview": "▲ 부산항 수출입 현장우리나라의 11월 수출액이 1,200억 달러를 돌파하며 사상 최대치를 기록했습니다.산업통상부는 11월 수출액이 …",
-      "source": "SBS",
-      "date": "2026-12-01T00:48:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871362",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-      "preview": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "source": "BBC",
-      "date": "2026-12-01T00:40:19Z",
-      "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "강릉 초당 K-푸드로드 폐막…13개 프로그램 운영",
-      "preview": "",
-      "source": "뉴스티앤티",
-      "date": "2026-12-01T00:39:32Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vT2ZPdlBZaTJZaURVZlNkTUY1U1pnMkdJVlZuZnV1MmotVkczREZPV3BnbDVaakI4Ny03VlhBZFB5dGpjS0dfSjVzY2hmcWhKbTVZWHJEdFpISzZrVmVhNW9lSExQa1JFWUE?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "폴란드 \"러시아, 발트 3국 공격 시 즉각 파병\" 경고",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-12-01T00:38:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14SGg3WG9hdUs5Z2U0RlFZQ0FLcEhVTDFQVHRZOF84LWxSbmZxSkZTam4xdkJ3ajlGNmx3WlRhSlViaUtfRjJTMUk0ZUZuelI1eEtTSXBzSlJDTjRWRXRwWEVUVjBzNTg?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "[카카오, 잃어버린 3년]② M&A에 못 쓴 1930억…AI 인수전 뛰어들까",
-      "preview": "",
-      "source": "디지털데일리",
-      "date": "2026-12-01T00:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YUGVEb1d3d2JNNV9mMV9DSnlmVjFxV3RSamVqNlF1bmxzQ0NnWEIzR3k0bTBNVmlwZklJZ01iR05wR2NJeU9rTC00ZW1zOFFNbmw0NERhbDRLRjFSZ0d0WVZIVnI?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "美가계 금융자산 40% 이상이 주식…증시 충격에 취약",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T23:57:58Z",
-      "link": "https://www.hankyung.com/article/202612010689i",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "K-푸드+, 확산되는 성공 방정식",
-      "preview": "",
-      "source": "일요시사",
-      "date": "2026-11-30T23:50:17Z",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54aW5VUExTR042NDlVekZyMm5WM1JmTEZzNmZUQ1ZuOXowdHpOOERMSElTT0hNY0NQakJVeTBTVW5BRkFGSlZuWHV2MXYtZEhZcEhpWVdCUFVPXzFKdmdYSTJEMzQ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "집값 폭등에 성난 민심…스페인 좌파 무너뜨린 민생난",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T23:32:01Z",
-      "link": "https://www.hankyung.com/article/202612010621H",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "한국경제 · 국제",
-      "feedId": "hk-intl",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "대경대, ‘2026 Go Global Festival’ 개최…경북 K-푸드 세계화 앞장",
-      "preview": "",
-      "source": "헤럴드경제",
-      "date": "2026-11-30T23:15:21Z",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZkJfcVo5NUxfUzdQMW90c2tLYl93ZXYwcWNhZUU0Vks0bHJfcnVfZmpiSWo1UzJlZDhoOHU5b3FTSzJHRXpWVE5tQVBpcDd2QWlrRzJ3?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "가족까지 지역구로 옮겼던 한준호…선거 끝나자 다시 돌아갔다",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T22:59:56Z",
-      "link": "https://www.hankyung.com/article/202612010493H",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "preview": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "source": "BBC",
-      "date": "2026-11-30T22:03:24Z",
-      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "예산안 법정시한 하루 앞으로…여야, 162조 미래대응기금 놓고 평행선",
-      "preview": "",
-      "source": "뉴시안",
-      "date": "2026-11-30T21:44:06Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82SmE0d0MwNmF1WDMxOFlpT0FOWkxvRkJpWjVzV1g1bXlyVlN5bHZ5NXZhdlFEV0dfU21FTXhNVldZVDVaWVVhUVkxRENvYmRZNEJJdloyMTZsQkRaU2EtX29ncF9vRDRnUHM3bQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "젠슨 황 청문회, 질문은 4명만…정보위는 뺐다",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:43:10Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fcW85UWFiUVNlWEJpSkgwRzdKZ1ZudW8yb2JfQmtkVnB2YTFzQmJ2bElZcWdmZ3Vyc203QUVrTGRNZUwyN1FJMW1aZU5WZV9HU3ZSUnJxa0IzQQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "예산안 처리 시한 D-1…여야, ‘미래대응기금’ 접점 찾나?",
-      "preview": "",
-      "source": "KBS 뉴스",
-      "date": "2026-11-30T21:42:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ybnVVcWR6NWREdnI3aHU1aTJFMXdpZDhyWkdrRGdKWWEzVWVRLVpkRkZrWWs2ZGNEY3hsUlJlSHI1bzZNTldkSUphb0dPdUNUamhjSHRVcEk0cE5STHJwWWlHZnM0Zw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "\"증시안정펀드 확대\"…코스피 훈풍 이어지나",
-      "preview": "정부가 증권시장 안정펀드를 기존 10조 원 수준에서 더 늘리겠다고 밝혔습니다. 이재명 대통령이 기존 규모로는 한계가 있다는 취지의 발언을 내놓은 뒤 이뤄진 추가 조치인데, 기대감 속에 코스피는 6% 넘게 급등했습니다.민경호 기자입니다.",
-      "source": "SBS 뉴스",
-      "date": "2026-11-30T21:41:21Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02ZDNBQzdmSml4TVljOHVzR21BdEpDaU9qRWZzallHcW1ZSDlWWEJrUkNUcExxRzQxa0hmRWVDYTh6SG1NdmE0VFZPWFFueU1vOWZDeVM5SlNkamtpbFI4Y2hIcklERG55S2c?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "모건스탠리, 내년 코스피 충격 전망...목표치 9000→7000 하향",
-      "preview": "",
-      "source": "조세금융신문",
-      "date": "2026-11-30T21:39:41Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUNHVZbzhMaTM1ZGJCTEl3eURLTjJhbTE1cldBVGloRzF4WmRPSHZOQzNSbF8tTFUxcG56blZNTWlQZEVmdlpuQVNuRHlNQ3dLbmxMMXFEY2MzRGk4VE9EOA?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "젠슨 황 美하원 비공개 청문회서 정보위 빠진다… 여야 “진실 규명” 공방",
-      "preview": "",
-      "source": "Chosunbiz",
-      "date": "2026-11-30T21:39:00Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHFzMm9TU3hoZWR5c1lHTjBmREVIbDlrd0loODRyMF91QzRDQXg1ZHl4MHozTWJqMnBZeDJvNGozeU9sNU1OVzAwWmdGRktpVEYzWi1FVWQxeXlFQ0lSbmwyQUxFdmwwcElucTl0dHdwbWNJUGxMV0Ffd0hHRV9mNmN1ZXl0NFhaTm0ycUJueTdYWVZqNVpXYW9sYjNCd9IBsgFBVV95cUxOdzhwcXA4Wkpwc2JoV09hNkVreGNpTzlXME1UQW5lTFFibTdsTHBKS1JDNVp1YTRMZGpOSlpDcTA1Q0dua3FrbVZKdWNNbDBPNEV4b0ROSmdwanNnX1k0U0RCTWtweTdGVUs0NGV1cDI4YzBtcWtwVDVndTJIaGJNX21BMVBmX214MjBFNDVvdnJKLVBnT1BjLTMxSW45clhodmNBdFd1VTI2d0FsdmJUN09B?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "DL 이해욱 조사, 주가 급락…노조 \"갑질 왕국\"",
-      "preview": "한밤중에 회사로 직원 수백 명을 강제로 불러낸 DL그룹 이해욱 회장에 대해 노동 당국이 조사에 나섰습니다. 10년 만에 다시 불거진 이른바 '갑질 왕국' 논란에 DL그룹 지주사 주가는 8% 넘게 곤두박질쳤습니다.엄민재 기자의 보도입니다.",
-      "source": "SBS",
-      "date": "2026-11-30T21:39:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870962",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "강릉 산불...민가까지 번져",
-      "preview": "",
-      "source": "국회뉴스",
-      "date": "2026-11-30T21:33:28Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdllKZzhkQ1h6elBkVXJOUUVHMGNKU083T19lZHBGTFNEV2ZjcmtSV3FQNDVNWlBJVGsxZFdhcUhLWGN4TWZoZjVKNUFJXzh4VENDOVRNVnpwNzJWWDlFSjFpNTVQUVNEWGc?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "엔비디아, 中 우회수출 의혹 커지자…청문회 앞두고 '이 결단'",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:30:51Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoWk14TFFvNVJaaGM3LXY5TVJ5X2ZBcVY3bml1WDVZUzM4WWhxLVNmTm9wVG1rUEFTeG9DdDRta0tKYVlEekhiUERKVE5zdVZpRWFtNEVJczVGQQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "'오천피' 탈환했지만…\"비중확대\" vs \"신중\" 갑론을박 [분석+]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:30:11Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UdHRVTldDVm1lUUd2VWVPbVVSRUF5TmVKSVZBdEFaSzJ3V2V6T1NqSkJDUzI3SGw1eXBsTjRUNjRjMzVoQk5pa0U0UGNqWUZJQnNuM1AzNnROQQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "\"로봇이 끌고 정책이 밀고\"…'반토막 코스닥' 바닥론 고개 [분석+]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:30:08Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SNnl1QmU3eEpfX2xDbVF0d0F2aVdtN3FCMUFXcy00eFJNSnVKc3JiTkdyM0NGb0twZVYwNUNhZko4X1h0bW9xTnR4M1hJaGNIWWRxVGZkamJTdw?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "경비노동자들의 1인 시위, 국회서 잠자는 고용보장법안",
-      "preview": "",
-      "source": "매일노동뉴스",
-      "date": "2026-11-30T21:30:05Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYlpPQ2ZWZjktQ3c0QzlxRHh6Q3p3ck9sUjFBNkMyeDI0VDB0NTg0ZWsyT3JjWVJaYnlkTkJYOHlpemtoSlFJbEtNTEwwaWpsV1JKMEw1UndNZW5XVjQ4VHIwMlNYblJCRTJqSnRtdFo?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "해외 큰손 조용히 담는 달바…\"4분기 성수기 효과 기대\" [종목+]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:30:03Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Mbnd6OHFDOFlITXBnV2N1RlhWZUh2ZFE4NmVZLTZLY1hVM0F0YVYxLVkxeFFNXy1fUy1DVWJxdWozNlMwbGk4NFphM2NkYXREUnR6NVF2U1FJQQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "‘청년주도정당’ 되겠다던 민주당, 2030 지지율은 10%대",
-      "preview": "",
-      "source": "시사저널",
-      "date": "2026-11-30T21:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPWHRxc2VuYk5BRVJfd2hibWUyN0hDM2NfWU5rOTh2N1NOZUhKVzBwcFdITWM4b29Pa0hwd2VfRTVYSWRVa2VRQjUxNG1Jc09IWGJMT3Nkc2llYTN4emw2NEYwUXFQMUhicU5MTGcwSdIBc0FVX3lxTE5HLUpJUm5fNlI4ZzFpNEZGZ2F0dVhHVzRaU2lmQXFMd1N5YzdYN0pvcGtNWDdlMUJVbGttQ0x5WGRqTm1iSGxra2hFbHVzR3haZEVhN0ZwWG0ycDF1enlwMkg1TWhrTnc5Zld5TXQ4RmxNMVk?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[한류 '차이나 훈풍' 부나] K-푸드, 中수출 반등 기세 몰아 '한류 어게인~'",
-      "preview": "",
-      "source": "포인트데일리",
-      "date": "2026-11-30T21:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZamFlcHd0U3loM3dDbXZ6MVYtT1hwYmI4UVZONHBKcHE5LWdHbEdSc0ZfSXJaOUIzVjhFUWd0OWhiNjFhMVU2Y0MyRjFjaXdiZjhlTTNKYy1OaXRrLTl1cExKWUttdE5NclFkdVB4WFfSAXRBVV95cUxNTEc5MzlFcFlONURsdXhFTWhnTERBXzBBVGVIOWRMbFM3dkM2R3pkSTVOT2lMRDd2cnhHRnMxTTRUekh3Y0tuMllyR3JfM0V4Y0tGWlctdkRZOVBEU3hlLVRjUjh2QlVXOVJVRFVQLXNGU0JRSg?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "이스라엘 야권대표 \"네타냐후, 통합정부 구성 방해…협상 교착\"",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-11-30T21:22:14Z",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9haWVpY0xZbVp0WjBHQWU3MThDN0VSS01JYVJrbWpZM2I2a3MwZlBIUWUteFhMNHhXQzBVaVZ0SzJ5enZHenY0ajdYMldEdG00Z0k4amVlUkk3QjlIVkQ0Und3?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "李대통령, 강릉 산불에 \"총력 대응\" 지시…헬기 투입 준비",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:21:42Z",
-      "link": "https://www.hankyung.com/article/2026120103807",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[속보] 김정은 방중에 부인 리설주 동행…조용원, 최선희 등 수행",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:14:02Z",
-      "link": "https://www.hankyung.com/article/2026120103747",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[속보] 北, 김정은 전용열차로 방중 출발 확인",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:13:27Z",
-      "link": "https://www.hankyung.com/article/2026120103727",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "한국경제 · 정치",
-      "feedId": "hk-poli",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "李대통령 다녀간 강릉, 여야 공천 시계도 '째깍'…4·7 보선 달아오른다",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-11-30T21:10:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtX3gxb1VlWnJoY25fVUc5ZlZxNGJDQmo4Nm1Mcnd1aWIxQW1sMW5oYjFSVXlEcGJ6ZXN3cmJITGFaSVN6NTZSTXY3TUVKcDNOX1dMeQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "코스피보다 15%P 더 벌었다… 시장 이긴 국내 주식형 1위 펀드는?",
-      "preview": "",
-      "source": "머니투데이",
-      "date": "2026-11-30T21:10:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xME5pRWQ0TXo4N2tVZjFBXzB1X05LeHBqTGJETE13TXo0UDVCYXYySk0wNXJzTjdqOS1EaHREdUFCLU5BZ052N0U1QnRZOTFHa1R3M1l4UTBUOV85bjlKb0FERWFXZUJo0gFuQVVfeXFMT0VCVDFSYVhHNmo5NmZyOTBSbUZsczBLT2FIemxXZFc4LTZ3UlZzU3NHb3BTVHd2bEZldmJuM2tfV2hQUW1hNzdqMkd0eENQa0RVTmtPZ0xLRE9JZlJtYlRneDR5UE9GWkpsWTNMbFE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "코스피 6.21% 폭등…금융당국, 10.76조원 증안펀드 확대 추진",
-      "preview": "",
-      "source": "지이코노미",
-      "date": "2026-11-30T21:06:08Z",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBVVRQRk9VdzcwbGNZenlYVjF6ZHpXWVRtcGd0WXBlM2lQTThoVHFIQUczXzg3cUlSNThoaUJJTWlUbHJtUnBDLUxpTXB4OVRxOGpGbXRwS0JaWkRDRHFFeHFHdHc?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "경제심리, 미국 관세충격 이후 최저…\"주가 하락·금리 인상 영향\"",
-      "preview": "",
-      "source": "매일경제 마켓",
-      "date": "2026-11-30T21:05:01Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13Sl84ZHBEUDlNV21lV0ozUlFoQ3ZZRTBiR2NJS0I4WVdFUFF4ZnUyejB3enp0bWJsQzdWNXJtZE00WEp5T2RvS0hPUlAxcnk2TUE?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "\"롤러코스피에서 우수한 수익 낸 펀드...투자자 피난처 역할\"",
-      "preview": "",
-      "source": "머니투데이",
-      "date": "2026-11-30T21:05:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYTXBnNUFDTVIxdUx2WFpsSDJRN2swaWhTVk9pMk9kRFNuMHRaSVJWZjFvUWpjenVVbFlXLXhQYXZwNzJOelhzcjFBdTJMVHI1NFh2YVNlTHM4QnNSVHpBRGU3UDBoM0Mx0gFuQVVfeXFMTXdiR01jUXBwVkRLbDFKTkRqUHdId2lBdGJrZF9sQzRpQ09UQlJyQnZaUFdMeVd6elg3ektrRW1QU1VYQW4xTGdnMTVnWFh6eTdHbmVqM0VXbTJFT0Rhc0tBTXJyQU9pNDgxV2VSQ3c?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "‘산타랠리’의 배신⋯최근 15년간 연말 코스피 상승은 7번뿐 [2027 증시 회복의 길]",
-      "preview": "",
-      "source": "이투데이",
-      "date": "2026-11-30T21:05:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52dUVtR0M4dnpvSHVUTFR5Z29FSlFUQTE3S19EQnNvTkhiWENnekhHb192aVJPbnBMSmh1c2FDcExoWHBveG1FVEpZWnFnc2VROWg5SQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "439일 집회 마침표…한약사법은 국회에, 상비약은 복지부에",
-      "preview": "",
-      "source": "데일리팜",
-      "date": "2026-11-30T21:00:48Z",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42WEJpSGVTUk1XT0UzdktkVWRJd3l4Z3ZpaGE4Yk9mOEU2NEZxRWphUWp4RXR5Q3cyeUFCOEo2Vm90RHdmZWJ5cDhNOC03QUpF?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "\"우리 아빠까지 이럴 줄은\"…30대 직장인 분통 터트린 이유",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:00:22Z",
-      "link": "https://www.hankyung.com/article/2026113099241",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[계엄사태 2년] ⑤ 경찰 '계엄가담' 신뢰 회복 숙제…수사책임 더커져",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-11-30T21:00:21Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LdGhCSTNUcVpNQjFqdFVKRzh0bDNsTl82anN1MmJ0WXhPTF82bENpRW5ld1dJNEI5V2hiWGQ0UXp0VVlHTHVtWUJrSi1qVGpDbm44UWx5UHBWbzTSAWBBVV95cUxOUy0zdElHR3huQUhTajNTeWFfS2dheGVrUWtvQUxrQUp3V2FFbUF4cjVtalRXempabUpveGJRTGVWVUc0ejlCMWYtdDhka1licVhuTVhpQll1RVR2b3lkRUE?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "\"3년 전엔 수십조 적자였는데\"…반도체 호황에 다시 고개드는 '국민배당론'",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:00:20Z",
-      "link": "https://www.hankyung.com/article/202611309908g",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-11-30T21:00:20Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zV1NtOTNVUGFTSUh3VmVqbU5UQzJnR3pMTjlkeWFFT2ZLMEpnQUlXSTc4d3d4c29hZDR6Q3YyeVBrTnFOMEN0Zy05X0FNWkdNNHYxUy04d1plb2vSAWBBVV95cUxQVFVvWWJoSVlsLWctTGJrYkttYlN6VlJCY0t2dVNyUmw4aklpWkNLUEU5YkhLVWxWd1NweVJLQldma1VEU2VyWl9jbEFYdVUzNVNYU2hEMlBjYnVIMHIxcDg?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "이틀 만에 8000명 몰렸다…기저귀 회사에 대체 무슨 일이 [권용훈의 트렌드워치]",
-      "preview": "",
-      "source": "한국경제",
-      "date": "2026-11-30T21:00:01Z",
-      "link": "https://www.hankyung.com/article/202611309375i",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "한국경제 · 경제",
-      "feedId": "hk-econ",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[알쓸다정] 국회의원을 구속하려면 왜 '국회 동의'부터 받아야 할까",
-      "preview": "",
-      "source": "공감신문",
-      "date": "2026-11-30T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80QTZvRDIzcE5qbDl2dkcxWVF4b2psQU1SdFliUUQ5UktOZWZoNmlNei1yU1BzRjFManUtc3MyREdncFJqeWJFUkIxVjE2bzBKM19vdm5WZ3NCNml2bHV4d2xhU01SOVZk?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "증권사, 내년 코스피 상단 8000~9000…'상고하저'와 '상저하고' 갈렸다 [2027 증시 대전망]",
-      "preview": "",
-      "source": "이투데이",
-      "date": "2026-11-30T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lSTBUV3d4RXVfTVcxNkNGekRBLW1vNWNiLXJDVzc5WkVycm9ydlpYLU4yMDJoZHRJNDVLYU5NZnV3bkJKRmlnZzdVZHphYzljRk9sdQ?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "중국 방문한 김정은, 왜 미국은 거부했나…‘냄비 속 개구리’ 된 비핵화",
-      "preview": "",
-      "source": "주간경향",
-      "date": "2026-11-30T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wNVp1TmRpX0lZTklyMEVpUWVsYklHazEzLVpNTVFQdWMyZlJzdThROXlVS0R4OUVtalB6eEZIZ0dGMDk0ekhPZjBjbnZHUGNkV1gySm5SUDFXY2xTM0E?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "두 달 새 1600p 밀린 코스피…증안펀드로 연말 반전 랠리?",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-11-30T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrMGZqeXpuMXFIbjE5ZTBSVk5MNFRJbXJRblA0TndwUnJwbE1xaXdRLThQVTlyUmFjMDBDOWhMenZrcXF0MFcwQTJudkFTZjlQU0dtMG5iRmpKQVpzbzRYadIBeEFVX3lxTE10VHBrRFVNWEozTktfb2N2N1Z6djJlSnhETkQwaDQxOFBodEZRckxseXBGY1hFMmpMX3pXT19IT0lMRkt1eGdKenpvekhZT3pNOEE1MFAtM1htT1BkdklJeURRLVU2UXlqZ21NLWNrWnFkOXV5SEhNZg?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "439일 릴레이 시위 마침표 찍은 약사회...한약사 문제 '2막' 연다",
-      "preview": "",
-      "source": "팜뉴스",
-      "date": "2026-11-30T20:58:00Z",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44Zk1tSDR3MGl6eWhYS0pyMHlHSWg1cGJQeHlXVHlxbGdrcjlVNkI5SWttdUxnNThxS1NxeWxhTnNjdjRPYVAyemRDYk5MWEV5WmJSUVl1RDBxTkotSkxKUVpUdGRkZGlkZTV5ZQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "젠슨황 미 하원 청문회에서 정보위 제외…여야 4명이 비공개 질의",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-11-30T20:53:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lN2tVVDFFVTRFc2VBNDVwZF9VNEd1SnVraUk4aGlpLWlwUmRRY1QzS3IzbTlQV1doTXpZa3JsOGRMeGl6eEtnNURBVk02Z1lwdWg4WTNpWDV0bUswbm5nRFVUcXVXU3M?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "시장·대형마트·백화점까지…\"코로나 때보다 심각\"",
-      "preview": "반도체 수출이 우리 경제 성장을 이끌고는 있습니다만, 시민들의 지갑 사정은 좀 다릅니다. 소매 판매가 1년 전보다 넉 달 연속 감소했는데, 대형마트와 백화점은 물론 전통시장과 골목상권까지 소비 한파가 번지고 있는데요.시민들이 느끼는 경기 상황은 어떤지 채희선 기자가 취재했습니다.",
-      "source": "SBS",
-      "date": "2026-11-30T20:39:00Z",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870645",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "SBS · 경제 (미리보기 있음)",
-      "feedId": "sbs-econ",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "특검 임명 마친 李…조희대 탄핵엔 '국회 사안' 유보, 靑 입장 시험대",
-      "preview": "",
-      "source": "데일리안",
-      "date": "2026-11-30T20:37:00Z",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQzR5ZkloSEUwdXM5NW81V01EQlNGSnFPTVNQN3JwSzFYZ2ZGdDhPbDZicjUyaEUza0tJbkYzSElnQlNyd2UyTGdqbzYzYzU5Yk9PUml5VGx1TTU3RkpDWmtWMGlwZ3hqSmJieGU2d29oT1JjLVdzRDU3dE9SV0FDWnN1VGdqSlVtMzZoNnA5ekh0SElvandMWHJSRTZZdmtkbXVmQ21BaXNMb3B3c3Q5NTRrZjRhODljRFZVWm1ERHQ4T2xoR1NGeGVzV25Ma1JuNzQ2QjBGZl9idWFBUUFTOTlxMWM5QnEzOEx3bmo4eWUyMFdkTG5yYV9iZWZyRFZ4ellSbHNCc01lckpUcHJfR3Q5OU0yVzdP?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "에스토니아, 러 국경 전면 폐쇄‥러시아와 긴장 고조",
-      "preview": "",
-      "source": "MBC 뉴스",
-      "date": "2026-11-30T20:35:55Z",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aa3RqNnJiTnlGYi1NWXR2NzF4dVBuTnRCejM2YjZKN2JwVWZWOGp2a2FHSTZ3blRIX3QtNVVkSkZmX28yb1F4OWlqZndqYmpIVEphaWYyQ3plYnZid3RCWW0yZ0ljX1dzU0YzeU5jTUp6OTJ20gF0QVVfeXFMTkFsUEQtbGZyOW92dU9KNGszNGM1Wks5SmtsNjlNU0Fob1YtZkNycWROamxuc3ZRcExCeVRZNEt1ZzI3SmhWZ2N0UkQtaVE5Z2ZTc28zTGVQbzg3cTFfVEtfeUczY1M0YkpibHVpMk9SOW5tNmQ?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-      "preview": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
-      "source": "BBC",
-      "date": "2026-11-30T20:30:14Z",
-      "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "preview": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "source": "BBC",
-      "date": "2026-11-30T20:25:07Z",
-      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "여야 오늘 의총…민주는 ‘조희대 탄핵’·국힘은 ‘한동훈 징계’ 논의",
-      "preview": "",
-      "source": "www.dt.co.kr",
-      "date": "2026-11-30T20:20:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxNnlCZnQzOUFYNWMyWVducTdBOWhDNDh3Y1p4RzdYNWlIMlpxR2NZUFRoX1F2Sjc2STA0SXBqR3BFMzlIcldVekR4c01hQQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "美금리 인상 확률 99%에도 나스닥 반등…코스피 6% 폭등, 상승세 이어질까",
-      "preview": "",
-      "source": "녹색경제신문",
-      "date": "2026-11-30T20:15:04Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VRU8zMXdhRkpWaFd4a1I3SU0yemNvMHo3TnBkaDl6ejVFSzVUd1l1S0FXd2NYWlBaUUJzLWZsaUNvOWx3b0tpY1ZOR2xMTjZTM280WjdvYWlPT2pmZHQ1V04yZnlSVm8?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "국회 막았던 경찰, 지금은 어디에…징계 이후에도 수사는 계속",
-      "preview": "",
-      "source": "노컷뉴스",
-      "date": "2026-11-30T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kWnJQSGNJcTA4VUo5dnYwbGFPaWJXVnB6ZVZwLVZPbHJHc2o3WXVZTDllRjgwUU01UE9sRkRQVkFfT2NodGQ1cmUxTHFvMm1haEE?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "[오늘의 국회일정] (1일, 화)",
-      "preview": "",
-      "source": "뉴스1",
-      "date": "2026-11-30T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zYlZzdVdHU1pZcWhINURNYm84LWdIdnE0dHVSQkdEMlduNUtFb0tfLUp1OUdyRzl6dnNVYWozOVVOUUc1aWxVMWw5RWtVa0FqT2FBVmtpWXhmZw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "카페 들어와 꿀잠 청하는 바다사자…알고 보니 동네 ’인싸’",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-11-30T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fX0RXei1HYWJJSDlBMkVpNk5aTC1kT21MU0FXcjZKeDEtUU9qQlRvVktHTDdTMUVzQWlySWtURm9Eb1EzZTM2SlRkbWpVbGl3dEEwSnhYYkUxb0FTY1kxQnVHSVB6TE0?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "예산안 법정시한 D-1…여야, '미래대응기금 공방' 도돌이표",
-      "preview": "",
-      "source": "뉴시스",
-      "date": "2026-11-30T20:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KSGhwM3kyazc4VUpXWkVqUFozMjVLTWtqYXV6cEZTQ05nMm5VSy11ZHZfUXd3VHhacXJUZnF0T3ZIWTgzSHYxdHV2UGNYWW9DTVA5OE16cGVLczN3bnZYM9IBeEFVX3lxTE51OG42UGxWZ3NqY2VPRUNURlg0alkzTHNnS2JzcWNFTnpUM3FSTkR2TzZSZFJLNldsdHA5RG1rcUZmOThMUHBYSFlnY0E2OXFHSXI0WmlNNzRhX1Q3T1VXQ1lQdDNLS0dGTmJVbFBMTHBPZk9SbDJYRQ?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "충남사회연대경제, 국회에 사회연대경제 예산 감액 철회 촉구",
-      "preview": "",
-      "source": "아산포커스",
-      "date": "2026-11-30T19:47:06Z",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50bzhTQnhjTkRLT0lmanp2Z05yV3NLZVloM3ZqV0lyVFgtZC0yZFFUS3Z4cnZwUldKeVFIaTk4dDBlbldmLUowYk9tYWN2Qm5uU05NcW12MFVEZkhqUXMzV2R4YWdYVVlkODNiSXRB?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "LA 이어 멕시코도 규모 6.8 지진...'불의 고리' 대지진 전조?",
-      "preview": "",
-      "source": "YTN",
-      "date": "2026-11-30T19:41:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TOWw5a2ZaSG1lYWUzblJDcXRXcktiQnJlclRJZEtHYWxhcXNRMnVEMk51ZnZxV2ZfQmxCemRSanpzVjZlUkpNVzBDWng5TWVwY0lrWlNfQllteVFMSEE?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/03/2026 02:04:44"
-    },
-    {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "preview": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "source": "BBC",
-      "date": "2026-11-30T19:37:09Z",
-      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "AI 교육 외치는 정부, 에듀테크는 푸대접",
-      "preview": "",
-      "source": "전자신문",
-      "date": "2026-11-30T19:31:35Z",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lT21nbGxGYW1FYVlKLXMxRGl2M0NnaGZ3LWY3Z0NOeHAxNWJHSGQ1RGtWQ1RXV1Y1N2U0c0Z2TXVaU3BMYlBGUWoxMHpkZw?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "증안펀드 납입 시작, 규모 늘리기로… 코스피는 5000선 회복",
-      "preview": "",
-      "source": "동아일보",
-      "date": "2026-11-30T19:30:00Z",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vd0VNNS1NQTRQNzE1X3dIZ1p4YUVtb3FkUW5jbUhIYXczQUhsbmV6aGRTN2N1cTZVbHM0MUlveEF6MXZzd0t1blo5TWg2ZlB6NElPZllqbkdSWUNhV0h1M1V6R1k0ZWlRZVgwWnN4RWZkMDlkNWfSAWZBVV95cUxNcEFNc3kzT2JGXzd2Q20tZEFfQ2lEeUE0VkUwVTU3UFY1dFpnam1XMTNSaW9VNVVieERGQzNuZ1lISUxZYXNuamVFQjJXY2gzeFVMR3B0b28zMWRaTUtxX3RocTdBM2c?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "What Spain's election means for Europe",
-      "preview": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "source": "BBC",
-      "date": "2026-11-30T19:23:04Z",
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "북극까지 넓어지는 해양안보…국회서 미래 해군력 발전 방향 모색",
-      "preview": "",
-      "source": "불탑뉴스",
-      "date": "2026-11-30T19:07:37Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KWHNPTUlCdU9PTC04WVNDaERCWklTNUFEbzYwZ0tQZUJsdWVDT09SbFE2NW82enBCSlBjdmMtc1d5bk5qRkRJTkRpZjd0NGNfSFprMGxXTVZFUGg1OXc?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "젠슨황 하원 청문회서 정보위 제외…여야 4명만 비공개 질의",
-      "preview": "",
-      "source": "KBS 뉴스",
-      "date": "2026-11-30T19:04:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyajJHa1p2MGVXUFBxYjdpSlBqSE5vZC05eEdLem9mRHhJTHdUX2kxMDN5OXprRWRlV2JnVWI2dnFvSloxM0dJdm5SS0ZkOGg1dkhRaG8zRmhNU1U?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "2조 원하는데 1조 제시… 홈플 M&A 진통",
-      "preview": "",
-      "source": "머니투데이",
-      "date": "2026-11-30T18:55:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XaC0wV1NJODF6cThzZ1Y3VEpjaDBhdTFLanRXT0xhak5wS3liclJ3VXpYdjR0QU1mVno1WXpjX1VFUE1DNE9MVFBGbXQwN2dsT3Z6YkNwREJocm5BVG00eFQtLTRGQ3VhYVHSAW9BVV95cUxPb2w0bEVEbnlBQ0pMMXRfaS01am9Vb3ZZRG9VSUJYWlN6SjN3VnRuZ3hROGlXWThPQnZUMjA3YkdzdGluME1Sb25KZUlIZThRczlPejJSdmM1UW83eGl6aGUzdEE2UlI0aXJ5c3NQanM?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "preview": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "source": "BBC",
-      "date": "2026-11-30T18:41:40Z",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "라면을 이을 '제2의 라면' 찾는다! K-푸드 수출 지원 200억 원으로 키운다!",
-      "preview": "",
-      "source": "유스연합",
-      "date": "2026-11-30T18:14:25Z",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ibHo4d2YzelZNTTJLcnhzYTJEUEw3SC1QNFc0NnM3ZG5FR1ZFRzU2Rl9sOGQ5dlJxbVpoNjd3a2xaM1R4cU5aVnJNd1M3TW5YVEtZ?oc=5",
-      "tab": "kfood",
-      "tabs": [
-        "kfood"
-      ],
-      "feed": "구글뉴스 · K-푸드",
-      "feedId": "g-kfood",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "호르무즈 선박 사고 4건서 7건으로…위험 커져도 원유 수송 증가",
-      "preview": "",
-      "source": "글로벌이코노믹",
-      "date": "2026-11-30T18:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjhnWFc2LVRPd014YjFoM0tkQXJVSXplcW43U0dQZ1paMUJtenpxRElSelBpeGFNMFlwQUNwSzlSdXV4YWdyd3liNmNGM01QQUJ0Nlc1cFR6TVh0V0ZORU5hb1E5c3NRZFRJMWg1X2lLY0RXUEZCRDlfblIzUFR0NWI1MTBveHlu?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "AI 스타트업 인수 대신 인재 영입…우회 M&A 감시 강화 : 네이버 블로그",
-      "preview": "",
-      "source": "Naver Blog",
-      "date": "2026-11-30T17:54:55Z",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGhGSGcwVWNGM0xTRTB0LW1sNjJaQWd6ZkZmZm1UTmhxc2NIdXhRY0FKSzlVS1JVRTJBNFNOWUtMMTBmZ0YyZDBiNUFKakttMTF4bWJPanNROUVtOGhXdW5GZEtmd2JFSXNnOHh2MjJ6VVlzSWN1ay1ITGZSTzFKZHpGdDBfR3MwSGxoSFlDRQ?oc=5",
-      "tab": "ma",
-      "tabs": [
-        "ma"
-      ],
-      "feed": "구글뉴스 · M&A",
-      "feedId": "g-ma",
-      "collectedAt": "12/02/2026 15:35:36"
-    },
-    {
-      "title": "러시아, 에너지 시설 공격...우크라이나 9개 지역 정전",
-      "preview": "",
-      "source": "VOA 한국어 홈페이지",
-      "date": "2026-11-30T17:27:07Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wakVOa3NoU21rQ1hHd2Z3VWl2dGJITDZHT0kyOWVlM09HamQtdGF5QVRCX2JFRmkzR09WZ3Y3eF9DczdHTWhobDBiRUVvaUQ5RDhQaThLQWlrZTFNV2U4YkJCUWowc0V6LXptOFA1aGlYd9IBdEFVX3lxTFA0M25vMjNiNjZsY09HNkYzWkJtVVJkNXJ2WFpySS12QnRJc3BXNkJoNThoNFNRS1B5MWZpVzZpdXBFVENCZXVQdVZCYzZ3NWRqamgxb1kydG1IMmRjb29tdmVGTFM3a3ljZWYzck9KZTl3WFlq?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "한-일 경제협력 새 전기...양국 상의,국회에 공동 제언문 제출",
-      "preview": "",
-      "source": "한국시민기자협회 뉴스포털1",
-      "date": "2026-11-30T17:19:02Z",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pQ1otNGVhakNnR2FucU14R1pfYWZpMURlMUpiVWxtb05FTFF4eEQyR2lDSHVZQzh6NTVqM0Y2eWNZTVNkTlgxcDZQd09Yd2Y5SU5ETkFiOTdLOW9KZDhFcE5CQkpvalVLVTVkRXRYZ1FtanFJZVdF0gF3QVVfeXFMT2lDWi00ZWFqQ2dHYW5xTXhHWl9hZmkxRGUxSmJVbG1vTkVMUXh4RDJHaUNIdVlDOHo1NWozRjZ5Y1lNU2ROWDFwNlB3T1h3ZjlJTkROQWI5N0s5b0pkOEVwTkJCSm9qVUtVNWRFdFhnUW1qcUllV0U?oc=5",
-      "tab": "kpol",
-      "tabs": [
-        "kpol"
-      ],
-      "feed": "구글뉴스 · 한국 정치",
-      "feedId": "g-kpol",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "preview": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "source": "BBC",
-      "date": "2026-11-30T17:12:42Z",
-      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
-      "preview": "",
-      "source": "연합뉴스TV",
-      "date": "2026-11-30T17:11:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VWgtb2xqTjF2aVlnTTNQczJfWmNQN0lmTXBsaUc2cDJiTkhfNzFuRTRIajNkNnFLWHdyZV9BNk1Lcml0LS1UOEM4eVpyRElSVHhmUlYwb1dmeFBxYno5dWx1RWlOM3M?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "preview": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
-      "source": "BBC",
-      "date": "2026-11-30T17:08:12Z",
-      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "BBC World (영문, 미리보기 있음)",
-      "feedId": "bbc-world",
-      "collectedAt": "12/01/2026 19:15:44"
-    },
-    {
-      "title": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니",
-      "preview": "",
-      "source": "머니투데이",
-      "date": "2026-11-30T17:06:45Z",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcExNMklfZHNfWEZlN19hQ3NMN3oyWG1UbXpNOXVWb2Fta3J6WjhZUkpXRldaR205azg1ZDRQTEE2M1VvQ09sclRsSExJMlVCTWRHeV9SUXN6dkNlVUpkdUNnU3VxbGlB0gFuQVVfeXFMUFVpd3paenhGOUJ2aTNmaFlSTmFoVEtHMkhrb0xDZVMzZ2k1dzIxQkpHTG1wWmNjZlp4VmNMSEltWkxETDdHeG1Gazc0eVRDZFBCTmhxYXRSaFhCazFpSXFKeUNqRnVKZHE3Y3UzM2c?oc=5",
-      "tab": "kecon",
-      "tabs": [
-        "kecon"
-      ],
-      "feed": "구글뉴스 · 한국 경제",
-      "feedId": "g-kecon",
-      "collectedAt": "12/01/2026 07:00:22"
-    },
-    {
-      "title": "사르코지 '카다피 뒷돈 혐의' 징역 5년 유지…재수감은 모면(종합)",
-      "preview": "",
-      "source": "연합뉴스",
-      "date": "2026-11-30T17:06:32Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYa2dwX1R0cEFUM2VSU0VCNVhqeXJUUV9hOWlSY1kyRkVDVk52WVFZTEhuSFZDSm5mNXVuYWsxLUVKN2hseFJDWkNkTGVtWVp1Z0pDTjJfQzJQU0XSAWBBVV95cUxNVC1Md0NGOTB2VVVwUGhnT09rQ083N1JmVE55TFNtYkVMNjFwUlUzZkx5aXdZbGtFQnZySGxhYUMwZEk1ZVQyWXIyaG5IY2xNdnpvUFZEZExyTXAzVmtGc3I?oc=5",
-      "tab": "world",
-      "tabs": [
-        "world"
-      ],
-      "feed": "구글뉴스 · 세계 헤드라인",
-      "feedId": "g-world",
-      "collectedAt": "12/01/2026 07:00:22"
     }
   ]
 };
